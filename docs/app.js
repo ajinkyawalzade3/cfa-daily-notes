@@ -13,13 +13,19 @@ const state = {
   geminiKey: localStorage.getItem('cfa_gemini_key') || '',
 };
 
+function initMermaid() {
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: state.theme === 'dusk' ? 'dark' : 'neutral',
+    securityLevel: 'loose',
+    fontFamily: 'Plus Jakarta Sans, sans-serif',
+    themeVariables: { fontSize: '17px' },
+    flowchart: { nodeSpacing: 48, rankSpacing: 58, padding: 18, useMaxWidth: false },
+  });
+}
+
 document.documentElement.setAttribute('data-theme', state.theme);
-mermaid.initialize({
-  startOnLoad: false,
-  theme: state.theme === 'dusk' ? 'dark' : 'neutral',
-  securityLevel: 'loose',
-  fontFamily: 'Plus Jakarta Sans, sans-serif',
-});
+initMermaid();
 
 const el = {
   main: document.getElementById('mainContent'),
@@ -62,11 +68,7 @@ document.getElementById('themeBtn').addEventListener('click', () => {
   state.theme = state.theme === 'warm' ? 'dusk' : 'warm';
   localStorage.setItem('cfa_theme', state.theme);
   document.documentElement.setAttribute('data-theme', state.theme);
-  mermaid.initialize({
-    startOnLoad: false,
-    theme: state.theme === 'dusk' ? 'dark' : 'neutral',
-    securityLevel: 'loose',
-  });
+  initMermaid();
   renderCurrentTab();
 });
 
@@ -272,8 +274,143 @@ async function loadChapter(id) {
 function renderCurrentTab() {
   if (!state.currentChapter) return;
   if (state.activeTab === 'notes') renderNotes();
-  else if (state.activeTab === 'quiz') renderPractice();
   else renderFlashcards();
+}
+
+function buildPracticeHtml(ch) {
+  const fitbs = ch.fillInTheBlanks || [];
+  const mcqs = ch.mcqs || [];
+  const openQs = ch.openEndedQuestions || [];
+
+  const fitbHtml = fitbs.map((item, idx) => {
+    let blankCounter = 0;
+    const formatted = escapeHtml(item.prompt).replace(/___/g, () => {
+      const bIdx = blankCounter++;
+      return `<input type="text" class="blank-input" data-fitb="${idx}" data-blank="${bIdx}" placeholder="type here..." autocomplete="off" />`;
+    });
+    return `
+      <div class="fitb-card" id="fitb-card-${idx}">
+        <div class="fitb-prompt"><strong>${idx + 1}.</strong> ${formatted}</div>
+        <div class="quiz-feedback" id="fitb-fb-${idx}"></div>
+      </div>
+    `;
+  }).join('');
+
+  const mcqHtml = mcqs.map((q, idx) => `
+    <div class="mcq-card" id="mcq-card-${idx}">
+      <div><strong>Q${idx + 1}.</strong> ${escapeHtml(q.question)}</div>
+      <div class="mcq-options">
+        ${q.options.map((opt, oIdx) => `
+          <button class="mcq-option" data-q="${idx}" data-opt="${oIdx}">
+            <strong>${String.fromCharCode(65 + oIdx)}.</strong> ${escapeHtml(opt)}
+          </button>
+        `).join('')}
+      </div>
+      <div class="quiz-feedback" id="mcq-fb-${idx}"></div>
+    </div>
+  `).join('');
+
+  const openHtml = openQs.map((q, idx) => `
+    <div class="open-card" id="open-card-${idx}">
+      <div><strong>Think Q${idx + 1}.</strong> ${escapeHtml(q.question)}</div>
+      <textarea class="open-textarea" placeholder="Write your reasoning here before revealing the model answer..."></textarea>
+      <button type="button" class="open-reveal-btn" data-open="${idx}">Check / Reveal Model Answer</button>
+      <div class="open-model-answer" id="open-ans-${idx}">
+        <strong>Model Answer:</strong> ${escapeHtml(q.modelAnswer)}
+      </div>
+    </div>
+  `).join('');
+
+  return `
+    <div class="practice-divider" id="practiceSection">
+      <div class="hero-card">
+        <div class="hero-tags"><span class="tag day">Interactive Knowledge Check</span></div>
+        <h2 style="font-size: 1.5rem; margin-bottom: 6px;">Test Your Understanding</h2>
+        <p class="hero-summary">5 Fill-in-the-Blanks, 2 MCQs, and 5 Think-Without-Options questions.</p>
+      </div>
+
+      ${fitbs.length ? `<h2 class="quiz-section-title">✍️ Fill in the Blanks (${fitbs.length})</h2>${fitbHtml}` : ''}
+      ${mcqs.length ? `<h2 class="quiz-section-title">🎯 Multiple Choice (${mcqs.length})</h2>${mcqHtml}` : ''}
+
+      <button class="btn-primary" id="submitQuizBtn">Grade Fill-in-the-Blanks & MCQs</button>
+      <div id="quizScoreArea"></div>
+
+      ${openQs.length ? `<h2 class="quiz-section-title">💭 Think & Explain — No Options (${openQs.length})</h2>${openHtml}` : ''}
+    </div>
+  `;
+}
+
+function wirePracticeHandlers(ch) {
+  const fitbs = ch.fillInTheBlanks || [];
+  const mcqs = ch.mcqs || [];
+
+  el.main.querySelectorAll('.mcq-option').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const qIdx = btn.dataset.q;
+      el.main.querySelectorAll(`.mcq-option[data-q="${qIdx}"]`).forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      state.mcqSelections[qIdx] = Number(btn.dataset.opt);
+    });
+  });
+
+  el.main.querySelectorAll('.open-reveal-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = btn.dataset.open;
+      const box = document.getElementById(`open-ans-${idx}`);
+      box.classList.toggle('show');
+      btn.textContent = box.classList.contains('show') ? 'Hide Model Answer' : 'Check / Reveal Model Answer';
+    });
+  });
+
+  document.getElementById('submitQuizBtn')?.addEventListener('click', () => {
+    let total = 0, correct = 0;
+
+    fitbs.forEach((item, idx) => {
+      const inputs = el.main.querySelectorAll(`.blank-input[data-fitb="${idx}"]`);
+      let allOk = true;
+      inputs.forEach((inp, bIdx) => {
+        total++;
+        const expected = (item.answers[bIdx] || '').trim().toLowerCase();
+        const acceptable = expected.split('|').map(s => s.trim());
+        const userVal = inp.value.trim().toLowerCase();
+        if (acceptable.includes(userVal)) {
+          inp.classList.remove('wrong');
+          inp.classList.add('correct');
+          correct++;
+        } else {
+          inp.classList.remove('correct');
+          inp.classList.add('wrong');
+          allOk = false;
+        }
+      });
+      const fb = document.getElementById(`fitb-fb-${idx}`);
+      fb.className = `quiz-feedback show ${allOk ? 'ok' : 'err'}`;
+      fb.innerHTML = allOk
+        ? `✅ Exact match! ${escapeHtml(item.explanation || '')}`
+        : `❌ Answer: <strong>${escapeHtml(item.answers.map(a => a.split('|')[0]).join(', '))}</strong>. ${escapeHtml(item.explanation || '')}`;
+    });
+
+    mcqs.forEach((q, idx) => {
+      total++;
+      const chosen = state.mcqSelections[idx];
+      const isRight = chosen === q.correctIndex;
+      if (isRight) correct++;
+      el.main.querySelectorAll(`.mcq-option[data-q="${idx}"]`).forEach(btn => {
+        const oIdx = Number(btn.dataset.opt);
+        btn.classList.remove('correct', 'wrong');
+        if (oIdx === q.correctIndex) btn.classList.add('correct');
+        else if (oIdx === chosen && !isRight) btn.classList.add('wrong');
+      });
+      const fb = document.getElementById(`mcq-fb-${idx}`);
+      fb.className = `quiz-feedback show ${isRight ? 'ok' : 'err'}`;
+      fb.innerHTML = `${isRight ? '✅ Correct!' : '❌ Incorrect.'} ${escapeHtml(q.explanation || '')}`;
+    });
+
+    const pct = total ? Math.round((correct / total) * 100) : 0;
+    document.getElementById('quizScoreArea').innerHTML = `
+      <div class="score-banner">🎯 Auto-Graded Score: ${correct} / ${total} (${pct}%)</div>
+    `;
+  });
 }
 
 async function renderNotes() {
@@ -344,149 +481,16 @@ async function renderNotes() {
 
     ${diagramsHtml}
     ${sectionsHtml}
-
-    <button class="btn-primary" id="goToPracticeBtn">Test Your Knowledge (5 Blanks · 2 MCQs · 5 Think Questions) →</button>
+    ${buildPracticeHtml(ch)}
   `;
 
-  document.getElementById('goToPracticeBtn')?.addEventListener('click', () => {
-    document.querySelector('.nav-tab[data-tab="quiz"]').click();
-  });
+  wirePracticeHandlers(ch);
 
   try {
     await mermaid.run({ nodes: document.querySelectorAll('.mermaid') });
   } catch (e) {
     console.warn('Mermaid render warning:', e);
   }
-}
-
-function renderPractice() {
-  const ch = state.currentChapter;
-  const fitbs = ch.fillInTheBlanks || [];
-  const mcqs = ch.mcqs || [];
-  const openQs = ch.openEndedQuestions || [];
-
-  const fitbHtml = fitbs.map((item, idx) => {
-    let blankCounter = 0;
-    const formatted = escapeHtml(item.prompt).replace(/___/g, () => {
-      const bIdx = blankCounter++;
-      return `<input type="text" class="blank-input" data-fitb="${idx}" data-blank="${bIdx}" placeholder="type here..." autocomplete="off" />`;
-    });
-    return `
-      <div class="fitb-card" id="fitb-card-${idx}">
-        <div class="fitb-prompt"><strong>${idx + 1}.</strong> ${formatted}</div>
-        <div class="quiz-feedback" id="fitb-fb-${idx}"></div>
-      </div>
-    `;
-  }).join('');
-
-  const mcqHtml = mcqs.map((q, idx) => `
-    <div class="mcq-card" id="mcq-card-${idx}">
-      <div><strong>Q${idx + 1}.</strong> ${escapeHtml(q.question)}</div>
-      <div class="mcq-options">
-        ${q.options.map((opt, oIdx) => `
-          <button class="mcq-option" data-q="${idx}" data-opt="${oIdx}">
-            <strong>${String.fromCharCode(65 + oIdx)}.</strong> ${escapeHtml(opt)}
-          </button>
-        `).join('')}
-      </div>
-      <div class="quiz-feedback" id="mcq-fb-${idx}"></div>
-    </div>
-  `).join('');
-
-  const openHtml = openQs.map((q, idx) => `
-    <div class="open-card" id="open-card-${idx}">
-      <div><strong>Think Q${idx + 1}.</strong> ${escapeHtml(q.question)}</div>
-      <textarea class="open-textarea" placeholder="Write your reasoning here before revealing the model answer..."></textarea>
-      <button type="button" class="open-reveal-btn" data-open="${idx}">Check / Reveal Model Answer</button>
-      <div class="open-model-answer" id="open-ans-${idx}">
-        <strong>Model Answer:</strong> ${escapeHtml(q.modelAnswer)}
-      </div>
-    </div>
-  `).join('');
-
-  el.main.innerHTML = `
-    <div class="hero-card">
-      <div class="hero-tags"><span class="tag day">Interactive Knowledge Check</span></div>
-      <h1>${escapeHtml(ch.title)}</h1>
-      <p class="hero-summary">5 Fill-in-the-Blanks, 2 MCQs, and 5 Think-Without-Options questions.</p>
-    </div>
-
-    ${fitbs.length ? `<h2 class="quiz-section-title">✍️ Fill in the Blanks (${fitbs.length})</h2>${fitbHtml}` : ''}
-    ${mcqs.length ? `<h2 class="quiz-section-title">🎯 Multiple Choice (${mcqs.length})</h2>${mcqHtml}` : ''}
-
-    <button class="btn-primary" id="submitQuizBtn">Grade Fill-in-the-Blanks & MCQs</button>
-    <div id="quizScoreArea"></div>
-
-    ${openQs.length ? `<h2 class="quiz-section-title">💭 Think & Explain — No Options (${openQs.length})</h2>${openHtml}` : ''}
-  `;
-
-  el.main.querySelectorAll('.mcq-option').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const qIdx = btn.dataset.q;
-      el.main.querySelectorAll(`.mcq-option[data-q="${qIdx}"]`).forEach(b => b.classList.remove('selected'));
-      btn.classList.add('selected');
-      state.mcqSelections[qIdx] = Number(btn.dataset.opt);
-    });
-  });
-
-  el.main.querySelectorAll('.open-reveal-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const idx = btn.dataset.open;
-      const box = document.getElementById(`open-ans-${idx}`);
-      box.classList.toggle('show');
-      btn.textContent = box.classList.contains('show') ? 'Hide Model Answer' : 'Check / Reveal Model Answer';
-    });
-  });
-
-  document.getElementById('submitQuizBtn').addEventListener('click', () => {
-    let total = 0, correct = 0;
-
-    fitbs.forEach((item, idx) => {
-      const inputs = el.main.querySelectorAll(`.blank-input[data-fitb="${idx}"]`);
-      let allOk = true;
-      inputs.forEach((inp, bIdx) => {
-        total++;
-        const expected = (item.answers[bIdx] || '').trim().toLowerCase();
-        const acceptable = expected.split('|').map(s => s.trim());
-        const userVal = inp.value.trim().toLowerCase();
-        if (acceptable.includes(userVal)) {
-          inp.classList.remove('wrong');
-          inp.classList.add('correct');
-          correct++;
-        } else {
-          inp.classList.remove('correct');
-          inp.classList.add('wrong');
-          allOk = false;
-        }
-      });
-      const fb = document.getElementById(`fitb-fb-${idx}`);
-      fb.className = `quiz-feedback show ${allOk ? 'ok' : 'err'}`;
-      fb.innerHTML = allOk
-        ? `✅ Exact match! ${escapeHtml(item.explanation || '')}`
-        : `❌ Answer: <strong>${escapeHtml(item.answers.map(a => a.split('|')[0]).join(', '))}</strong>. ${escapeHtml(item.explanation || '')}`;
-    });
-
-    mcqs.forEach((q, idx) => {
-      total++;
-      const chosen = state.mcqSelections[idx];
-      const isRight = chosen === q.correctIndex;
-      if (isRight) correct++;
-      el.main.querySelectorAll(`.mcq-option[data-q="${idx}"]`).forEach(btn => {
-        const oIdx = Number(btn.dataset.opt);
-        btn.classList.remove('correct', 'wrong');
-        if (oIdx === q.correctIndex) btn.classList.add('correct');
-        else if (oIdx === chosen && !isRight) btn.classList.add('wrong');
-      });
-      const fb = document.getElementById(`mcq-fb-${idx}`);
-      fb.className = `quiz-feedback show ${isRight ? 'ok' : 'err'}`;
-      fb.innerHTML = `${isRight ? '✅ Correct!' : '❌ Incorrect.'} ${escapeHtml(q.explanation || '')}`;
-    });
-
-    const pct = total ? Math.round((correct / total) * 100) : 0;
-    document.getElementById('quizScoreArea').innerHTML = `
-      <div class="score-banner">🎯 Auto-Graded Score: ${correct} / ${total} (${pct}%)</div>
-    `;
-  });
 }
 
 function renderFlashcards() {

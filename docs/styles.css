@@ -353,18 +353,32 @@ code, .formula-code, .mono {
   border: 1px solid var(--border);
   border-left: 5px solid var(--teal);
   border-radius: var(--radius);
-  padding: 18px 16px;
-  margin-bottom: 20px;
+  padding: 22px 20px;
+  margin-bottom: 24px;
   box-shadow: var(--shadow);
 }
-.diagram-card h3 { font-size: 1.05rem; margin-bottom: 4px; }
-.diagram-caption { font-size: 0.83rem; color: var(--text-muted); margin-bottom: 12px; }
+.diagram-card h3 { font-size: 1.15rem; margin-bottom: 4px; }
+.diagram-caption { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px; }
 .mermaid-wrap {
   overflow-x: auto;
-  padding: 12px 6px;
+  padding: 20px 14px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+}
+.mermaid-wrap svg {
+  min-width: 580px;
+  width: 100% !important;
+  height: auto !important;
+  font-size: 17px !important;
+}
+
+.practice-divider {
+  margin: 34px 0 18px;
+  padding-top: 24px;
+  border-top: 2px dashed var(--border);
 }
 
 /* Concept Section Card */
