@@ -8,15 +8,15 @@ const state = {
   fcIndex: 0,
   fcFlipped: false,
   mcqSelections: {},
-  theme: localStorage.getItem('cfa_theme') || 'dark',
+  theme: localStorage.getItem('cfa_theme') || 'warm',
   masteredCards: JSON.parse(localStorage.getItem('cfa_mastered') || '{}'),
-  completedChapters: new Set(JSON.parse(localStorage.getItem('cfa_done') || '[]')),
+  geminiKey: localStorage.getItem('cfa_gemini_key') || '',
 };
 
 document.documentElement.setAttribute('data-theme', state.theme);
 mermaid.initialize({
   startOnLoad: false,
-  theme: state.theme === 'dark' ? 'dark' : 'default',
+  theme: state.theme === 'dusk' ? 'dark' : 'neutral',
   securityLevel: 'loose',
   fontFamily: 'Plus Jakarta Sans, sans-serif',
 });
@@ -30,7 +30,16 @@ const el = {
   streakPill: document.getElementById('streakPill'),
   fcDot: document.getElementById('fcDot'),
   progressBar: document.getElementById('readingProgress'),
+  doubtDock: document.getElementById('doubtDock'),
+  doubtMessages: document.getElementById('doubtMessages'),
+  doubtInput: document.getElementById('doubtInput'),
+  doubtKeyBox: document.getElementById('doubtKeyBox'),
+  doubtChapterLabel: document.getElementById('doubtChapterLabel'),
 };
+
+if (window.innerWidth >= 1180) {
+  el.doubtDock.classList.add('open');
+}
 
 function escapeHtml(str = '') {
   return String(str)
@@ -50,12 +59,12 @@ document.getElementById('closeDrawerBtn').addEventListener('click', () => toggle
 el.backdrop.addEventListener('click', () => toggleDrawer(false));
 
 document.getElementById('themeBtn').addEventListener('click', () => {
-  state.theme = state.theme === 'dark' ? 'light' : 'dark';
+  state.theme = state.theme === 'warm' ? 'dusk' : 'warm';
   localStorage.setItem('cfa_theme', state.theme);
   document.documentElement.setAttribute('data-theme', state.theme);
   mermaid.initialize({
     startOnLoad: false,
-    theme: state.theme === 'dark' ? 'dark' : 'default',
+    theme: state.theme === 'dusk' ? 'dark' : 'neutral',
     securityLevel: 'loose',
   });
   renderCurrentTab();
@@ -84,6 +93,109 @@ window.addEventListener('scroll', () => {
   const docH = document.documentElement.scrollHeight - window.innerHeight;
   const pct = docH > 0 ? Math.min(100, (window.scrollY / docH) * 100) : 0;
   el.progressBar.style.width = `${pct}%`;
+});
+
+/* Floating Right-Side AI Doubt Solver */
+document.getElementById('doubtFab').addEventListener('click', () => {
+  el.doubtDock.classList.add('open');
+  el.doubtInput.focus();
+});
+document.getElementById('doubtCloseBtn').addEventListener('click', () => {
+  el.doubtDock.classList.remove('open');
+});
+document.getElementById('doubtKeyBtn').addEventListener('click', () => {
+  el.doubtKeyBox.classList.toggle('hidden');
+  document.getElementById('geminiKeyInput').value = state.geminiKey;
+});
+document.getElementById('saveKeyBtn').addEventListener('click', () => {
+  const val = document.getElementById('geminiKeyInput').value.trim();
+  state.geminiKey = val;
+  localStorage.setItem('cfa_gemini_key', val);
+  el.doubtKeyBox.classList.add('hidden');
+  appendDoubtMsg('bot', val ? 'Gemini API key saved! Ask me any question about this chapter.' : 'API key cleared.');
+});
+
+function appendDoubtMsg(role, htmlText) {
+  const div = document.createElement('div');
+  div.className = `doubt-msg ${role}`;
+  div.innerHTML = htmlText;
+  el.doubtMessages.appendChild(div);
+  el.doubtMessages.scrollTop = el.doubtMessages.scrollHeight;
+}
+
+function buildChapterContext() {
+  const ch = state.currentChapter;
+  if (!ch) return '';
+  const parts = [`Chapter: ${ch.title} (Book ${ch.bookNumber}, Reading ${ch.readingNumber})`];
+  if (ch.overview) parts.push(`Overview: ${ch.overview}`);
+  (ch.sections || []).forEach(s => {
+    parts.push(`\n## ${s.title}`);
+    (s.points || []).forEach(p => parts.push(`- ${p.replace(/<[^>]+>/g, '')}`));
+    if (s.example) {
+      parts.push(`Example (${s.example.title}): ${s.example.scenario} -> ${s.example.solution.replace(/<[^>]+>/g, '')}`);
+    }
+  });
+  return parts.join('\n');
+}
+
+function localFallbackAnswer(q) {
+  const ch = state.currentChapter;
+  if (!ch) return 'Load a chapter first so I can answer based on it.';
+  const terms = q.toLowerCase().split(/\s+/).filter(w => w.length > 3);
+  const matches = [];
+  (ch.sections || []).forEach(s => {
+    const hay = (s.title + ' ' + (s.points || []).join(' ')).toLowerCase();
+    const score = terms.reduce((acc, t) => acc + (hay.includes(t) ? 1 : 0), 0);
+    if (score > 0) matches.push({ score, s });
+  });
+  matches.sort((a, b) => b.score - a.score);
+  if (matches.length) {
+    const top = matches[0].s;
+    const snippet = (top.points || []).slice(0, 2).join('<br>• ');
+    return `<strong>From "${escapeHtml(top.title)}":</strong><br>• ${snippet}<br><br><em>Tip: Click ⚙ above to add a free Gemini API key for full conversational AI explanations.</em>`;
+  }
+  return `I couldn't find an exact keyword match in this chapter. Click <strong>⚙</strong> above to add a free Gemini API key so I can explain any concept in depth!`;
+}
+
+document.getElementById('doubtForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const question = el.doubtInput.value.trim();
+  if (!question) return;
+  el.doubtInput.value = '';
+  appendDoubtMsg('user', escapeHtml(question));
+
+  if (!state.geminiKey) {
+    appendDoubtMsg('bot', localFallbackAnswer(question));
+    return;
+  }
+
+  const sendBtn = document.getElementById('doubtSendBtn');
+  sendBtn.disabled = true;
+  sendBtn.textContent = 'Thinking...';
+
+  try {
+    const prompt = `You are a crisp, friendly CFA Level I tutor. Answer the student's doubt clearly using simple language and a quick example if helpful, grounded in this chapter:\n\n${buildChapterContext()}\n\nStudent's question: ${question}`;
+    const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(state.geminiKey)}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+    });
+    const data = await resp.json();
+    const answer = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (answer) {
+      const formatted = escapeHtml(answer)
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/\n/g, '<br>');
+      appendDoubtMsg('bot', formatted);
+    } else {
+      appendDoubtMsg('bot', `API error: ${escapeHtml(data?.error?.message || 'No response received.')}`);
+    }
+  } catch (err) {
+    appendDoubtMsg('bot', `Network error: ${escapeHtml(err.message)}`);
+  } finally {
+    sendBtn.disabled = false;
+    sendBtn.textContent = 'Ask AI →';
+  }
 });
 
 async function init() {
@@ -141,13 +253,14 @@ function renderDrawerLists() {
 }
 
 async function loadChapter(id) {
-  el.main.innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Loading chapter...</p></div>`;
+  el.main.innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Opening chapter...</p></div>`;
   const res = await fetch(`./data/chapters/${id}.json?v=` + Date.now());
   state.currentChapter = await res.json();
   state.fcIndex = 0;
   state.fcFlipped = false;
   state.mcqSelections = {};
   window.location.hash = id;
+  el.doubtChapterLabel.textContent = `R${state.currentChapter.readingNumber}: ${state.currentChapter.title}`;
 
   const hasCards = Array.isArray(state.currentChapter.flashcards) && state.currentChapter.flashcards.length > 0;
   el.fcDot.classList.toggle('hidden', !hasCards);
@@ -222,7 +335,7 @@ async function renderNotes() {
 
     ${ch.los && ch.los.length ? `
       <div class="los-box">
-        <h3>🎯 Learning Outcome Statements (All Covered)</h3>
+        <h3>🎯 Learning Outcome Statements</h3>
         <ul class="los-list">
           ${ch.los.map(l => `<li><span class="los-id">${escapeHtml(l.id)}</span><span>${escapeHtml(l.text)}</span></li>`).join('')}
         </ul>
@@ -232,7 +345,7 @@ async function renderNotes() {
     ${diagramsHtml}
     ${sectionsHtml}
 
-    <button class="btn-primary" id="goToPracticeBtn">Test Your Knowledge (Fill-in-the-Blanks & MCQs) →</button>
+    <button class="btn-primary" id="goToPracticeBtn">Test Your Knowledge (5 Blanks · 2 MCQs · 5 Think Questions) →</button>
   `;
 
   document.getElementById('goToPracticeBtn')?.addEventListener('click', () => {
@@ -250,6 +363,7 @@ function renderPractice() {
   const ch = state.currentChapter;
   const fitbs = ch.fillInTheBlanks || [];
   const mcqs = ch.mcqs || [];
+  const openQs = ch.openEndedQuestions || [];
 
   const fitbHtml = fitbs.map((item, idx) => {
     let blankCounter = 0;
@@ -279,18 +393,31 @@ function renderPractice() {
     </div>
   `).join('');
 
+  const openHtml = openQs.map((q, idx) => `
+    <div class="open-card" id="open-card-${idx}">
+      <div><strong>Think Q${idx + 1}.</strong> ${escapeHtml(q.question)}</div>
+      <textarea class="open-textarea" placeholder="Write your reasoning here before revealing the model answer..."></textarea>
+      <button type="button" class="open-reveal-btn" data-open="${idx}">Check / Reveal Model Answer</button>
+      <div class="open-model-answer" id="open-ans-${idx}">
+        <strong>Model Answer:</strong> ${escapeHtml(q.modelAnswer)}
+      </div>
+    </div>
+  `).join('');
+
   el.main.innerHTML = `
     <div class="hero-card">
       <div class="hero-tags"><span class="tag day">Interactive Knowledge Check</span></div>
       <h1>${escapeHtml(ch.title)}</h1>
-      <p class="hero-summary">Submit your answers below for instant grading and explanations.</p>
+      <p class="hero-summary">5 Fill-in-the-Blanks, 2 MCQs, and 5 Think-Without-Options questions.</p>
     </div>
 
-    ${fitbs.length ? `<h2 class="quiz-section-title">✍️ Fill in the Blanks</h2>${fitbHtml}` : ''}
-    ${mcqs.length ? `<h2 class="quiz-section-title">🧠 Multiple Choice Questions</h2>${mcqHtml}` : ''}
+    ${fitbs.length ? `<h2 class="quiz-section-title">✍️ Fill in the Blanks (${fitbs.length})</h2>${fitbHtml}` : ''}
+    ${mcqs.length ? `<h2 class="quiz-section-title">🎯 Multiple Choice (${mcqs.length})</h2>${mcqHtml}` : ''}
 
-    <button class="btn-primary" id="submitQuizBtn">Submit & Grade Answers</button>
+    <button class="btn-primary" id="submitQuizBtn">Grade Fill-in-the-Blanks & MCQs</button>
     <div id="quizScoreArea"></div>
+
+    ${openQs.length ? `<h2 class="quiz-section-title">💭 Think & Explain — No Options (${openQs.length})</h2>${openHtml}` : ''}
   `;
 
   el.main.querySelectorAll('.mcq-option').forEach(btn => {
@@ -299,6 +426,15 @@ function renderPractice() {
       el.main.querySelectorAll(`.mcq-option[data-q="${qIdx}"]`).forEach(b => b.classList.remove('selected'));
       btn.classList.add('selected');
       state.mcqSelections[qIdx] = Number(btn.dataset.opt);
+    });
+  });
+
+  el.main.querySelectorAll('.open-reveal-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = btn.dataset.open;
+      const box = document.getElementById(`open-ans-${idx}`);
+      box.classList.toggle('show');
+      btn.textContent = box.classList.contains('show') ? 'Hide Model Answer' : 'Check / Reveal Model Answer';
     });
   });
 
@@ -348,7 +484,7 @@ function renderPractice() {
 
     const pct = total ? Math.round((correct / total) * 100) : 0;
     document.getElementById('quizScoreArea').innerHTML = `
-      <div class="score-banner">🎯 Score: ${correct} / ${total} (${pct}%)</div>
+      <div class="score-banner">🎯 Auto-Graded Score: ${correct} / ${total} (${pct}%)</div>
     `;
   });
 }
@@ -361,7 +497,7 @@ function renderFlashcards() {
       <div class="empty-fc">
         <h2>🌆 Evening Flashcards Coming at 5:00 PM</h2>
         <p style="color: var(--text-muted); margin-top: 8px;">
-          Read today's notes & complete the practice quiz first. At 5:00 PM IST, your AI workflow will publish revision flashcards for <strong>${escapeHtml(ch.title)}</strong> right here!
+          Read today's notes & complete the practice questions first. At 5:00 PM IST, revision flashcards for <strong>${escapeHtml(ch.title)}</strong> will appear here!
         </p>
       </div>
     `;

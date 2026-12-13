@@ -1,36 +1,36 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="warm">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#6366f1" />
+  <meta name="theme-color" content="#2d6a4f" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <title>CFA Level I Daily Prep</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div class="reading-progress-bar" id="readingProgress"></div>
 
-  <!-- Top Mobile-First Header -->
+  <!-- Top Header -->
   <header class="topbar">
     <div class="topbar-left">
       <button class="icon-btn" id="menuBtn" aria-label="Open chapters menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="15" y2="18"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="15" y2="18"/></svg>
       </button>
       <div class="brand">
         <span class="brand-badge">CFA L1</span>
-        <span class="brand-title">Daily Prep</span>
+        <span class="brand-title">Study Journal</span>
       </div>
     </div>
     <div class="topbar-right">
-      <span class="streak-pill" id="streakPill" title="Chapters completed">0 / 65</span>
-      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
-        <svg id="themeIconSun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <span class="streak-pill" id="streakPill" title="Chapters published">0 / 65</span>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle warm/dusk theme" title="Switch Warm Paper / Dusk">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       </button>
     </div>
   </header>
@@ -39,7 +39,7 @@
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
   <aside class="drawer" id="chapterDrawer">
     <div class="drawer-header">
-      <h2>Chapters</h2>
+      <h2>Curriculum</h2>
       <button class="icon-btn" id="closeDrawerBtn" aria-label="Close menu">✕</button>
     </div>
     <div class="book-filters" id="bookFilters">
@@ -58,9 +58,49 @@
   <main class="container" id="mainContent">
     <div class="loading-state" id="loadingState">
       <div class="spinner"></div>
-      <p>Loading today's CFA module...</p>
+      <p>Opening today's chapter...</p>
     </div>
   </main>
+
+  <!-- Always-Floating Right-Side AI Doubt Solver -->
+  <aside class="doubt-dock" id="doubtDock" aria-label="Ask AI Doubt Solver">
+    <button class="doubt-fab" id="doubtFab" title="Ask a doubt while reading">
+      <span class="doubt-fab-icon">💬</span>
+      <span class="doubt-fab-label">Ask Doubt</span>
+    </button>
+
+    <div class="doubt-panel" id="doubtPanel">
+      <div class="doubt-header">
+        <div>
+          <strong>Ask AI Tutor</strong>
+          <span class="doubt-sub" id="doubtChapterLabel">Current Chapter</span>
+        </div>
+        <div class="doubt-actions">
+          <button class="mini-icon-btn" id="doubtKeyBtn" title="Configure Gemini API Key">⚙</button>
+          <button class="mini-icon-btn" id="doubtCloseBtn" title="Minimize">✕</button>
+        </div>
+      </div>
+
+      <div class="doubt-key-box hidden" id="doubtKeyBox">
+        <p>Paste a free <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Gemini API key</a> (saved only in your browser) for live AI answers:</p>
+        <div class="doubt-key-row">
+          <input type="password" id="geminiKeyInput" placeholder="AIza..." />
+          <button class="btn-small" id="saveKeyBtn">Save</button>
+        </div>
+      </div>
+
+      <div class="doubt-messages" id="doubtMessages">
+        <div class="doubt-msg bot">
+          Stuck on a concept, formula, or example? Type your question below—I have this chapter's full context loaded.
+        </div>
+      </div>
+
+      <form class="doubt-form" id="doubtForm">
+        <textarea id="doubtInput" rows="2" placeholder="Ask about any concept in this chapter..." required></textarea>
+        <button type="submit" class="doubt-send-btn" id="doubtSendBtn">Ask AI →</button>
+      </form>
+    </div>
+  </aside>
 
   <!-- Bottom Mobile Tab Bar -->
   <nav class="bottom-nav" id="bottomNav">

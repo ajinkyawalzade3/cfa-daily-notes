@@ -217,6 +217,13 @@
         "Sarbanes-Oxley|SOX"
       ],
       "explanation": "Enforced by the SEC, Sarbanes-Oxley (SOX) strengthens auditor independence and internal control attestation."
+    },
+    {
+      "prompt": "In an audit report, subjective or challenging accounting choices with high misstatement risk are highlighted under ___ Audit Matters internationally (or Critical Audit Matters in the U.S.).",
+      "answers": [
+        "Key"
+      ],
+      "explanation": "International reports call them Key Audit Matters (KAMs); U.S. reports call them Critical Audit Matters (CAMs)."
     }
   ],
   "mcqs": [
@@ -231,16 +238,6 @@
       "explanation": "Providing reasonable assurance that financial statements are free of material errors is the role of an external auditor, not a financial analyst. (LOS 27.b)"
     },
     {
-      "question": "Information about accounting estimates, assumptions, and methods chosen for reporting is most likely found in:",
-      "options": [
-        "the auditor's opinion.",
-        "financial statement notes.",
-        "management discussion and analysis."
-      ],
-      "correctIndex": 1,
-      "explanation": "Footnotes (financial statement notes) disclose accounting methods, assumptions, and estimates used by management. (LOS 27.c)"
-    },
-    {
       "question": "If an auditor finds that a company's financial statements have made a specific exception to applicable accounting principles, she is most likely to issue a:",
       "options": [
         "dissenting opinion.",
@@ -249,46 +246,28 @@
       ],
       "correctIndex": 2,
       "explanation": "A qualified opinion is issued when statements make specific exceptions to applicable accounting standards. (LOS 27.c)"
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Why is 'determining whether a security is suitable for a client' NOT part of the 6-step financial statement analysis framework, and what are the actual 6 steps in order?",
+      "modelAnswer": "Suitability belongs to an investment advisory relationship, whereas financial statement analysis is a generic analytical process. The 6 steps are: (1) State objective & context, (2) Gather data, (3) Process data, (4) Analyze & interpret, (5) Report conclusions/recommendations, and (6) Update the analysis periodically."
     },
     {
-      "question": "Information about elections of members to a company's board of directors is most likely found in:",
-      "options": [
-        "a 10-Q filing.",
-        "a proxy statement.",
-        "footnotes to the financial statements."
-      ],
-      "correctIndex": 1,
-      "explanation": "Proxy statements cover matters requiring a shareholder vote, including board elections and executive compensation. (LOS 27.c)"
+      "question": "Explain the difference between a standard-setting body and a regulatory authority, and clarify IOSCO's role in global markets.",
+      "modelAnswer": "Standard-setting bodies (like FASB and IASB) are private-sector organizations that create accounting rules, but they cannot legally enforce them. Regulatory authorities (like the SEC and FCA) are government agencies with legal enforcement power. IOSCO is not a regulator itself, but its member regulators oversee >95% of world markets to harmonize cross-border rules around 3 goals: protecting investors, ensuring fair/efficient/transparent markets, and reducing systemic risk."
     },
     {
-      "question": "Which of these steps is least likely to be a part of the financial statement analysis framework?",
-      "options": [
-        "State the purpose and context of the analysis.",
-        "Determine whether the company's securities are suitable for the client.",
-        "Adjust the financial statement data and compare the company to its industry peers."
-      ],
-      "correctIndex": 1,
-      "explanation": "Determining client suitability is an investment advisory function, not one of the 6 steps of the financial statement analysis framework. (LOS 27.a)"
+      "question": "A company's MD&A sounds very optimistic about next year's margins, while the footnotes reveal a change in depreciation assumptions. Which source should you trust more and why?",
+      "modelAnswer": "Trust the footnotes more as a baseline of verified fact—footnotes are audited along with the primary financial statements and disclose exact accounting methods, estimates, and contingencies. Parts of management commentary (MD&A) may be unaudited and reflect management's forward-looking perspective."
     },
     {
-      "question": "Which of the following is least likely to be a part of segment disclosure?",
-      "options": [
-        "Segment sales.",
-        "Segment cost of goods sold.",
-        "Segment earnings."
-      ],
-      "correctIndex": 1,
-      "explanation": "Firms must disclose segment revenue and a measure of profit/loss, assets/liabilities, D&A, etc., but not detailed line items like segment COGS. (LOS 27.c)"
+      "question": "When an auditor adds an 'explanatory paragraph' about the going concern assumption, what does that signal to you as an analyst even if the opinion is otherwise unqualified?",
+      "modelAnswer": "It signals a probable material loss or severe doubt about whether the company can continue operating for the foreseeable future, where the exact loss amount cannot yet be reasonably estimated. Even with a clean opinion, this is a major red flag requiring deep liquidity and solvency analysis."
     },
     {
-      "question": "Which of the following sources of information is most likely to be classified as a proprietary third-party source?",
-      "options": [
-        "Research reports prepared by analysts.",
-        "Trade journals.",
-        "Statistics produced by government agencies."
-      ],
-      "correctIndex": 0,
-      "explanation": "Sell-side analyst research reports are proprietary third-party sources, whereas trade journals and government statistics are public third-party sources. (LOS 27.e)"
+      "question": "Why should an analyst treat an issuer's earnings call differently from its 10-K filing, and how does it fit alongside third-party sources?",
+      "modelAnswer": "An earnings call is an issuer source that is unaudited—management may frame results favorably—whereas a 10-K contains audited financial statements and footnotes. Analysts cross-check unaudited issuer commentary against audited filings, public third-party stats (e.g., government data), proprietary third-party research (sell-side reports, Bloomberg), and primary research."
     }
   ],
   "flashcards": []
