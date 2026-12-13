@@ -130,6 +130,10 @@ function buildChapterContext() {
   if (!ch) return '';
   const parts = [`Chapter: ${ch.title} (Book ${ch.bookNumber}, Reading ${ch.readingNumber})`];
   if (ch.overview) parts.push(`Overview: ${ch.overview}`);
+  if (ch.glossary && ch.glossary.length) {
+    parts.push('\nGlossary:');
+    ch.glossary.forEach(g => parts.push(`- ${g.term} (${g.fullForm}): ${g.meaning || ''}`));
+  }
   (ch.sections || []).forEach(s => {
     parts.push(`\n## ${s.title}`);
     (s.points || []).forEach(p => parts.push(`- ${p.replace(/<[^>]+>/g, '')}`));
@@ -140,43 +144,13 @@ function buildChapterContext() {
   return parts.join('\n');
 }
 
-function localFallbackAnswer(q) {
-  const ch = state.currentChapter;
-  if (!ch) return 'Load a chapter first so I can answer based on it.';
-  const terms = q.toLowerCase().split(/\s+/).filter(w => w.length > 3);
-  const matches = [];
-  (ch.sections || []).forEach(s => {
-    const hay = (s.title + ' ' + (s.points || []).join(' ')).toLowerCase();
-    const score = terms.reduce((acc, t) => acc + (hay.includes(t) ? 1 : 0), 0);
-    if (score > 0) matches.push({ score, s });
-  });
-  matches.sort((a, b) => b.score - a.score);
-  if (matches.length) {
-    const top = matches[0].s;
-    const snippet = (top.points || []).slice(0, 2).join('<br>• ');
-    return `<strong>From "${escapeHtml(top.title)}":</strong><br>• ${snippet}<br><br><em>Tip: Click ⚙ above to add a free Gemini API key for full conversational AI explanations.</em>`;
-  }
-  return `I couldn't find an exact keyword match in this chapter. Click <strong>⚙</strong> above to add a free Gemini API key so I can explain any concept in depth!`;
-}
-
-document.getElementById('doubtForm').addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const question = el.doubtInput.value.trim();
-  if (!question) return;
-  el.doubtInput.value = '';
-  appendDoubtMsg('user', escapeHtml(question));
-
-  if (!state.geminiKey) {
-    appendDoubtMsg('bot', localFallbackAnswer(question));
-    return;
-  }
-
+async function askGemini(question) {
   const sendBtn = document.getElementById('doubtSendBtn');
   sendBtn.disabled = true;
-  sendBtn.textContent = 'Thinking...';
+  sendBtn.textContent = 'Asking Gemini...';
 
   try {
-    const prompt = `You are a crisp, friendly CFA Level I tutor. Answer the student's doubt clearly using simple language and a quick example if helpful, grounded in this chapter:\n\n${buildChapterContext()}\n\nStudent's question: ${question}`;
+    const prompt = `You are a clear, patient CFA Level I tutor. A student is reading this chapter and has a doubt. Explain it step-by-step in simple, intuitive language with a concrete example if helpful, grounded in this chapter:\n\n${buildChapterContext()}\n\nStudent's question: ${question}`;
     const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(state.geminiKey)}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -190,14 +164,31 @@ document.getElementById('doubtForm').addEventListener('submit', async (e) => {
         .replace(/\n/g, '<br>');
       appendDoubtMsg('bot', formatted);
     } else {
-      appendDoubtMsg('bot', `API error: ${escapeHtml(data?.error?.message || 'No response received.')}`);
+      appendDoubtMsg('bot', `Gemini API error: ${escapeHtml(data?.error?.message || 'No response received. Check your API key in ⚙.')}`);
     }
   } catch (err) {
-    appendDoubtMsg('bot', `Network error: ${escapeHtml(err.message)}`);
+    appendDoubtMsg('bot', `Network error reaching Gemini: ${escapeHtml(err.message)}`);
   } finally {
     sendBtn.disabled = false;
-    sendBtn.textContent = 'Ask AI →';
+    sendBtn.textContent = 'Ask Gemini →';
   }
+}
+
+document.getElementById('doubtForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const question = el.doubtInput.value.trim();
+  if (!question) return;
+
+  if (!state.geminiKey) {
+    el.doubtKeyBox.classList.remove('hidden');
+    appendDoubtMsg('bot', 'Please paste your Gemini API key above (in ⚙) and click Save—every doubt is sent directly to Gemini for a full explanation.');
+    document.getElementById('geminiKeyInput').focus();
+    return;
+  }
+
+  el.doubtInput.value = '';
+  appendDoubtMsg('user', escapeHtml(question));
+  await askGemini(question);
 });
 
 async function init() {
@@ -476,6 +467,21 @@ async function renderNotes() {
         <ul class="los-list">
           ${ch.los.map(l => `<li><span class="los-id">${escapeHtml(l.id)}</span><span>${escapeHtml(l.text)}</span></li>`).join('')}
         </ul>
+      </div>
+    ` : ''}
+
+    ${ch.glossary && ch.glossary.length ? `
+      <div class="glossary-box">
+        <h3>📖 Glossary &amp; Full Forms</h3>
+        <div class="glossary-grid">
+          ${ch.glossary.map(g => `
+            <div class="glossary-item">
+              <div class="glossary-term">${escapeHtml(g.term)}</div>
+              <div class="glossary-full">${escapeHtml(g.fullForm)}</div>
+              ${g.meaning ? `<div class="glossary-meaning">${escapeHtml(g.meaning)}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
       </div>
     ` : ''}
 

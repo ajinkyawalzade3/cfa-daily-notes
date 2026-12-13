@@ -309,6 +309,49 @@ code, .formula-code, .mono {
   font-size: 0.95rem;
 }
 
+/* Glossary & Full Forms Box */
+.glossary-box {
+  background: var(--ochre-soft);
+  border: 1px solid rgba(166, 110, 20, 0.25);
+  border-left: 5px solid var(--ochre);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 20px;
+}
+.glossary-box h3 {
+  font-size: 1.05rem;
+  color: var(--ochre);
+  margin-bottom: 10px;
+}
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+.glossary-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+}
+.glossary-term {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  color: var(--terracotta);
+  font-size: 0.84rem;
+}
+.glossary-full {
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 2px;
+}
+.glossary-meaning {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
 /* LOS Pill Strip */
 .los-box {
   background: var(--teal-soft);
