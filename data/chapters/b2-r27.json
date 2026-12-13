@@ -1,0 +1,249 @@
+{
+  "id": "b2-r27",
+  "dayIndex": 1,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 27,
+  "title": "Introduction to Financial Statement Analysis",
+  "readTime": "14 min read",
+  "publishedAt": "2026-12-13T08:00:00+05:30",
+  "overview": "Build the foundation of financial statement analysis: the 6-step analytical framework, standard-setters vs. regulators, footnotes & segment disclosures, audit opinions, and external information sources.",
+  "los": [
+    { "id": "27.a", "text": "Describe the steps in the financial statement analysis framework." },
+    { "id": "27.b", "text": "Describe the roles of financial statement analysis." },
+    { "id": "27.c", "text": "Describe the importance of regulatory filings, financial statement notes and supplementary information, management's commentary, and audit reports." },
+    { "id": "27.d", "text": "Describe implications for financial analysis of alternative financial reporting systems and the importance of monitoring developments in financial reporting standards." },
+    { "id": "27.e", "text": "Describe information sources that analysts use in financial statement analysis besides annual and interim financial reports." }
+  ],
+  "diagrams": [
+    {
+      "title": "The 6-Step Financial Statement Analysis Framework",
+      "caption": "Every equity, credit, or corporate-action analysis follows this continuous loop.",
+      "mermaid": "flowchart LR\n  S1[\"1. State Objective & Context\"] --> S2[\"2. Gather Data\"]\n  S2 --> S3[\"3. Process Data\"]\n  S3 --> S4[\"4. Analyze & Interpret\"]\n  S4 --> S5[\"5. Report Conclusions\"]\n  S5 --> S6[\"6. Update Analysis\"]\n  S6 -.->|Periodic Review| S1"
+    },
+    {
+      "title": "Financial Reporting Ecosystem & Audit Outcomes",
+      "caption": "How standard-setters, regulators, disclosures, and audit opinions fit together.",
+      "mermaid": "flowchart TD\n  R[\"Reporting Ecosystem\"] --> SS[\"Standard-Setters (Private)\"]\n  R --> REG[\"Regulators (Government)\"]\n  R --> AUD[\"Independent Audit Opinions\"]\n  SS --> FASB[\"FASB → U.S. GAAP\"]\n  SS --> IASB[\"IASB → IFRS / IAS\"]\n  REG --> SEC[\"SEC (U.S.) / FCA (UK)\"]\n  REG --> IOSCO[\"IOSCO (>95% Markets)\"]\n  AUD --> UNQ[\"Unqualified (Clean)\"]\n  AUD --> QUAL[\"Qualified (Exceptions)\"]\n  AUD --> ADV[\"Adverse (Nonconforming)\"]\n  AUD --> DISC[\"Disclaimer (Scope Limit)\"]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "The 6-Step Financial Statement Analysis Framework (LOS 27.a)",
+      "points": [
+        "<strong>1. State Objective & Context:</strong> Define the exact questions to answer, output format, available resources, and timeline.",
+        "<strong>2. Gather Data:</strong> Collect financial statements, industry/macro data, and talk to management, suppliers, and customers (including site visits).",
+        "<strong>3. Process Data:</strong> Adjust financial statements for comparability, compute ratios, run statistical analysis, and build common-size statements or graphs.",
+        "<strong>4. Analyze & Interpret:</strong> Use processed data to answer Step 1's questions and form evidence-backed conclusions/recommendations.",
+        "<strong>5. Report Conclusions:</strong> Communicate clearly to the intended audience while complying with CFA Code & Standards.",
+        "<strong>6. Update Analysis:</strong> Repeat periodically and revise recommendations as new information arrives."
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Exam Trap",
+          "text": "<strong>Determining client suitability</strong> (e.g., whether a stock fits a client's risk tolerance) is <em>not</em> one of the 6 steps of the financial statement analysis framework—that only applies in an advisory relationship."
+        }
+      ],
+      "example": {
+        "title": "Applying the 6 Steps to a Credit Decision",
+        "scenario": "A credit analyst is asked to decide within 5 days whether to extend a $50M revolving credit line to a mid-sized manufacturer.",
+        "solution": "1) <strong>Objective:</strong> Assess 3-year debt service capacity in a 4-page credit memo. 2) <strong>Gather:</strong> Pull 5 years of 10-Ks, industry peer data, and interview the CFO. 3) <strong>Process:</strong> Capitalize operating leases if needed, build common-size statements, compute interest coverage & Debt/EBITDA. 4) <strong>Analyze:</strong> Stress-test cash flows under a 10% revenue drop. 5) <strong>Report:</strong> Issue credit memo recommending approval with a leverage covenant. 6) <strong>Update:</strong> Re-evaluate quarterly upon 10-Q filings."
+      }
+    },
+    {
+      "title": "Roles of Financial Reporting vs. Analysis (LOS 27.b)",
+      "points": [
+        "<strong>Financial Reporting:</strong> How companies present financial performance and position to external users (investors, creditors, regulators).",
+        "<strong>Financial Statement Analysis:</strong> Using financial statements + other relevant data to make <strong>economic decisions</strong>—such as buying/recommending securities, extending trade or bank credit, or assigning credit ratings.",
+        "Analysts evaluate <strong>past performance</strong> and <strong>current financial position</strong> to forecast future profitability, cash-flow generation, and risk factors."
+      ],
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "External vs. Internal Users",
+          "text": "This curriculum focuses on <strong>external analysts</strong>. Company management also performs financial analysis, but relies on internal reports formatted differently and unavailable to outsiders."
+        }
+      ],
+      "example": {
+        "title": "Investor vs. Bank Credit Analyst",
+        "scenario": "Two analysts examine the exact same annual report of a retail chain.",
+        "solution": "The <strong>equity analyst</strong> focuses on revenue growth, margin expansion, and ROE to estimate intrinsic share value. The <strong>bank credit analyst</strong> focuses on cash flow stability, working capital liquidity, and existing debt covenants to decide whether to extend a 2-year loan."
+      }
+    },
+    {
+      "title": "Standard-Setters vs. Regulators & Filings (LOS 27.c)",
+      "points": [
+        "<strong>Standard-Setting Bodies (Private Sector):</strong> Establish accounting rules. <strong>FASB</strong> sets <strong>U.S. GAAP</strong>; <strong>IASB</strong> sets <strong>IFRS</strong> (older standards are called <strong>IAS</strong>).",
+        "<strong>Regulatory Authorities (Government):</strong> Enforce compliance legally—e.g., <strong>SEC</strong> (U.S.) and <strong>FCA</strong> (UK). Most belong to <strong>IOSCO</strong> (not a regulator itself, but coordinates >95% of world markets).",
+        "<strong>IOSCO's 3 Core Objectives:</strong> (1) Protect investors, (2) Ensure fair, efficient, and transparent markets, (3) Reduce systemic risk.",
+        "<strong>Sarbanes-Oxley Act of 2002 (SOX):</strong> Enforced by the SEC. Bars external auditors from certain paid non-audit services (independence), requires executives to certify fair presentation & internal controls, and requires external auditors to attest to internal control effectiveness.",
+        "<strong>Proxy Statements:</strong> Filed when shareholder votes are needed—rich source for board elections/qualifications, executive compensation, management qualifications, and stock option issuances.",
+        "<strong>European Union (EU):</strong> All EU countries must report under IFRS; <strong>ESMA</strong> coordinates securities regulation across member states."
+      ],
+      "example": {
+        "title": "Where to Find Executive Pay & Board Votes",
+        "scenario": "You want to check if a U.S. public company's CEO compensation is tied to EPS targets and review nominees for the Board of Directors.",
+        "solution": "Check the company's <strong>Proxy Statement</strong> (filed with the SEC ahead of the annual shareholder meeting), not the 10-Q or footnotes."
+      }
+    },
+    {
+      "title": "Footnotes, Segment Data & Management Commentary (LOS 27.c)",
+      "points": [
+        "<strong>Financial Statement Notes (Footnotes):</strong> Audited disclosures that explain basis of presentation (fiscal period, GAAP/IFRS, consolidation), accounting methods/assumptions/estimates, acquisitions/disposals, legal actions, employee benefits, contingencies, related-party transactions, and post-balance-sheet events.",
+        "<strong>Segment Disclosures:</strong> A reportable operating/geographic segment accounts for <strong>&gt;10%</strong> of company revenues, assets, or income, and reported segments must cover at least <strong>75%</strong> of external sales.",
+        "<strong>Required Segment Items:</strong> External & intersegment revenue, profit/loss measure, assets & liabilities, interest revenue/expense, PP&E/intangible acquisitions, D&A, other noncash expenses, income tax expense, and equity-accounted investment results. (Note: detailed COGS is <em>not</em> required.)",
+        "<strong>Management Commentary (MD&A):</strong> Discusses business nature, trends, liquidity, capital resources, material inflation effects, off-balance-sheet/contractual obligations, critical accounting judgments, and planned capex/divestitures. <em>Warning: some parts may be unaudited!</em>"
+      ],
+      "example": {
+        "title": "Boeing's Business Segment Reporting (Book Example)",
+        "scenario": "In its annual report, Boeing organizes disclosures by products and services so analysts can model distinct risk/return drivers.",
+        "solution": "Boeing reports five principal segments: <strong>Commercial Airplanes</strong>, <strong>Boeing Capital (BCC)</strong>, and three <strong>Defense, Space & Security (BDS)</strong> segments—Boeing Military Aircraft (BMA), Network & Space Systems (N&SS), and Global Services & Support (GS&S). Analysts use each segment's revenue growth and margins to build a more accurate consolidated forecast."
+      }
+    },
+    {
+      "title": "Audit Reports & Internal Controls (LOS 27.c)",
+      "points": [
+        "<strong>Audit Objective:</strong> Independent CPA firm provides an opinion on the fairness, reliability, and conformity of financial statements (reasonable assurance of no material errors).",
+        "<strong>3 Parts of Standard Opinion:</strong> (1) Management prepares statements; auditor performs independent review. (2) Auditing standards followed -> reasonable assurance. (3) Statements follow GAAP/IFRS with reasonable estimates (plus consistency note if methods changed).",
+        "<strong>Key / Critical Audit Matters (KAMs / CAMs):</strong> Highlights subjective, challenging, or judgment-heavy accounting choices with higher misstatement risk.",
+        "<strong>Explanatory Paragraph:</strong> Added when a material loss is probable but cannot be reasonably estimated (e.g., <strong>going concern</strong> doubts, asset valuation, litigation)."
+      ],
+      "tables": [
+        {
+          "headers": ["Audit Opinion", "Meaning", "Analyst Takeaway"],
+          "rows": [
+            ["Unqualified (Clean)", "Free from material omissions & errors", "Standard baseline; still check KAMs/CAMs"],
+            ["Qualified", "Specific exception(s) to accounting standards", "Read exception details & adjust figures"],
+            ["Adverse", "Not presented fairly; materially nonconforming", "Major red flag—statements unreliable"],
+            ["Disclaimer", "Auditor unable to express opinion (scope limit)", "Severe uncertainty / lack of access"]
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Exam Trap",
+          "text": "Any opinion other than Unqualified is called a <strong>modified opinion</strong>. Management—not the auditor—is responsible for maintaining effective <strong>internal controls</strong> (the U.S. auditor simply expresses an opinion on them)."
+        }
+      ],
+      "example": {
+        "title": "Interpreting a Modified Audit Opinion",
+        "scenario": "A company refuses to write down obsolete inventory that violates U.S. GAAP, though the rest of its financial statements are properly presented.",
+        "solution": "Because there is a specific, isolated exception to accounting principles rather than pervasive misstatement, the auditor issues a <strong>qualified opinion</strong> explaining the inventory exception."
+      }
+    },
+    {
+      "title": "Alternative Reporting Systems & External Sources (LOS 27.d & 27.e)",
+      "points": [
+        "<strong>IFRS vs. U.S. GAAP:</strong> Despite IASB–FASB convergence efforts, key differences remain—analysts must adjust when comparing firms across jurisdictions.",
+        "<strong>Evolving Standards:</strong> New financial products/transactions may not fit existing rules neatly. Monitor IASB (ifrs.org), FASB (fasb.org), CFA Institute position papers, and company disclosures.",
+        "<strong>4 Categories of Non-Filing Information Sources:</strong>",
+        "1) <em>Issuer Sources (usually unaudited):</em> Earnings calls, earnings guidance, ad hoc presentations, press releases, investor relations.",
+        "2) <em>Public Third-Party:</em> Free industry reports, whitepapers, trade journals, government economic stats, media/social media.",
+        "3) <em>Proprietary Third-Party:</em> Sell-side analyst reports, Bloomberg/Wind/FactSet data, paid industry consultancies.",
+        "4) <em>Proprietary Primary Research:</em> Analyst-commissioned studies, hands-on product testing, specialist consultants."
+      ],
+      "example": {
+        "title": "Classifying Information Sources",
+        "scenario": "An analyst reads a Goldman Sachs equity research report, checks U.S. Bureau of Labor Statistics wage data, and listens to Apple's Q3 earnings call.",
+        "solution": "Goldman Sachs report = <strong>Proprietary third-party</strong>; BLS statistics = <strong>Public third-party</strong>; Apple's earnings call = <strong>Issuer source (unaudited)</strong>."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "In the United States, the ___ establishes U.S. GAAP, whereas internationally the ___ establishes IFRS.",
+      "answers": ["FASB", "IASB"],
+      "explanation": "FASB (Financial Accounting Standards Board) sets U.S. GAAP; IASB (International Accounting Standards Board) sets IFRS."
+    },
+    {
+      "prompt": "A reportable operating segment must account for more than ___% of company revenues, assets, or income, and reported segments must cover at least ___% of external sales.",
+      "answers": ["10", "75"],
+      "explanation": "The 10% significance threshold and 75% external revenue coverage rule govern segment disclosures."
+    },
+    {
+      "prompt": "An auditor issues a ___ opinion when statements contain a specific exception to accounting standards, and an ___ opinion when statements are materially nonconforming.",
+      "answers": ["qualified", "adverse"],
+      "explanation": "Qualified = specific exception; Adverse = not fairly presented / materially nonconforming."
+    },
+    {
+      "prompt": "The ___ Act of 2002 requires executives to certify financial statements and prohibits external auditors from providing certain paid non-audit services.",
+      "answers": ["Sarbanes-Oxley|SOX"],
+      "explanation": "Enforced by the SEC, Sarbanes-Oxley (SOX) strengthens auditor independence and internal control attestation."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following statements least accurately describes a role of financial statement analysis?",
+      "options": [
+        "Use the information in financial statements to make economic decisions.",
+        "Provide reasonable assurance that the financial statements are free of material errors.",
+        "Evaluate an entity's financial position and past performance to form opinions about its future ability to earn profits and generate cash flow."
+      ],
+      "correctIndex": 1,
+      "explanation": "Providing reasonable assurance that financial statements are free of material errors is the role of an external auditor, not a financial analyst. (LOS 27.b)"
+    },
+    {
+      "question": "Information about accounting estimates, assumptions, and methods chosen for reporting is most likely found in:",
+      "options": [
+        "the auditor's opinion.",
+        "financial statement notes.",
+        "management discussion and analysis."
+      ],
+      "correctIndex": 1,
+      "explanation": "Footnotes (financial statement notes) disclose accounting methods, assumptions, and estimates used by management. (LOS 27.c)"
+    },
+    {
+      "question": "If an auditor finds that a company's financial statements have made a specific exception to applicable accounting principles, she is most likely to issue a:",
+      "options": [
+        "dissenting opinion.",
+        "cautionary note.",
+        "qualified opinion."
+      ],
+      "correctIndex": 2,
+      "explanation": "A qualified opinion is issued when statements make specific exceptions to applicable accounting standards. (LOS 27.c)"
+    },
+    {
+      "question": "Information about elections of members to a company's board of directors is most likely found in:",
+      "options": [
+        "a 10-Q filing.",
+        "a proxy statement.",
+        "footnotes to the financial statements."
+      ],
+      "correctIndex": 1,
+      "explanation": "Proxy statements cover matters requiring a shareholder vote, including board elections and executive compensation. (LOS 27.c)"
+    },
+    {
+      "question": "Which of these steps is least likely to be a part of the financial statement analysis framework?",
+      "options": [
+        "State the purpose and context of the analysis.",
+        "Determine whether the company's securities are suitable for the client.",
+        "Adjust the financial statement data and compare the company to its industry peers."
+      ],
+      "correctIndex": 1,
+      "explanation": "Determining client suitability is an investment advisory function, not one of the 6 steps of the financial statement analysis framework. (LOS 27.a)"
+    },
+    {
+      "question": "Which of the following is least likely to be a part of segment disclosure?",
+      "options": [
+        "Segment sales.",
+        "Segment cost of goods sold.",
+        "Segment earnings."
+      ],
+      "correctIndex": 1,
+      "explanation": "Firms must disclose segment revenue and a measure of profit/loss, assets/liabilities, D&A, etc., but not detailed line items like segment COGS. (LOS 27.c)"
+    },
+    {
+      "question": "Which of the following sources of information is most likely to be classified as a proprietary third-party source?",
+      "options": [
+        "Research reports prepared by analysts.",
+        "Trade journals.",
+        "Statistics produced by government agencies."
+      ],
+      "correctIndex": 0,
+      "explanation": "Sell-side analyst research reports are proprietary third-party sources, whereas trade journals and government statistics are public third-party sources. (LOS 27.e)"
+    }
+  ],
+  "flashcards": []
+}

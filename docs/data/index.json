@@ -1,0 +1,92 @@
+{
+  "updatedAt": "2026-12-13T06:06:53.801Z",
+  "currentChapterId": "b2-r27",
+  "totalCatalogChapters": 65,
+  "publishedCount": 1,
+  "publishedChapters": [
+    {
+      "id": "b2-r27",
+      "dayIndex": 1,
+      "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+      "readingNumber": 27,
+      "title": "Introduction to Financial Statement Analysis",
+      "publishedAt": "2026-12-13T08:00:00+05:30",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 11
+    }
+  ],
+  "upcomingChapters": [
+    {
+      "id": "b2-r28",
+      "dayIndex": 2,
+      "bookNumber": 2,
+      "readingNumber": 28,
+      "title": "Analyzing Income Statements"
+    },
+    {
+      "id": "b2-r29",
+      "dayIndex": 3,
+      "bookNumber": 2,
+      "readingNumber": 29,
+      "title": "Analyzing Balance Sheets"
+    },
+    {
+      "id": "b2-r30",
+      "dayIndex": 4,
+      "bookNumber": 2,
+      "readingNumber": 30,
+      "title": "Analyzing Statements Of Cash Flows I"
+    },
+    {
+      "id": "b2-r31",
+      "dayIndex": 5,
+      "bookNumber": 2,
+      "readingNumber": 31,
+      "title": "Analyzing Statements Of Cash Flows II"
+    },
+    {
+      "id": "b2-r32",
+      "dayIndex": 6,
+      "bookNumber": 2,
+      "readingNumber": 32,
+      "title": "Analysis Of Inventories"
+    },
+    {
+      "id": "b2-r33",
+      "dayIndex": 7,
+      "bookNumber": 2,
+      "readingNumber": 33,
+      "title": "Analysis Of Long-Term Assets"
+    },
+    {
+      "id": "b2-r34",
+      "dayIndex": 8,
+      "bookNumber": 2,
+      "readingNumber": 34,
+      "title": "Topics In Long-Term Liabilities And Equity"
+    },
+    {
+      "id": "b2-r35",
+      "dayIndex": 9,
+      "bookNumber": 2,
+      "readingNumber": 35,
+      "title": "Analysis Of Income Taxes"
+    },
+    {
+      "id": "b2-r36",
+      "dayIndex": 10,
+      "bookNumber": 2,
+      "readingNumber": 36,
+      "title": "Financial Reporting Quality"
+    },
+    {
+      "id": "b2-r37",
+      "dayIndex": 11,
+      "bookNumber": 2,
+      "readingNumber": 37,
+      "title": "Financial Analysis Techniques"
+    }
+  ]
+}
