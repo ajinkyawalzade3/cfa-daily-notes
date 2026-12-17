@@ -151,7 +151,7 @@ async function askGemini(question) {
 
   try {
     const prompt = `You are a clear, patient CFA Level I tutor. A student is reading this chapter and has a doubt. Explain it step-by-step in simple, intuitive language with a concrete example if helpful, grounded in this chapter:\n\n${buildChapterContext()}\n\nStudent's question: ${question}`;
-    const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(state.geminiKey)}`, {
+    const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(state.geminiKey)}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),

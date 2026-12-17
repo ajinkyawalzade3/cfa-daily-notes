@@ -20,7 +20,7 @@ const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 const progress = JSON.parse(fs.readFileSync(progressPath, 'utf8'));
 
 async function callGeminiJson(prompt) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
   const resp = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
