@@ -9,29 +9,108 @@
   "publishedAt": "2026-12-13T08:00:00+05:30",
   "overview": "Build the foundation of financial statement analysis: the 6-step analytical framework, standard-setters vs. regulators, footnotes & segment disclosures, audit opinions, and external information sources.",
   "glossary": [
-    { "term": "FASB", "fullForm": "Financial Accounting Standards Board", "meaning": "Private-sector U.S. standard-setter that establishes U.S. GAAP." },
-    { "term": "U.S. GAAP", "fullForm": "United States Generally Accepted Accounting Principles", "meaning": "Accounting rules and standards used in the United States." },
-    { "term": "IASB", "fullForm": "International Accounting Standards Board", "meaning": "Private-sector international body that sets IFRS." },
-    { "term": "IFRS / IAS", "fullForm": "International Financial Reporting Standards / International Accounting Standards", "meaning": "Global accounting standards (IAS are older IASB standards)." },
-    { "term": "SEC", "fullForm": "Securities and Exchange Commission", "meaning": "U.S. government regulatory authority enforcing securities laws and SOX." },
-    { "term": "FCA", "fullForm": "Financial Conduct Authority", "meaning": "United Kingdom financial regulatory authority." },
-    { "term": "IOSCO", "fullForm": "International Organization of Securities Commissions", "meaning": "Global association of national securities regulators (>95% of world markets)." },
-    { "term": "SOX", "fullForm": "Sarbanes-Oxley Act of 2002", "meaning": "U.S. law enforcing auditor independence and executive internal-control certification." },
-    { "term": "EU / ESMA", "fullForm": "European Union / European Securities and Markets Authority", "meaning": "EU requires IFRS; ESMA coordinates securities regulation across EU states." },
-    { "term": "MD&A", "fullForm": "Management Discussion and Analysis", "meaning": "Management commentary on trends, liquidity, risks, and critical accounting judgments." },
-    { "term": "PP&E", "fullForm": "Property, Plant, and Equipment", "meaning": "Long-term tangible operating assets disclosed in segment and balance sheet notes." },
-    { "term": "D&A", "fullForm": "Depreciation and Amortization", "meaning": "Non-cash expense allocating the cost of tangible (PP&E) and intangible assets." },
-    { "term": "KAMs / CAMs", "fullForm": "Key Audit Matters / Critical Audit Matters", "meaning": "Most subjective or misstatement-prone accounting choices highlighted in audit reports." },
-    { "term": "10-K / 10-Q", "fullForm": "Annual Report (Form 10-K) / Quarterly Report (Form 10-Q)", "meaning": "Core periodic financial filings submitted to the U.S. SEC." },
-    { "term": "ROE", "fullForm": "Return on Equity", "meaning": "Profitability ratio measuring net income generated per dollar of shareholders' equity." },
-    { "term": "EBITDA", "fullForm": "Earnings Before Interest, Taxes, Depreciation, and Amortization", "meaning": "Operating cash-flow proxy used in credit and leverage analysis." }
+    {
+      "term": "FASB",
+      "fullForm": "Financial Accounting Standards Board",
+      "meaning": "Private-sector U.S. standard-setter that establishes U.S. GAAP."
+    },
+    {
+      "term": "U.S. GAAP",
+      "fullForm": "United States Generally Accepted Accounting Principles",
+      "meaning": "Accounting rules and standards used in the United States."
+    },
+    {
+      "term": "IASB",
+      "fullForm": "International Accounting Standards Board",
+      "meaning": "Private-sector international body that sets IFRS."
+    },
+    {
+      "term": "IFRS / IAS",
+      "fullForm": "International Financial Reporting Standards / International Accounting Standards",
+      "meaning": "Global accounting standards (IAS are older IASB standards)."
+    },
+    {
+      "term": "SEC",
+      "fullForm": "Securities and Exchange Commission",
+      "meaning": "U.S. government regulatory authority enforcing securities laws and SOX."
+    },
+    {
+      "term": "FCA",
+      "fullForm": "Financial Conduct Authority",
+      "meaning": "United Kingdom financial regulatory authority."
+    },
+    {
+      "term": "IOSCO",
+      "fullForm": "International Organization of Securities Commissions",
+      "meaning": "Global association of national securities regulators (>95% of world markets)."
+    },
+    {
+      "term": "SOX",
+      "fullForm": "Sarbanes-Oxley Act of 2002",
+      "meaning": "U.S. law enforcing auditor independence and executive internal-control certification."
+    },
+    {
+      "term": "EU / ESMA",
+      "fullForm": "European Union / European Securities and Markets Authority",
+      "meaning": "EU requires IFRS; ESMA coordinates securities regulation across EU states."
+    },
+    {
+      "term": "MD&A",
+      "fullForm": "Management Discussion and Analysis",
+      "meaning": "Management commentary on trends, liquidity, risks, and critical accounting judgments."
+    },
+    {
+      "term": "PP&E",
+      "fullForm": "Property, Plant, and Equipment",
+      "meaning": "Long-term tangible operating assets disclosed in segment and balance sheet notes."
+    },
+    {
+      "term": "D&A",
+      "fullForm": "Depreciation and Amortization",
+      "meaning": "Non-cash expense allocating the cost of tangible (PP&E) and intangible assets."
+    },
+    {
+      "term": "KAMs / CAMs",
+      "fullForm": "Key Audit Matters / Critical Audit Matters",
+      "meaning": "Most subjective or misstatement-prone accounting choices highlighted in audit reports."
+    },
+    {
+      "term": "10-K / 10-Q",
+      "fullForm": "Annual Report (Form 10-K) / Quarterly Report (Form 10-Q)",
+      "meaning": "Core periodic financial filings submitted to the U.S. SEC."
+    },
+    {
+      "term": "ROE",
+      "fullForm": "Return on Equity",
+      "meaning": "Profitability ratio measuring net income generated per dollar of shareholders' equity."
+    },
+    {
+      "term": "EBITDA",
+      "fullForm": "Earnings Before Interest, Taxes, Depreciation, and Amortization",
+      "meaning": "Operating cash-flow proxy used in credit and leverage analysis."
+    }
   ],
   "los": [
-    { "id": "27.a", "text": "Describe the steps in the financial statement analysis framework." },
-    { "id": "27.b", "text": "Describe the roles of financial statement analysis." },
-    { "id": "27.c", "text": "Describe the importance of regulatory filings, financial statement notes and supplementary information, management's commentary, and audit reports." },
-    { "id": "27.d", "text": "Describe implications for financial analysis of alternative financial reporting systems and the importance of monitoring developments in financial reporting standards." },
-    { "id": "27.e", "text": "Describe information sources that analysts use in financial statement analysis besides annual and interim financial reports." }
+    {
+      "id": "27.a",
+      "text": "Describe the steps in the financial statement analysis framework."
+    },
+    {
+      "id": "27.b",
+      "text": "Describe the roles of financial statement analysis."
+    },
+    {
+      "id": "27.c",
+      "text": "Describe the importance of regulatory filings, financial statement notes and supplementary information, management's commentary, and audit reports."
+    },
+    {
+      "id": "27.d",
+      "text": "Describe implications for financial analysis of alternative financial reporting systems and the importance of monitoring developments in financial reporting standards."
+    },
+    {
+      "id": "27.e",
+      "text": "Describe information sources that analysts use in financial statement analysis besides annual and interim financial reports."
+    }
   ],
   "diagrams": [
     {
@@ -129,12 +208,32 @@
       ],
       "tables": [
         {
-          "headers": ["Audit Opinion", "Meaning", "Analyst Takeaway"],
+          "headers": [
+            "Audit Opinion",
+            "Meaning",
+            "Analyst Takeaway"
+          ],
           "rows": [
-            ["Unqualified (Clean)", "Free from material omissions & errors", "Standard baseline; still check KAMs/CAMs"],
-            ["Qualified", "Specific exception(s) to accounting standards", "Read exception details & adjust figures"],
-            ["Adverse", "Not presented fairly; materially nonconforming", "Major red flag—statements unreliable"],
-            ["Disclaimer", "Auditor unable to express opinion (scope limit)", "Severe uncertainty / lack of access"]
+            [
+              "Unqualified (Clean)",
+              "Free from material omissions & errors",
+              "Standard baseline; still check KAMs/CAMs"
+            ],
+            [
+              "Qualified",
+              "Specific exception(s) to accounting standards",
+              "Read exception details & adjust figures"
+            ],
+            [
+              "Adverse",
+              "Not presented fairly; materially nonconforming",
+              "Major red flag—statements unreliable"
+            ],
+            [
+              "Disclaimer",
+              "Auditor unable to express opinion (scope limit)",
+              "Severe uncertainty / lack of access"
+            ]
           ]
         }
       ],
@@ -172,27 +271,40 @@
   "fillInTheBlanks": [
     {
       "prompt": "In the United States, the ___ establishes U.S. GAAP, whereas internationally the ___ establishes IFRS.",
-      "answers": ["FASB", "IASB"],
+      "answers": [
+        "FASB",
+        "IASB"
+      ],
       "explanation": "FASB (Financial Accounting Standards Board) sets U.S. GAAP; IASB (International Accounting Standards Board) sets IFRS."
     },
     {
       "prompt": "A reportable operating segment must account for more than ___% of company revenues, assets, or income, and reported segments must cover at least ___% of external sales.",
-      "answers": ["10", "75"],
+      "answers": [
+        "10",
+        "75"
+      ],
       "explanation": "The 10% significance threshold and 75% external revenue coverage rule govern segment disclosures."
     },
     {
       "prompt": "An auditor issues a ___ opinion when statements contain a specific exception to accounting standards, and an ___ opinion when statements are materially nonconforming.",
-      "answers": ["qualified", "adverse"],
+      "answers": [
+        "qualified",
+        "adverse"
+      ],
       "explanation": "Qualified = specific exception; Adverse = not fairly presented / materially nonconforming."
     },
     {
       "prompt": "The ___ Act of 2002 requires executives to certify financial statements and prohibits external auditors from providing certain paid non-audit services.",
-      "answers": ["Sarbanes-Oxley|SOX"],
+      "answers": [
+        "Sarbanes-Oxley|SOX"
+      ],
       "explanation": "Enforced by the SEC, Sarbanes-Oxley (SOX) strengthens auditor independence and internal control attestation."
     },
     {
       "prompt": "In an audit report, subjective or challenging accounting choices with high misstatement risk are highlighted under ___ Audit Matters internationally (or Critical Audit Matters in the U.S.).",
-      "answers": ["Key"],
+      "answers": [
+        "Key"
+      ],
       "explanation": "International reports call them Key Audit Matters (KAMs); U.S. reports call them Critical Audit Matters (CAMs)."
     }
   ],
@@ -240,5 +352,76 @@
       "modelAnswer": "An earnings call is an issuer source that is unaudited—management may frame results favorably—whereas a 10-K contains audited financial statements and footnotes. Analysts cross-check unaudited issuer commentary against audited filings, public third-party stats (e.g., government data), proprietary third-party research (sell-side reports, Bloomberg), and primary research."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What are the 6 steps of the financial statement analysis framework in order?",
+      "back": "1. State Objective & Context\n2. Gather Data\n3. Process Data\n4. Analyze & Interpret\n5. Report Conclusions\n6. Update Analysis"
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Is determining client suitability part of the 6-step financial statement analysis framework?",
+      "back": "No! Client suitability only applies in an advisory relationship, not in the standard financial statement analysis framework."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do equity analysts and bank credit analysts differ in their focus when reviewing the same financial statements?",
+      "back": "Equity analysts focus on revenue growth, margin expansion, and ROE for intrinsic share value. Credit analysts focus on cash flow stability, working capital, and covenants to assess debt service capacity."
+    },
+    {
+      "tag": "Formula",
+      "front": "What are the two quantitative thresholds for segment disclosures under IFRS and U.S. GAAP?",
+      "back": "1. A reportable segment must account for >10% of revenue, assets, or operating profit/loss.\n2. Reported segments in aggregate must cover at least 75% of external sales."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is the primary difference between standard-setting bodies and regulatory authorities?",
+      "back": "Standard-setting bodies (e.g., FASB, IASB) are private-sector organizations that establish accounting rules. Regulatory authorities (e.g., SEC, FCA) are government bodies that legally enforce compliance."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the 3 core objectives of IOSCO (International Organization of Securities Commissions)?",
+      "back": "1. Protect investors\n2. Ensure fair, efficient, and transparent markets\n3. Reduce systemic risk"
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the three main mandates introduced by the Sarbanes-Oxley Act of 2002 (SOX)?",
+      "back": "1. Auditor independence (bars external auditors from certain non-audit services)\n2. Executive certification of fair presentation and internal controls\n3. External auditor attestation on internal control effectiveness"
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Who is responsible for maintaining effective internal controls within a company?",
+      "back": "Management! The external auditor merely expresses an opinion on them, they do not maintain them."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Match the 4 types of audit opinions with their basic meanings.",
+      "back": "• Unqualified (Clean): Free from material errors.\n• Qualified: Except for a specific item, statements comply.\n• Adverse: Not presented fairly; materially nonconforming.\n• Disclaimer: Auditor unable to express an opinion due to scope limitation."
+    },
+    {
+      "tag": "Concept",
+      "front": "When does an auditor issue an explanatory paragraph (e.g., regarding 'going concern')?",
+      "back": "When a material loss is probable but cannot be reasonably estimated, or when there is substantial doubt about the entity's ability to continue as a going concern."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are Key Audit Matters (KAMs) / Critical Audit Matters (CAMs)?",
+      "back": "Disclosures in the audit report highlighting the most subjective, challenging, or judgment-heavy accounting choices that carry a higher risk of misstatement."
+    },
+    {
+      "tag": "Concept",
+      "front": "Where can an analyst find detailed information regarding executive compensation, board elections, and proxy voting?",
+      "back": "The Proxy Statement (filed ahead of the annual shareholder meeting)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is the Management Discussion and Analysis (MD&A) and what is its main caveat?",
+      "back": "It covers management commentary on trends, liquidity, capital resources, and critical accounting judgments. Caveat: parts of the MD&A may be unaudited."
+    },
+    {
+      "tag": "Concept",
+      "front": "How are information sources categorized outside of formal regulatory filings?",
+      "back": "1. Issuer Sources (unaudited: earnings calls, IR)\n2. Public Third-Party (industry reports, government stats)\n3. Proprietary Third-Party (sell-side reports, Bloomberg)\n4. Proprietary Primary Research (analyst surveys, product testing)"
+    }
+  ]
 }

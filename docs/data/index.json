@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:52:26.502Z",
+  "updatedAt": "2026-12-17T10:24:31.251Z",
   "currentChapterId": "b2-r27",
   "totalCatalogChapters": 65,
   "publishedCount": 1,
@@ -12,8 +12,8 @@
       "readingNumber": 27,
       "title": "Introduction to Financial Statement Analysis",
       "publishedAt": "2026-12-13T08:00:00+05:30",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],

@@ -352,5 +352,76 @@
       "modelAnswer": "An earnings call is an issuer source that is unaudited—management may frame results favorably—whereas a 10-K contains audited financial statements and footnotes. Analysts cross-check unaudited issuer commentary against audited filings, public third-party stats (e.g., government data), proprietary third-party research (sell-side reports, Bloomberg), and primary research."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What are the 6 steps of the financial statement analysis framework in order?",
+      "back": "1. State Objective & Context\n2. Gather Data\n3. Process Data\n4. Analyze & Interpret\n5. Report Conclusions\n6. Update Analysis"
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Is determining client suitability part of the 6-step financial statement analysis framework?",
+      "back": "No! Client suitability only applies in an advisory relationship, not in the standard financial statement analysis framework."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do equity analysts and bank credit analysts differ in their focus when reviewing the same financial statements?",
+      "back": "Equity analysts focus on revenue growth, margin expansion, and ROE for intrinsic share value. Credit analysts focus on cash flow stability, working capital, and covenants to assess debt service capacity."
+    },
+    {
+      "tag": "Formula",
+      "front": "What are the two quantitative thresholds for segment disclosures under IFRS and U.S. GAAP?",
+      "back": "1. A reportable segment must account for >10% of revenue, assets, or operating profit/loss.\n2. Reported segments in aggregate must cover at least 75% of external sales."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is the primary difference between standard-setting bodies and regulatory authorities?",
+      "back": "Standard-setting bodies (e.g., FASB, IASB) are private-sector organizations that establish accounting rules. Regulatory authorities (e.g., SEC, FCA) are government bodies that legally enforce compliance."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the 3 core objectives of IOSCO (International Organization of Securities Commissions)?",
+      "back": "1. Protect investors\n2. Ensure fair, efficient, and transparent markets\n3. Reduce systemic risk"
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the three main mandates introduced by the Sarbanes-Oxley Act of 2002 (SOX)?",
+      "back": "1. Auditor independence (bars external auditors from certain non-audit services)\n2. Executive certification of fair presentation and internal controls\n3. External auditor attestation on internal control effectiveness"
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Who is responsible for maintaining effective internal controls within a company?",
+      "back": "Management! The external auditor merely expresses an opinion on them, they do not maintain them."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Match the 4 types of audit opinions with their basic meanings.",
+      "back": "• Unqualified (Clean): Free from material errors.\n• Qualified: Except for a specific item, statements comply.\n• Adverse: Not presented fairly; materially nonconforming.\n• Disclaimer: Auditor unable to express an opinion due to scope limitation."
+    },
+    {
+      "tag": "Concept",
+      "front": "When does an auditor issue an explanatory paragraph (e.g., regarding 'going concern')?",
+      "back": "When a material loss is probable but cannot be reasonably estimated, or when there is substantial doubt about the entity's ability to continue as a going concern."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are Key Audit Matters (KAMs) / Critical Audit Matters (CAMs)?",
+      "back": "Disclosures in the audit report highlighting the most subjective, challenging, or judgment-heavy accounting choices that carry a higher risk of misstatement."
+    },
+    {
+      "tag": "Concept",
+      "front": "Where can an analyst find detailed information regarding executive compensation, board elections, and proxy voting?",
+      "back": "The Proxy Statement (filed ahead of the annual shareholder meeting)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is the Management Discussion and Analysis (MD&A) and what is its main caveat?",
+      "back": "It covers management commentary on trends, liquidity, capital resources, and critical accounting judgments. Caveat: parts of the MD&A may be unaudited."
+    },
+    {
+      "tag": "Concept",
+      "front": "How are information sources categorized outside of formal regulatory filings?",
+      "back": "1. Issuer Sources (unaudited: earnings calls, IR)\n2. Public Third-Party (industry reports, government stats)\n3. Proprietary Third-Party (sell-side reports, Bloomberg)\n4. Proprietary Primary Research (analyst surveys, product testing)"
+    }
+  ]
 }
