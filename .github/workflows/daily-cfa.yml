@@ -1,0 +1,70 @@
+name: CFA Daily Cloud Automation
+
+on:
+  schedule:
+    # 8:00 AM IST = 02:30 UTC
+    - cron: '30 2 * * *'
+    # 5:00 PM IST = 11:30 UTC
+    - cron: '30 11 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (morning notes or evening flashcards)'
+        required: true
+        default: 'morning'
+        type: choice
+        options:
+          - morning
+          - evening
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Determine mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run_mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "30 11 * * *" ]; then
+            echo "run_mode=evening" >> $GITHUB_OUTPUT
+          else
+            echo "run_mode=morning" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Generate CFA content via Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SOURCE_REPO: ${{ secrets.SOURCE_REPO }}
+          SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          GDRIVE_FILES_JSON: ${{ secrets.GDRIVE_FILES_JSON }}
+          GDRIVE_API_KEY: ${{ secrets.GDRIVE_API_KEY }}
+        run: |
+          if [ "${{ steps.mode.outputs.run_mode }}" = "evening" ]; then
+            node scripts/cloud-generate.mjs --evening
+          else
+            node scripts/cloud-generate.mjs --morning
+          fi
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "CFA Daily Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/ docs/data/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: publish daily CFA ${{ steps.mode.outputs.run_mode }} update"
+            git push
+          fi
