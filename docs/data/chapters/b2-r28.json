@@ -1,0 +1,322 @@
+{
+  "id": "b2-r28",
+  "dayIndex": 2,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 28,
+  "title": "Analyzing Income Statements",
+  "readTime": "25 min read",
+  "publishedAt": "2026-12-18T03:13:28.307Z",
+  "overview": "This reading explores the mechanics of income statement presentation and analysis, focusing on revenue recognition under the converged five-step model, expense recognition principles including capitalization versus expensing, nonrecurring items, and diluted earnings per share calculations.",
+  "glossary": [
+    {
+      "term": "EPS",
+      "fullForm": "Earnings Per Share",
+      "meaning": "A company's profitability expressed on a per-share basis for common stock."
+    },
+    {
+      "term": "GAAP",
+      "fullForm": "Generally Accepted Accounting Principles",
+      "meaning": "Standardized accounting rules and procedures used for financial reporting in the United States."
+    },
+    {
+      "term": "IFRS",
+      "fullForm": "International Financial Reporting Standards",
+      "meaning": "Globally recognized high-quality accounting standards issued by the International Accounting Standards Board (IASB)."
+    },
+    {
+      "term": "COGS",
+      "fullForm": "Cost of Goods Sold",
+      "meaning": "The direct costs attributable to the production of the goods sold or services provided."
+    },
+    {
+      "term": "PP&E",
+      "fullForm": "Property, Plant, and Equipment",
+      "meaning": "Tangible long-term assets used in operations to produce goods and services."
+    },
+    {
+      "term": "EBIT",
+      "fullForm": "Earnings Before Interest and Taxes",
+      "meaning": "Operating profit before accounting for interest expense and income taxes."
+    },
+    {
+      "term": "CFO",
+      "fullForm": "Cash Flow from Operating Activities",
+      "meaning": "The cash generated or consumed by a company's core business operations."
+    },
+    {
+      "term": "CFI",
+      "fullForm": "Cash Flow from Investing Activities",
+      "meaning": "Cash flows resulting from the acquisition and disposal of long-term assets and investments."
+    },
+    {
+      "term": "ROE",
+      "fullForm": "Return on Equity",
+      "meaning": "Net income divided by average stockholders' equity, measuring return generated on owner's investment."
+    },
+    {
+      "term": "MD&A",
+      "fullForm": "Management Discussion and Analysis",
+      "meaning": "A section of an annual report providing management's perspective on financial performance and future outlook."
+    }
+  ],
+  "los": [
+    {
+      "id": "28.a",
+      "text": "Describe general principles of revenue recognition, specific revenue recognition applications, and implications of revenue recognition choices for financial analysis."
+    },
+    {
+      "id": "28.b",
+      "text": "Describe general principles of expense recognition, specific expense recognition applications, and implications of expense recognition choices for financial analysis and contrast costs that are capitalized versus those that are expensed in the period in which they are incurred."
+    },
+    {
+      "id": "28.c",
+      "text": "Describe the financial reporting treatment and analysis of non-recurring items (including discontinued operations, unusual or infrequent items) and changes in accounting policies."
+    },
+    {
+      "id": "28.d",
+      "text": "Describe how earnings per share is calculated and calculate and interpret a company's basic and diluted earnings per share for companies with simple and complex capital structures including those with antidilutive securities."
+    },
+    {
+      "id": "28.e",
+      "text": "Evaluate a company's financial performance using common-size income statements and financial ratios based on the income statement."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Five-Step Revenue Recognition Process",
+      "caption": "The converged IFRS 15 and US GAAP framework for recognizing revenue from contracts with customers.",
+      "mermaid": "flowchart TD\n    A[\"Step 1: Identify Contract(s)\"] --> B[\"Step 2: Identify Performance Obligations\"]\n    B --> C[\"Step 3: Determine Transaction Price\"]\n    C --> D[\"Step 4: Allocate Price to Obligations\"]\n    D --> E[\"Step 5: Recognize Revenue as Obligations Satisfied\"]"
+    },
+    {
+      "title": "Capitalization vs. Expensing Financial Statement Impact",
+      "caption": "Comparison of initial and subsequent impacts of choosing to capitalize versus immediately expense an expenditure.",
+      "mermaid": "flowchart TD\n    X[\"Expenditure Choice\"] --> Y[\"Capitalize\"]\n    X --> Z[\"Expense\"]\n    Y --> Y1[\"Initial Period: Higher Assets, Higher Net Income, Higher CFO\"]\n    Y --> Y2[\"Subsequent Periods: Lower Net Income due to Depreciation\"]\n    Z --> Z1[\"Initial Period: Lower Assets, Lower Net Income, Lower CFO\"]\n    Z --> Z2[\"Subsequent Periods: Higher Net Income (no depreciation)\"]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Revenue Recognition Principles",
+      "points": [
+        "Under accrual accounting, revenue is recognized when <strong>earned</strong>, which may differ from when cash is collected.",
+        "IFRS and U.S. GAAP converged standards utilize a principles-based <strong>five-step revenue recognition process</strong>.",
+        "<strong>Step 1:</strong> Identify the contract(s) with a customer where collectability is probable.",
+        "<strong>Step 2:</strong> Identify separate or <strong>distinct performance obligations</strong>.",
+        "<strong>Step 3:</strong> Determine the <strong>transaction price</strong> (fixed or variable consideration).",
+        "<strong>Step 4:</strong> Allocate the transaction price to each performance obligation.",
+        "<strong>Step 5:</strong> Recognize revenue when (or as) the entity satisfies a performance obligation by transferring <strong>control</strong> of the good or service."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Principal vs. Agent Revenue",
+          "text": "Principals report gross revenue and corresponding cost of goods sold. Agents report only their net commission as revenue, significantly altering gross profit margins."
+        }
+      ],
+      "example": {
+        "title": "Long-Term Contract Percentage of Completion",
+        "scenario": "A contractor builds a warehouse for $10 million with estimated total costs of $8 million. In Year 1, the builder incurs $4 million in costs.",
+        "solution": "Progress achieved in Year 1 is $4M / $8M = 50%. Recognized revenue is 50% × $10 million = $5 million."
+      }
+    },
+    {
+      "title": "Expense Recognition and Capitalization",
+      "points": [
+        "Expenses are recognized in the period the economic benefits are consumed under the <strong>matching principle</strong>, expensing as incurred, or capitalization.",
+        "<strong>Capitalization</strong> records an expenditure as an asset on the balance sheet, expensing it over time via <strong>depreciation, depletion, or amortization</strong>.",
+        "<strong>Period costs</strong> (e.g., administrative overhead, rent) cannot be directly tied to revenue generation and are expensed immediately as incurred.",
+        "An accounting policy that defers expense recognition is considered <strong>aggressive</strong>, while recognizing expenses earlier is <strong>conservative</strong>.",
+        "Under <strong>IFRS</strong>, research costs are expensed as incurred, but <strong>development costs</strong> may be capitalized once technical feasibility and commercial viability criteria are met. Under <strong>U.S. GAAP</strong>, both R&D are generally expensed immediately (except software development for sale)."
+      ],
+      "tables": {
+        "headers": [
+          "Financial Metric",
+          "Capitalization vs Expensing (Year 1)",
+          "Capitalization vs Expensing (Later Years)"
+        ],
+        "rows": [
+          [
+            "Net Income",
+            "Higher under Capitalization",
+            "Lower under Capitalization"
+          ],
+          [
+            "Total Assets",
+            "Higher under Capitalization",
+            "Converges"
+          ],
+          [
+            "CFO",
+            "Higher under Capitalization (CFI outflow)",
+            "Lower under Capitalization"
+          ],
+          [
+            "ROE",
+            "Higher under Capitalization",
+            "Lower under Capitalization"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Capitalized Interest Treatment",
+          "text": "Interest capitalized during asset construction is reported as an investing cash outflow, not an operating interest expense. Analysts must add it back when calculating interest coverage ratios."
+        }
+      ],
+      "example": {
+        "title": "Capitalizing vs. Expensing Equipment",
+        "scenario": "Northwood Corp. purchases equipment for $250,000 (including freight and taxes), pays $10,000 to install it, and $7,500 to train employees.",
+        "solution": "Capitalize equipment cost and installation ($260,000) because they provide future economic benefits and prepare the asset for use. Immediately expense training costs ($7,500) and regular maintenance ($35,000) as operating expenses."
+      }
+    },
+    {
+      "title": "Nonrecurring Items and Accounting Changes",
+      "points": [
+        "<strong>Unusual or infrequent items</strong> (e.g., asset write-downs, restructuring charges) are reported before tax within income from continuing operations.",
+        "<strong>Discontinued operations</strong> are business segments management has decided to dispose of or has disposed of during the year. They are reported <strong>net of tax below income from continuing operations</strong> and are excluded when forecasting future earnings.",
+        "<strong>Changes in accounting policies</strong> (e.g., inventory cost method) require <strong>retrospective application</strong> (restating prior-period financial statements) to ensure comparability.",
+        "<strong>Changes in accounting estimates</strong> (e.g., asset useful life or salvage value) are applied <strong>prospectively</strong> with no restatement of prior financial statements.",
+        "<strong>Prior-period adjustments</strong> correct accounting errors and require retrospective application."
+      ],
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "Retrospective vs Prospective",
+          "text": "Retrospective application restates past statements (used for policy changes and errors). Prospective application affects only current and future periods (used for estimate changes)."
+        }
+      ],
+      "example": {
+        "title": "Classification of Discontinued Operations",
+        "scenario": "A manufacturing firm operates a distinct retail division which it officially put up for sale on October 1st. How should its operating income be reported?",
+        "solution": "The operating income of the retail division from the start of the year until sale/disposal is reported net of tax below income from continuing operations as part of discontinued operations."
+      }
+    },
+    {
+      "title": "Earnings Per Share (EPS)",
+      "points": [
+        "<strong>Basic EPS</strong> measures per-share earnings available to common stockholders: `(Net Income - Preferred Dividends) / Weighted Average Number of Common Shares`.",
+        "Stock dividends and stock splits are applied <strong>retroactively</strong> to all shares outstanding prior to the event, as well as to prior-period weighted average shares.",
+        "A <strong>complex capital structure</strong> includes potentially dilutive securities (options, warrants, convertible bonds, convertible preferred stock), requiring the calculation of <strong>Diluted EPS</strong>.",
+        "The <strong>'if-converted' method</strong> tests convertible securities: if converted at the start of the period, preferred dividends are added back to the numerator (for preferred stock) or after-tax interest savings are added back (for convertible debt).",
+        "The <strong>treasury stock method</strong> assumes proceeds from exercising dilutive stock options/warrants are used to repurchase common shares at the average market price."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Antidilutive Rule",
+          "text": "A security is dilutive only if its conversion or exercise decreases EPS. If it increases EPS, it is antidilutive and must be excluded from diluted EPS calculations."
+        }
+      ],
+      "example": {
+        "title": "Diluted EPS with Convertible Preferred Stock",
+        "scenario": "ZZZ Corp reports net income of $4.35 million, 2 million common shares outstanding, and 7% preferred stock with $5 million par value, convertible into 550,000 common shares. Preferred dividends equal $350,000.",
+        "solution": "Basic EPS = ($4.35M - $0.35M) / 2M = $2.00. Diluted EPS assumes conversion: Numerator = $4.35M (no preferred dividend deducted); Denominator = 2,000,000 + 550,000 = 2,550,000 shares. Diluted EPS = $4.35M / 2.55M = $1.71. Since $1.71 < $2.00, the preferred stock is dilutive."
+      }
+    },
+    {
+      "title": "Common-Size Income Statements and Margins",
+      "points": [
+        "A <strong>vertical common-size income statement</strong> expresses every line item as a percentage of <strong>revenue (sales)</strong>, eliminating firm size differences for time-series and cross-sectional analysis.",
+        "Income tax expense is best evaluated as a percentage of pretax income, known as the <strong>effective tax rate</strong>.",
+        "<strong>Gross profit margin</strong> (`Gross Profit / Revenue`) measures pricing power and production efficiency.",
+        "<strong>Operating profit margin</strong> (`Operating Profit / Revenue`) measures profitability after operating expenses.",
+        "<strong>Net profit margin</strong> (`Net Income / Revenue`) measures bottom-line profitability after all expenses including interest and taxes."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Key Profitability Margins",
+          "text": "Gross Profit Margin = Gross Profit / Revenue | Operating Profit Margin = EBIT / Revenue | Net Profit Margin = Net Income / Revenue"
+        }
+      ],
+      "example": {
+        "title": "Common-Size Analysis",
+        "scenario": "Company A has Revenue of $100M, COGS of $60M, and Net Income of $10M. Company B has Revenue of $10M, COGS of $4M, and Net Income of $2M.",
+        "solution": "Common-size Net Profit Margin: Company A = $10M / $100M = 10%. Company B = $2M / $10M = 20%. Company B is more profitable on a relative common-size percentage basis."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "Under accrual accounting, revenues are recognized when ___ rather than when cash is collected.",
+      "answers": [
+        "earned"
+      ],
+      "explanation": "Revenue recognition depends on being earned through the transfer of goods or services, regardless of the timing of cash flows."
+    },
+    {
+      "prompt": "Capitalizing an expenditure results in higher net income in the acquisition period compared to ___ the expenditure immediately.",
+      "answers": [
+        "expensing"
+      ],
+      "explanation": "Expensing charges the entire cost against income immediately, whereas capitalization spreads the cost over future periods via depreciation or amortization."
+    },
+    {
+      "prompt": "Discontinued operations are reported net of tax below income from continuing operations and do not affect ___ earnings.",
+      "answers": [
+        "future"
+      ],
+      "explanation": "Because discontinued operations are nonrecurring, analysts exclude them when forecasting future earnings."
+    },
+    {
+      "prompt": "A change in an accounting estimate is applied ___ with no restatement of prior financial statements.",
+      "answers": [
+        "prospectively"
+      ],
+      "explanation": "Estimate changes reflect new information and apply only to current and future periods."
+    },
+    {
+      "prompt": "Securities that would increase EPS if converted to common stock are classified as ___ and are excluded from diluted EPS.",
+      "answers": [
+        "antidilutive"
+      ],
+      "explanation": "Only dilutive securities that reduce EPS are included in the calculation of diluted EPS."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following events requires retrospective restatement of prior-period financial statements under IFRS and U.S. GAAP?",
+      "options": [
+        "A change in the estimated useful life of a manufacturing plant asset",
+        "A correction of a material error made in previous financial statements",
+        "A change in bad debt expense percentage based on recent customer defaults"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correction of an accounting error, as well as changes in accounting principles, require retrospective application and restatement of prior periods. Changes in estimates are applied prospectively."
+    },
+    {
+      "question": "A company has basic EPS of $3.00. It has outstanding stock options with an exercise price below the average market price of the common stock. When calculating diluted EPS, the company should account for these options using:",
+      "options": [
+        "the treasury stock method.",
+        "the if-converted method.",
+        "retroactive share weighting."
+      ],
+      "correctIndex": 0,
+      "explanation": "Stock options and warrants are accounted for using the treasury stock method, which assumes proceeds from exercise are used to repurchase shares in the open market."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain the difference between acting as a principal versus an agent in revenue recognition, and discuss how this classification affects gross profit margin.",
+      "modelAnswer": "A principal is responsible for providing the good or service and bears inventory and credit risk, recognizing gross revenue and corresponding COGS. An agent arranges for another party to provide the good or service, recognizing only the net commission as revenue. While gross profit dollars remain identical under both treatments, acting as an agent results in a 100% gross profit margin because revenue equals gross profit, whereas acting as a principal results in a lower gross profit margin."
+    },
+    {
+      "question": "Contrast the impact of capitalizing an expenditure versus expensing it on a company's financial statements in the year of acquisition and in subsequent years.",
+      "modelAnswer": "In the acquisition year, capitalization results in higher net income, higher total assets, higher equity, higher CFO (as cash outflow is classified in CFI), and higher ROE compared to expensing. In subsequent years, capitalization results in lower net income (due to depreciation expense) and converging asset/equity balances compared to expensing."
+    },
+    {
+      "question": "Why do financial statement analysts exclude discontinued operations when forecasting a company's future earnings?",
+      "modelAnswer": "Discontinued operations represent business segments that management has sold or disposed of (or plans to dispose of). Because these operations are physically and operationally distinct and will no longer generate cash flows or earnings for the company moving forward, analysts exclude them to obtain a clear view of sustainable earnings from continuing operations."
+    },
+    {
+      "question": "Describe the 'if-converted' method used in calculating diluted EPS for convertible bonds.",
+      "modelAnswer": "The if-converted method assumes that convertible bonds were converted into common stock at the beginning of the reporting period. In the numerator, the after-tax interest expense saved (interest multiplied by 1 minus the tax rate) is added back to earnings available to common shareholders. In the denominator, the number of common shares created upon conversion is added to the weighted average shares outstanding."
+    },
+    {
+      "question": "What is the primary purpose of preparing vertical common-size income statements, and how do they assist financial analysts?",
+      "modelAnswer": "Vertical common-size income statements express every line item as a percentage of revenue, which standardizes the financial statement by eliminating the effects of absolute firm size. This allows analysts to conduct effective time-series analysis (comparing a firm's cost and margin trends over multiple years) and cross-sectional analysis (comparing a firm's operational efficiency and strategy directly against industry peers)."
+    }
+  ],
+  "flashcards": []
+}
