@@ -54,6 +54,12 @@ function escapeHtml(str = '') {
     .replace(/"/g, '&quot;');
 }
 
+function asArray(val) {
+  if (Array.isArray(val)) return val;
+  if (val && typeof val === 'object') return [val];
+  return [];
+}
+
 function toggleDrawer(open) {
   el.drawer.classList.toggle('open', open);
   el.backdrop.classList.toggle('open', open);
@@ -268,8 +274,12 @@ async function loadChapter(id) {
 
 function renderCurrentTab() {
   if (!state.currentChapter) return;
-  if (state.activeTab === 'notes') renderNotes();
-  else renderFlashcards();
+  try {
+    if (state.activeTab === 'notes') renderNotes();
+    else renderFlashcards();
+  } catch (err) {
+    el.main.innerHTML = `<div class="empty-fc"><h2>Render Error</h2><p>${escapeHtml(err.message)}</p></div>`;
+  }
 }
 
 function buildPracticeHtml(ch) {
@@ -410,7 +420,7 @@ function wirePracticeHandlers(ch) {
 
 async function renderNotes() {
   const ch = state.currentChapter;
-  const diagramsHtml = (ch.diagrams || []).map((d, i) => `
+  const diagramsHtml = asArray(ch.diagrams).map((d, i) => `
     <div class="diagram-card">
       <h3>📊 ${escapeHtml(d.title)}</h3>
       <p class="diagram-caption">${escapeHtml(d.caption || '')}</p>
@@ -420,24 +430,24 @@ async function renderNotes() {
     </div>
   `).join('');
 
-  const sectionsHtml = (ch.sections || []).map((sec, idx) => `
+  const sectionsHtml = asArray(ch.sections).map((sec, idx) => `
     <section class="concept-card">
       <div class="concept-header">
         <div class="concept-num">${idx + 1}</div>
         <h2>${escapeHtml(sec.title)}</h2>
       </div>
       <ul class="theory-points">
-        ${(sec.points || []).map(p => `<li>${p}</li>`).join('')}
+        ${asArray(sec.points).map(p => `<li>${p}</li>`).join('')}
       </ul>
-      ${(sec.tables || []).map(t => `
+      ${asArray(sec.tables).filter(t => t && Array.isArray(t.headers) && Array.isArray(t.rows)).map(t => `
         <div class="table-wrap">
           <table>
             <thead><tr>${t.headers.map(h => `<th>${escapeHtml(h)}</th>`).join('')}</tr></thead>
-            <tbody>${t.rows.map(r => `<tr>${r.map(cell => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+            <tbody>${t.rows.map(r => `<tr>${asArray(r).map(cell => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
           </table>
         </div>
       `).join('')}
-      ${(sec.callouts || []).map(c => `
+      ${asArray(sec.callouts).map(c => `
         <div class="callout ${escapeHtml(c.type || 'trap')}">
           <div class="callout-title">${escapeHtml(c.label || c.type)}</div>
           <div>${c.text}</div>
