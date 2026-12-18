@@ -1,5 +1,3 @@
-import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-
 const state = {
   index: null,
   currentChapter: null,
@@ -14,7 +12,8 @@ const state = {
 };
 
 function initMermaid() {
-  mermaid.initialize({
+  if (!window.mermaid) return;
+  window.mermaid.initialize({
     startOnLoad: false,
     theme: state.theme === 'dusk' ? 'dark' : 'neutral',
     securityLevel: 'loose',
@@ -247,19 +246,24 @@ function renderDrawerLists() {
 
 async function loadChapter(id) {
   el.main.innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Opening chapter...</p></div>`;
-  const res = await fetch(`./data/chapters/${id}.json?v=` + Date.now());
-  state.currentChapter = await res.json();
-  state.fcIndex = 0;
-  state.fcFlipped = false;
-  state.mcqSelections = {};
-  window.location.hash = id;
-  el.doubtChapterLabel.textContent = `R${state.currentChapter.readingNumber}: ${state.currentChapter.title}`;
+  try {
+    const res = await fetch(`./data/chapters/${id}.json?v=` + Date.now());
+    if (!res.ok) throw new Error(`HTTP ${res.status} loading ${id}.json`);
+    state.currentChapter = await res.json();
+    state.fcIndex = 0;
+    state.fcFlipped = false;
+    state.mcqSelections = {};
+    window.location.hash = id;
+    el.doubtChapterLabel.textContent = `R${state.currentChapter.readingNumber}: ${state.currentChapter.title}`;
 
-  const hasCards = Array.isArray(state.currentChapter.flashcards) && state.currentChapter.flashcards.length > 0;
-  el.fcDot.classList.toggle('hidden', !hasCards);
+    const hasCards = Array.isArray(state.currentChapter.flashcards) && state.currentChapter.flashcards.length > 0;
+    el.fcDot.classList.toggle('hidden', !hasCards);
 
-  renderDrawerLists();
-  renderCurrentTab();
+    renderDrawerLists();
+    renderCurrentTab();
+  } catch (err) {
+    el.main.innerHTML = `<div class="empty-fc"><h2>Could not load chapter</h2><p>${escapeHtml(err.message)}</p></div>`;
+  }
 }
 
 function renderCurrentTab() {
@@ -493,7 +497,19 @@ async function renderNotes() {
   wirePracticeHandlers(ch);
 
   try {
-    await mermaid.run({ nodes: document.querySelectorAll('.mermaid') });
+    if (window.mermaid) {
+      initMermaid();
+      await window.mermaid.run({ nodes: document.querySelectorAll('.mermaid') });
+    } else {
+      const waitMermaid = setInterval(async () => {
+        if (window.mermaid) {
+          clearInterval(waitMermaid);
+          initMermaid();
+          try { await window.mermaid.run({ nodes: document.querySelectorAll('.mermaid') }); } catch {}
+        }
+      }, 250);
+      setTimeout(() => clearInterval(waitMermaid), 10000);
+    }
   } catch (e) {
     console.warn('Mermaid render warning:', e);
   }
