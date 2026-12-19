@@ -1,0 +1,278 @@
+{
+  "id": "b2-r29",
+  "dayIndex": 3,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 29,
+  "title": "Analyzing Balance Sheets",
+  "readTime": "15 min read",
+  "publishedAt": "2026-12-19T03:07:38.440Z",
+  "overview": "This reading explores the intricacies of balance sheet analysis, covering the reporting, measurement, and disclosures of intangible assets, goodwill, financial instruments, and non-current liabilities. It also details the construction and interpretation of vertical common-size balance sheets and key liquidity and solvency ratios.",
+  "glossary": [
+    {
+      "term": "GAAP",
+      "fullForm": "Generally Accepted Accounting Principles",
+      "meaning": "The common set of accounting principles, standards, and procedures that companies use to compile their financial statements in the United States."
+    },
+    {
+      "term": "IFRS",
+      "fullForm": "International Financial Reporting Standards",
+      "meaning": "A single set of accounting standards, developed and maintained by the International Accounting Standards Board (IASB), designed to bring consistency to global financial reporting."
+    },
+    {
+      "term": "PP&E",
+      "fullForm": "Property, Plant, and Equipment",
+      "meaning": "Tangible long-term assets used in operations that have a physical substance and a life of more than one year."
+    },
+    {
+      "term": "R&D",
+      "fullForm": "Research and Development",
+      "meaning": "Investative activities undertaken by a corporation to introduce new products or procedures or to improve existing ones."
+    },
+    {
+      "term": "OCI",
+      "fullForm": "Other Comprehensive Income",
+      "meaning": "Certain revenues, expenses, gains, and losses that under GAAP and IFRS are bypassed through the net income statement and instead reported directly in cumulative other comprehensive income within equity."
+    },
+    {
+      "term": "HTM",
+      "fullForm": "Held-to-Maturity",
+      "meaning": "Debt securities that a company has the positive intent and ability to hold until maturity date, measured at amortized cost."
+    },
+    {
+      "term": "AFS",
+      "fullForm": "Available-for-Sale",
+      "meaning": "Debt securities not classified as either trading or held-to-maturity, reported at fair value with unrealized gains and losses in OCI under U.S. GAAP."
+    },
+    {
+      "term": "FVTPL",
+      "fullForm": "Fair Value through Profit or Loss",
+      "meaning": "Financial assets or liabilities measured at fair value with all changes in fair value recognized directly in the income statement."
+    },
+    {
+      "term": "FVOCI",
+      "fullForm": "Fair Value through Other Comprehensive Income",
+      "meaning": "Financial assets measured at fair value with unrealized gains and losses recognized in other comprehensive income under IFRS."
+    }
+  ],
+  "los": [
+    {
+      "id": "29.a",
+      "text": "Explain the financial reporting and disclosures related to intangible assets."
+    },
+    {
+      "id": "29.b",
+      "text": "Explain the financial reporting and disclosures related to goodwill."
+    },
+    {
+      "id": "29.c",
+      "text": "Explain the financial reporting and disclosures related to financial instruments."
+    },
+    {
+      "id": "29.d",
+      "text": "Explain the financial reporting and disclosures related to non-current liabilities."
+    },
+    {
+      "id": "29.e",
+      "text": "Calculate and interpret common-size balance sheets and related financial ratios."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "U.S. GAAP vs. IFRS Treatment of Investment Securities",
+      "caption": "Comparison of classification and measurement rules for debt and equity securities under U.S. GAAP and IFRS.",
+      "mermaid": "flowchart TD\n    A[Financial Assets] --> B[U.S. GAAP Classifications]\n    A --> C[IFRS Classifications]\n    B --> B1[Held-to-Maturity: Amortized Cost]\n    B --> B2[Trading: Fair Value -> P&L]\n    B --> B3[Available-for-Sale: Fair Value -> OCI]\n    C --> C1[Amortized Cost: Hold to Maturity]\n    C --> C2[FVOCI: Hold to collect & sell / Equity election]\n    C --> C3[FVTPL: Default / Fair Value Option]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Intangible Assets Reporting & Disclosure",
+      "points": [
+        "<strong>Intangible assets</strong> are nonmonetary assets that lack physical substance (securities are excluded).",
+        "They are classified as either <strong>identifiable</strong> (acquired separately or via legal rights/privileges like patents and copyrights) or <strong>unidentifiable</strong> (cannot be acquired separately, e.g., goodwill).",
+        "Under <strong>IFRS</strong>, purchased identifiable intangibles can use the cost model or revaluation model (if an active market exists). Under <strong>U.S. GAAP</strong>, only the cost model is permitted.",
+        "Internally created intangible assets (including R&D) are generally <strong>expensed as incurred</strong> under U.S. GAAP.",
+        "Under <strong>IFRS</strong>, research costs are expensed, but development costs must be <strong>capitalized</strong> if criteria are met (technical feasibility, existence of resources, market demand, intent to complete and sell).",
+        "Finite-lived intangibles are amortized over their useful life and tested for impairment; <strong>indefinite-lived intangibles</strong> are not amortized but tested annually for impairment.",
+        "Start-up, training, administrative overhead, advertising, relocation, and termination costs must be <strong>expensed as incurred</strong> under both frameworks."
+      ],
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "U.S. GAAP vs. IFRS: R&D Capitalization",
+          "text": "U.S. GAAP requires all R&D costs to be expensed as incurred. IFRS requires research to be expensed, but mandates the capitalization of development costs once technical and commercial feasibility criteria are satisfied."
+        }
+      ],
+      "example": {
+        "title": "Lowe S.A. R&D Costs",
+        "scenario": "Lowe S.A. (reporting under IFRS) incurred costs on two projects: Project 1 (hydrogen fuel cells with no working prototype yet) and Project 2 (catalytic converter with a working prototype, high demand, and resources to launch). Project 2 incurred €120M materials, €60M labor, €30M production overhead, and administrative costs.",
+        "solution": "Project 1 is in the research stage; all costs are expensed. Project 2 is technically feasible and in the development stage; development costs of €210 million (€120M + €60M + €30M) are capitalized. Administrative costs are expensed as incurred."
+      }
+    },
+    {
+      "title": "Goodwill Financial Reporting & Disclosures",
+      "points": [
+        "<strong>Goodwill</strong> arises exclusively from business combinations when the purchase price exceeds the fair value of the acquired company's identifiable net assets.",
+        "Drivers of purchase price exceeding net assets include unrecorded assets (reputation, customer loyalty, R&D) and anticipated <strong>synergies</strong>.",
+        "If the purchase price is less than the fair value of net assets (bargain purchase), the difference is recognized immediately as a <strong>gain in the income statement</strong>.",
+        "Goodwill is an indefinite-lived intangible; it is <strong>not amortized</strong> but must be tested for impairment at least annually.",
+        "Impairment losses reduce goodwill carrying value and decrease net income (no cash flow impact). It signals that the acquired business is worth less than originally paid.",
+        "Analysts often <strong>eliminate goodwill</strong> and goodwill impairments when comparing firms across peer groups to remove distortions from past acquisitions."
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Accounting vs. Economic Goodwill",
+          "text": "Accounting goodwill is strictly the residual from historical business combinations. Economic goodwill reflects the present value of future excess returns generated by the entire firm and does not appear directly on the balance sheet."
+        }
+      ],
+      "example": {
+        "title": "Calculating Goodwill",
+        "scenario": "Parent Company purchases all 500,000 shares of Sub, Inc. for $15 per share. Sub's balance sheet reports net assets of $6 million. Parent determines the fair value of Sub's property and equipment is $1 million higher than its book value.",
+        "solution": "Purchase price = 500,000 shares × $15 = $7,500,000. Fair value of net assets acquired = $6,000,000 + $1,000,000 = $7,000,000. Goodwill = $7,500,000 - $7,000,000 = $500,000."
+      }
+    },
+    {
+      "title": "Financial Instruments Reporting & Disclosures",
+      "points": [
+        "<strong>Financial instruments</strong> include investment securities, derivatives, loans, and receivables, appearing on both asset and liability sides.",
+        "Under <strong>U.S. GAAP</strong>, debt securities are classified into: <strong>Held-to-Maturity (HTM)</strong> at amortized cost, <strong>Trading</strong> at fair value through P&L, and <strong>Available-for-Sale (AFS)</strong> at fair value through OCI.",
+        "Under <strong>U.S. GAAP</strong>, all quoted equity securities are measured at fair value through P&L; AFS classification is prohibited for equities.",
+        "Under <strong>IFRS</strong>, classification depends on business model and cash flow characteristics: <strong>Amortized cost</strong>, <strong>Fair value through OCI (FVOCI)</strong>, and <strong>Fair value through P&L (FVTPL)</strong>.",
+        "IFRS allows irrevocable elections at purchase to designate equity securities at FVOCI or any financial asset at FVTPL."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Amortized Cost Formula",
+          "text": "Amortized Cost = Original Issue Price - Principal Payments + Amortized Discount (or - Amortized Premium) - Impairment Losses."
+        }
+      ],
+      "example": {
+        "title": "Investment Security Classification Impact",
+        "scenario": "Triple D Corp (U.S. GAAP) bought a $1M par 6% bond at par. Rates rose, and market value declined by $20,000. Evaluate the balance sheet and income statement impact under HTM, Trading, and AFS classifications.",
+        "solution": "HTM: Balance sheet at $1,000,000; $60,000 interest in P&L; market change ignored. Trading: Balance sheet at $980,000; $60,000 interest and $20,000 unrealized loss both in P&L. AFS: Balance sheet at $980,000; $60,000 interest in P&L; $20,000 unrealized loss reported in OCI."
+      }
+    },
+    {
+      "title": "Non-Current Liabilities Reporting",
+      "points": [
+        "Long-term financial liabilities (bank loans, notes payable, bonds payable) are generally reported at <strong>amortized cost</strong> if not issued at face value.",
+        "Discounts and premiums are amortized through interest expense over the liability's life, pulling the carrying value toward par at maturity.",
+        "Held-for-trading liabilities (e.g., short stock positions) and derivative liabilities are reported at <strong>fair value</strong>.",
+        "<strong>Deferred tax liabilities (DTLs)</strong> arise from timing differences where tax expense in the income statement exceeds taxes payable due to tax-deductible timing variations (e.g., accelerated tax depreciation)."
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Deferred Tax Reversal",
+          "text": "DTLs are temporary differences that will eventually reverse and result in cash tax outflows in future periods when the underlying timing differences equalize."
+        }
+      ]
+    },
+    {
+      "title": "Common-Size Balance Sheets and Ratios",
+      "points": [
+        "A <strong>vertical common-size balance sheet</strong> expresses each item as a percentage of total assets, eliminating size effects for time-series and cross-sectional analysis.",
+        "<strong>Liquidity ratios</strong> measure the ability to pay short-term obligations: <strong>Current Ratio</strong> (Current Assets / Current Liabilities), <strong>Quick Ratio</strong> ((Cash + Marketable Securities + Receivables) / Current Liabilities), and <strong>Cash Ratio</strong> ((Cash + Marketable Securities) / Current Liabilities).",
+        "<strong>Solvency ratios</strong> measure long-term debt-paying ability: <strong>Long-Term Debt-to-Equity</strong>, <strong>Total Debt-to-Equity</strong>, <strong>Debt Ratio</strong> (Total Debt / Total Assets), and <strong>Financial Leverage Ratio</strong> (Total Assets / Total Equity).",
+        "Limitations of ratio analysis include differences in accounting standards, incomparable peer industries, reliance on management judgment, and point-in-time measurements."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Key Liquidity & Solvency Ratios",
+          "text": "Current Ratio = CA / CL | Quick Ratio = (Cash + Short-Term Investments + Receivables) / CL | Financial Leverage = Total Assets / Total Equity."
+        }
+      ],
+      "example": {
+        "title": "Common-Size Liquidity Analysis",
+        "scenario": "East Co. has current assets of 25% and current liabilities of 22% of total assets. West Co. has current assets of 23% and current liabilities of 7% of total assets.",
+        "solution": "East has a much higher current liability burden relative to its assets compared to West, indicating East is less liquid, relies more heavily on short-term obligations, and faces higher refinancing or default risk."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "Under IFRS, research costs must be expensed as incurred, whereas development costs may be ___ if specific technical and commercial criteria are met.",
+      "answers": [
+        "capitalized"
+      ],
+      "explanation": "Unlike U.S. GAAP which expenses all R&D, IFRS permits capitalization of development expenditures meeting strict feasibility criteria."
+    },
+    {
+      "prompt": "Goodwill is an indefinite-lived intangible asset that is not amortized, but must be tested for ___ at least annually.",
+      "answers": [
+        "impairment"
+      ],
+      "explanation": "Goodwill and other indefinite-lived intangibles are subject to annual impairment testing rather than systematic amortization."
+    },
+    {
+      "prompt": "Under U.S. GAAP, debt securities acquired with the intent and ability to hold to maturity are classified as held-to-maturity and reported at ___ cost.",
+      "answers": [
+        "amortized"
+      ],
+      "explanation": "Held-to-maturity debt instruments are measured at amortized cost, ignoring subsequent market price fluctuations."
+    },
+    {
+      "prompt": "A vertical common-size balance sheet expresses every item on the statement as a percentage of total ___.",
+      "answers": [
+        "assets"
+      ],
+      "explanation": "Expressing items relative to total assets standardizes the balance sheet for comparison across companies of varying sizes."
+    },
+    {
+      "prompt": "The ___ ratio measures a firm's ability to cover its short-term obligations using only cash, short-term marketable securities, and accounts receivable, excluding inventory.",
+      "answers": [
+        "quick",
+        "acid-test"
+      ],
+      "explanation": "The quick ratio (or acid-test ratio) excludes less liquid current assets such as inventory and prepaid expenses."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following intangible assets is required to be tested for impairment annually and not amortized?",
+      "options": [
+        "A 5-year patent on a newly manufactured drug",
+        "Goodwill resulting from a business acquisition",
+        "Capitalized software development costs with a finite useful life"
+      ],
+      "correctIndex": 1,
+      "explanation": "Goodwill is an indefinite-lived intangible asset and is not amortized; instead, it is tested for impairment at least annually. Patents and finite-lived software are amortized over their useful lives."
+    },
+    {
+      "question": "Under U.S. GAAP, how are unrealized holding gains and losses on available-for-sale debt securities reported?",
+      "options": [
+        "Recognized in the income statement as part of net income",
+        "Reported in other comprehensive income as part of shareholders' equity",
+        "Ignored entirely until the security is sold and realized"
+      ],
+      "correctIndex": 1,
+      "explanation": "Under U.S. GAAP, available-for-sale securities are reported at fair value on the balance sheet, with unrealized holding gains and losses reported in other comprehensive income (equity), bypassing the income statement until realized."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain why management might prefer to allocate a larger portion of an acquisition purchase price to goodwill rather than identifiable depreciable assets, and how this impacts financial statement analysis.",
+      "modelAnswer": "Goodwill is an indefinite-lived intangible asset that is not amortized, whereas identifiable assets like property, plant, and equipment or finite-lived intangibles are depreciated or amortized over time. Allocating more purchase price to goodwill reduces future annual depreciation and amortization expenses, artificially boosting reported net income in subsequent periods. Analysts should be aware of this incentive and often adjust financial statements by eliminating goodwill and normalizing earnings."
+    },
+    {
+      "question": "Compare and contrast the treatment of internally generated research and development expenditures under IFRS versus U.S. GAAP.",
+      "modelAnswer": "Under U.S. GAAP, all research and development costs are expensed as incurred. Under IFRS, R&D is split into two phases: the research stage and the development stage. Research costs must be expensed as incurred, but development costs can be capitalized if specific criteria are met (e.g., technical feasibility, commercial viability, intent and resources to complete and sell). Consequently, IFRS can result in higher asset values and higher initial net income when development costs are capitalized."
+    },
+    {
+      "question": "Discuss the rationale behind eliminating goodwill from the balance sheet when performing cross-firm financial ratio comparisons.",
+      "modelAnswer": "Goodwill is an accounting residual resulting from past business combinations and reflects historical overpayments, synergies, or unrecorded intangible assets. Because different firms grow via varying strategies (internal organic growth vs. external acquisitions), firms that grow through acquisitions carry substantial goodwill on their balance sheets, while organically growing firms carry none. This distorts solvency ratios (such as debt-to-equity) and asset turnover ratios. Eliminating goodwill creates a more level playing field for comparable peer analysis."
+    },
+    {
+      "question": "Explain how deferred tax liabilities are created and discuss whether they represent immediate cash obligations for a corporation.",
+      "modelAnswer": "Deferred tax liabilities arise from temporary timing differences between financial accounting income and tax reporting income. A common driver is using accelerated depreciation for tax purposes (creating higher tax deductions and lower taxes payable early on) while using straight-line depreciation for financial reporting (resulting in higher income tax expense on the income statement). DTLs do not represent immediate cash outflows; rather, they represent future tax payments that will become due when the timing differences reverse in later years."
+    },
+    {
+      "question": "Why is it important to evaluate liquidity ratios (current, quick, and cash ratios) collectively rather than relying on a single ratio?",
+      "modelAnswer": "Each liquidity ratio includes progressively more restrictive definitions of current assets. The current ratio includes all current assets (including inventory and receivables), the quick ratio strips out inventory, and the cash ratio isolates only cash and marketable securities. Evaluating them collectively allows an analyst to detect potential liquidity red flags—such as a high current ratio driven entirely by obsolete inventory or uncollectible receivables, despite weak cash reserves."
+    }
+  ],
+  "flashcards": []
+}

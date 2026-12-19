@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T03:13:28.331Z",
-  "currentChapterId": "b2-r28",
+  "updatedAt": "2026-12-19T03:07:38.471Z",
+  "currentChapterId": "b2-r29",
   "totalCatalogChapters": 65,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -27,16 +27,21 @@
       "hasFlashcards": false,
       "flashcardsCount": 0,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r29",
       "dayIndex": 3,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 29,
-      "title": "Analyzing Balance Sheets"
-    },
+      "title": "Analyzing Balance Sheets",
+      "publishedAt": "2026-12-19T03:07:38.440Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r30",
       "dayIndex": 4,
@@ -99,6 +104,13 @@
       "bookNumber": 2,
       "readingNumber": 38,
       "title": "Introduction to Financial Statement Modeling"
+    },
+    {
+      "id": "b2-r39",
+      "dayIndex": 13,
+      "bookNumber": 2,
+      "readingNumber": 39,
+      "title": "Market Organization And Structure"
     }
   ]
 }
