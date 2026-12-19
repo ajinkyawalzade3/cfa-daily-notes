@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:07:38.471Z",
+  "updatedAt": "2026-12-19T11:55:10.317Z",
   "currentChapterId": "b2-r29",
   "totalCatalogChapters": 65,
   "publishedCount": 3,
@@ -36,8 +36,8 @@
       "readingNumber": 29,
       "title": "Analyzing Balance Sheets",
       "publishedAt": "2026-12-19T03:07:38.440Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],

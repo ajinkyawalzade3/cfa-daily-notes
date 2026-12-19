@@ -274,5 +274,76 @@
       "modelAnswer": "Each liquidity ratio includes progressively more restrictive definitions of current assets. The current ratio includes all current assets (including inventory and receivables), the quick ratio strips out inventory, and the cash ratio isolates only cash and marketable securities. Evaluating them collectively allows an analyst to detect potential liquidity red flags—such as a high current ratio driven entirely by obsolete inventory or uncollectible receivables, despite weak cash reserves."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What is the difference between identifiable and unidentifiable intangible assets?",
+      "back": "Identifiable intangibles can be acquired separately or arise from legal rights/privileges (e.g., patents, copyrights). Unidentifiable intangibles cannot be acquired separately and are tied to the whole firm (e.g., goodwill)."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do U.S. GAAP and IFRS differ regarding the revaluation model for intangible assets?",
+      "back": "IFRS permits purchased identifiable intangibles to use the cost model or the revaluation model (if an active market exists). U.S. GAAP strictly permits only the cost model."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Are start-up, training, advertising, and R&D costs capitalized or expensed under U.S. GAAP and IFRS?",
+      "back": "Start-up, training, administrative overhead, advertising, relocation, and termination costs must be expensed as incurred under both frameworks."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Compare R&D treatment under U.S. GAAP vs. IFRS.",
+      "back": "U.S. GAAP requires all R&D costs to be expensed as incurred. IFRS requires research costs to be expensed, but development costs must be capitalized once technical and commercial feasibility criteria are met."
+    },
+    {
+      "tag": "Concept",
+      "front": "How is goodwill generated, and what happens if a purchase price is less than the fair value of net assets (bargain purchase)?",
+      "back": "Goodwill arises when a purchase price exceeds the fair value of acquired net assets. A bargain purchase results in the difference being recognized immediately as a gain in the income statement."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "How is goodwill subsequently accounted for after acquisition?",
+      "back": "Goodwill is classified as an indefinite-lived intangible asset; it is NOT amortized, but it must be tested for impairment at least annually."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How are debt securities classified under U.S. GAAP?",
+      "back": "Held-to-Maturity (HTM) at amortized cost; Trading at fair value through P&L; Available-for-Sale (AFS) at fair value through OCI."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Can an entity classify equity securities as Available-for-Sale (AFS) under U.S. GAAP?",
+      "back": "No. Under U.S. GAAP, all quoted equity securities must be measured at fair value through P&L; AFS classification is prohibited for equities."
+    },
+    {
+      "tag": "Concept",
+      "front": "How does IFRS determine the classification of financial instruments?",
+      "back": "Classification depends on the entity's business model and the contractual cash flow characteristics of the financial asset (Amortized Cost, FVOCI, or FVTPL)."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for the Current Ratio?",
+      "back": "Current Assets / Current Liabilities"
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for the Quick Ratio (Acid-Test)?",
+      "back": "(Cash + Marketable Securities + Receivables) / Current Liabilities"
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for the Financial Leverage Ratio?",
+      "back": "Total Assets / Total Equity"
+    },
+    {
+      "tag": "Concept",
+      "front": "What is a vertical common-size balance sheet?",
+      "back": "A financial statement where each asset, liability, and equity item is expressed as a percentage of total assets, eliminating size effects for analysis."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What do Deferred Tax Liabilities (DTLs) represent, and do they impact future cash flows?",
+      "back": "DTLs arise from timing differences where tax expense exceeds taxes payable. They are temporary and WILL reverse in future periods, resulting in actual cash tax outflows."
+    }
+  ]
 }
