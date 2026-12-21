@@ -354,5 +354,76 @@
       "modelAnswer": "The gross book value and accumulated depreciation represent the historical cost accounting of the asset, while the gain or loss is an income statement adjustment. The actual cash generated from the transaction is solely the cash proceeds received from the buyer, which is reported under investing activities (CFI)."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What are the full forms of CFO, CFI, CFF, and NCC?",
+      "back": "CFO = Cash Flow from Operations; CFI = Cash Flow from Investing; CFF = Cash Flow from Financing; NCC = Non-Cash Charges."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do operating, investing, and financing activities generally map to the balance sheet?",
+      "back": "Operating activities link to current assets & current liabilities; Investing activities link to noncurrent assets; Financing activities link to noncurrent liabilities & equity."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for cash collections from customers using Accounts Receivable?",
+      "back": "Cash Collections = Sales - Change in A/R (where Change in A/R = Ending A/R - Beginning A/R)."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "How are non-cash charges like depreciation treated under the direct method of reporting CFO?",
+      "back": "They are completely ignored because they do not involve cash flows."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the core formula for the indirect method of calculating CFO?",
+      "back": "CFO = Net Income + Non-Cash Charges (NCC) - Working Capital Investment (WCINV)."
+    },
+    {
+      "tag": "Concept",
+      "front": "How are gains and losses on the sale of long-term assets treated under the indirect CFO method?",
+      "back": "Gains are subtracted from net income (to remove non-operating impacts), and losses are added back to net income."
+    },
+    {
+      "tag": "Rule",
+      "front": "What is the general direction of working capital adjustments on Net Income under the indirect method?",
+      "back": "Subtract increases in operating current assets (and add decreases); add increases in operating current liabilities (and subtract decreases)."
+    },
+    {
+      "tag": "Formula",
+      "front": "How do you calculate cash paid to suppliers using COGS, inventory, and accounts payable?",
+      "back": "Purchases = COGS + Change in Inventory. Cash Paid to Suppliers = Purchases - Change in Accounts Payable."
+    },
+    {
+      "tag": "Formula",
+      "front": "How are asset disposal proceeds calculated when carrying value and a loss are known?",
+      "back": "Disposal Proceeds = Carrying Value of the asset - Loss on disposal (or + Gain on disposal)."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Under U.S. GAAP, how are interest paid, interest received, and dividends paid classified?",
+      "back": "Interest Paid = Operating; Interest Received = Operating; Dividends Paid = Financing."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Under U.S. GAAP, how are dividends received classified?",
+      "back": "Dividends received are classified as Operating cash flows."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "How does IFRS classification differ from U.S. GAAP regarding interest and dividends?",
+      "back": "IFRS provides flexibility: Interest paid/received can be Operating or Financing/Investing; Dividends paid/received can be Operating or Financing/Investing."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Where must income taxes paid be classified under U.S. GAAP, even if triggered by an investing activity like selling land?",
+      "back": "Strictly as an Operating cash flow (CFO), unlike IFRS which allows classification tied to the specific transaction."
+    },
+    {
+      "tag": "Concept",
+      "front": "What indicates a high quality of earnings regarding CFO and net income?",
+      "back": "When CFO is close to or higher than reported net income, indicating that reported earnings are backed by actual cash creation."
+    }
+  ]
 }

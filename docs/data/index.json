@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:17:41.166Z",
+  "updatedAt": "2026-12-21T12:08:15.056Z",
   "currentChapterId": "b2-r30",
   "totalCatalogChapters": 65,
   "publishedCount": 4,
@@ -48,8 +48,8 @@
       "readingNumber": 30,
       "title": "Analyzing Statements Of Cash Flows I",
       "publishedAt": "2026-12-21T03:17:41.140Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],
