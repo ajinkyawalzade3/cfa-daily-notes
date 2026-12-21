@@ -1,0 +1,358 @@
+{
+  "id": "b2-r30",
+  "dayIndex": 4,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 30,
+  "title": "Analyzing Statements Of Cash Flows I",
+  "readTime": "20 min read",
+  "publishedAt": "2026-12-21T03:17:41.140Z",
+  "overview": "This chapter explains the fundamentals of the statement of cash flows, detailing the linkages between the income statement, balance sheet, and cash flows. It covers the preparation of operating cash flows under both the direct and indirect methods, as well as investing and financing cash flows, and contrasts U.S. GAAP and IFRS treatments.",
+  "glossary": [
+    {
+      "term": "CFO",
+      "fullForm": "Cash Flow from Operations",
+      "meaning": "The cash generated or used by a firm's normal, ongoing operating activities during a period."
+    },
+    {
+      "term": "CFI",
+      "fullForm": "Cash Flow from Investing",
+      "meaning": "The cash flows resulting from the acquisition or disposal of long-term assets and certain investments."
+    },
+    {
+      "term": "CFF",
+      "fullForm": "Cash Flow from Financing",
+      "meaning": "The cash flows resulting from transactions affecting a firm's capital structure, such as issuing or repaying debt and equity."
+    },
+    {
+      "term": "OCF",
+      "fullForm": "Operating Cash Flows",
+      "meaning": "Synonymous with Cash Flow from Operations (CFO)."
+    },
+    {
+      "term": "NCC",
+      "fullForm": "Non-Cash Charges",
+      "meaning": "Expenses or gains on the income statement that do not involve actual cash outlays or inflows (e.g., depreciation)."
+    },
+    {
+      "term": "WCINV",
+      "fullForm": "Working Capital Investment",
+      "meaning": "The net change in operating current assets and operating current liabilities."
+    },
+    {
+      "term": "GAAP",
+      "fullForm": "Generally Accepted Accounting Principles",
+      "meaning": "The standard framework of guidelines for financial accounting used in a given jurisdiction, such as U.S. GAAP."
+    },
+    {
+      "term": "IFRS",
+      "fullForm": "International Financial Reporting Standards",
+      "meaning": "Global accounting standards issued by the International Accounting Standards Board (IASB)."
+    }
+  ],
+  "los": [
+    {
+      "id": "30.a",
+      "text": "Describe how the cash flow statement is linked to the income statement and the balance sheet."
+    },
+    {
+      "id": "30.b",
+      "text": "Describe the steps in the preparation of direct and indirect cash flow statements, including how cash flows can be computed using income statement and balance sheet data."
+    },
+    {
+      "id": "30.c",
+      "text": "Demonstrate the conversion of cash flows from the indirect to direct method."
+    },
+    {
+      "id": "30.d",
+      "text": "Contrast cash flow statements prepared under International Financial Reporting Standards (IFRS) and US generally accepted accounting principles (US GAAP)."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Cash Flow Classification Framework",
+      "caption": "Mapping financial statement categories to operating, investing, and financing cash flows.",
+      "mermaid": "flowchart TD\n    A[Financial Statements] --> B[Current Assets & Current Liabilities]\n    A --> C[Noncurrent Assets]\n    A --> D[Noncurrent Liabilities & Equity]\n    B --> E[Operating Activities (CFO)]\n    C --> F[Investing Activities (CFI)]\n    D --> G[Financing Activities (CFF)]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Linkages Between Financial Statements & Cash Flow Overview",
+      "points": [
+        "The income statement is prepared on an <strong>accrual basis</strong>, whereas the statement of cash flows reflects actual cash receipts and cash payments.",
+        "<strong>Operating activities (CFO)</strong> typically relate to current assets and current liabilities.",
+        "<strong>Investing activities (CFI)</strong> typically relate to noncurrent assets (property, plant, equipment, and investments).",
+        "<strong>Financing activities (CFF)</strong> typically relate to noncurrent liabilities and equity (debt issuance/repayment, stock issuance/repurchase, dividends paid).",
+        "High quality of earnings occurs when CFO is close to or higher than reported net income, indicating earnings are backed by actual cash creation."
+      ],
+      "tables": {
+        "headers": [
+          "Financial Statement Activity",
+          "Primary Balance Sheet Link",
+          "Primary Income Statement Link"
+        ],
+        "rows": [
+          [
+            "Operating Activities",
+            "Current Assets & Liabilities",
+            "Revenues and Operating Expenses"
+          ],
+          [
+            "Investing Activities",
+            "Noncurrent Assets",
+            "Gains/Losses on Asset Disposals"
+          ],
+          [
+            "Financing Activities",
+            "Noncurrent Liabilities & Equity",
+            "Interest Expense, Dividends Declared"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Accounts Receivable Relationship",
+          "text": "Ending A/R = Beginning A/R + Sales - Cash Collections. Rearranging gives: Cash Collections = Sales - Change in A/R."
+        }
+      ],
+      "example": {
+        "title": "Cash Collected from Customers",
+        "scenario": "Beginning A/R is €10,000, ending A/R is €15,000, and sales revenue for the year is €68,000.",
+        "solution": "Cash = Sales - (Ending A/R - Beginning A/R) = €68,000 - (€15,000 - €10,000) = €63,000."
+      }
+    },
+    {
+      "title": "Direct Method of Presenting Cash Flow from Operations",
+      "points": [
+        "The direct method reports specific categories of operating cash receipts and payments (e.g., cash collected from customers, cash paid to suppliers).",
+        "<strong>Step 1:</strong> Start at the top of the income statement with revenue.",
+        "<strong>Step 2 & 3:</strong> Examine related balance sheet assets/liabilities and compute the change.",
+        "<strong>Step 4:</strong> Adjust income statement lines: subtract increases in assets / add decreases in assets; add increases in liabilities / subtract decreases in liabilities.",
+        "Noncash charges such as <strong>depreciation</strong> and asset disposal gains/losses are completely ignored under the direct method because they do not involve cash flows."
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Expense Sign Convention",
+          "text": "When applying direct method adjustments, expenses (like COGS and wages) must be treated as negative numbers so that source/use rules work correctly."
+        }
+      ],
+      "example": {
+        "title": "Direct Method Cash Paid to Suppliers",
+        "scenario": "Cost of goods sold is €1,200,000, inventory increased by €20,000, and accounts payable increased by €35,000.",
+        "solution": "Purchases = COGS + Change in Inventory = €1,200,000 + €20,000 = €1,220,000. Cash Paid to Suppliers = Purchases - Change in A/P = €1,220,000 - €35,000 = €1,185,000."
+      }
+    },
+    {
+      "title": "Indirect Method of Presenting Cash Flow from Operations",
+      "points": [
+        "The indirect method begins with <strong>Net Income (NI)</strong> and adjusts it for noncash charges and changes in operating working capital.",
+        "<strong>Non-cash charges (NCC)</strong> like depreciation and amortization are added back to net income.",
+        "Gains on asset sales are subtracted from net income, and losses on asset sales are added back to net income to eliminate non-operating impacts.",
+        "<strong>Working capital investment (WCINV)</strong> adjustments: subtract increases in operating current assets (and add decreases), and add increases in operating current liabilities (and subtract decreases).",
+        "Formula: <strong>CFO = NI + NCC - WCINV</strong>."
+      ],
+      "tables": {
+        "headers": [
+          "Adjustment Type",
+          "Direction on Net Income",
+          "Reason"
+        ],
+        "rows": [
+          [
+            "Depreciation Expense",
+            "Add back",
+            "Noncash charge deducted on IS"
+          ],
+          [
+            "Gain on Sale of Equipment",
+            "Subtract",
+            "Belongs in Investing (CFI), not Operating"
+          ],
+          [
+            "Increase in Accounts Receivable",
+            "Subtract",
+            "Sales exceeded cash collected"
+          ],
+          [
+            "Increase in Accounts Payable",
+            "Add",
+            "Purchases exceeded cash paid"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Indirect CFO Formula",
+          "text": "CFO = Net Income + Noncash Charges (NCC) - Working Capital Investment (WCINV)"
+        }
+      ],
+      "example": {
+        "title": "Indirect CFO Calculation",
+        "scenario": "Net Income is $120, Depreciation is $25, Gain on sale of land is $2, A/R increased by $20, and A/P increased by $7.",
+        "solution": "CFO = 120 - 2 (gain) + 25 (depr) - 20 (ΔA/R) + 7 (ΔA/P) = $130."
+      }
+    },
+    {
+      "title": "Investing and Financing Cash Flows",
+      "points": [
+        "<strong>Cash flow from investing (CFI)</strong> includes cash flows from acquiring or disposing of long-term assets and investments.",
+        "Disposal proceeds from PP&E = Gross book value of disposed asset - Accumulated depreciation of disposed asset + Gain (or - Loss).",
+        "<strong>Cash flow from financing (CFF)</strong> includes cash flows from issuing/repaying debt and equity, and paying dividends.",
+        "Dividends paid calculation: Adjust dividends declared for changes in dividends payable liability."
+      ],
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "Dividends Received vs. Paid",
+          "text": "Under U.S. GAAP, dividends received are operating cash flows, whereas dividends paid are financing cash flows."
+        }
+      ],
+      "example": {
+        "title": "Computing CFI from PP&E Disposals",
+        "scenario": "Beginning gross PP&E is $60,000, acquisitions are $25,000, ending gross PP&E is $69,000, and a disposal loss of $1,000 is reported. Carrying value of asset disposed is $12,000.",
+        "solution": "Disposal Proceeds = Carrying Value - Loss = $12,000 - $1,000 = $11,000 cash inflow from investing."
+      }
+    },
+    {
+      "title": "Indirect to Direct Method Conversion & U.S. GAAP vs. IFRS Differences",
+      "points": [
+        "Converting indirect to direct CFO involves three steps: (1) Aggregate revenues/gains and expenses/losses, (2) Remove noncash charges, (3) Convert accruals to cash using working capital changes.",
+        "<strong>U.S. GAAP Classification:</strong> Interest paid = Operating; Interest received = Operating; Dividends received = Operating; Dividends paid = Financing; Taxes paid = Operating.",
+        "<strong>IFRS Classification Flexibility:</strong> Interest paid and received can be classified as either Operating or Investing/Financing. Dividends paid and received can be classified as either Operating or Financing/Investing.",
+        "<strong>Taxes Paid Difference:</strong> Under U.S. GAAP, all taxes paid are operating cash outflows. Under IFRS, taxes are operating unless specifically identifiable with an investing or financing transaction."
+      ],
+      "tables": {
+        "headers": [
+          "Cash Flow Item",
+          "U.S. GAAP Classification",
+          "IFRS Classification Options"
+        ],
+        "rows": [
+          [
+            "Interest Paid",
+            "Operating",
+            "Operating or Financing"
+          ],
+          [
+            "Interest Received",
+            "Operating",
+            "Operating or Investing"
+          ],
+          [
+            "Dividends Paid",
+            "Financing",
+            "Operating or Financing"
+          ],
+          [
+            "Dividends Received",
+            "Operating",
+            "Operating or Investing"
+          ],
+          [
+            "Income Taxes Paid",
+            "Operating (always)",
+            "Operating (unless tied to CFI/CFF)"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Tax Classification Trap",
+          "text": "Remember that U.S. GAAP classifies taxes paid strictly as operating cash flows, even when the tax is triggered by an investing transaction like selling land."
+        }
+      ],
+      "example": {
+        "title": "Tax Classification on Land Sale",
+        "scenario": "A company sells investment land for $1,000,000 and pays $160,000 in income tax on the sale.",
+        "solution": "Under U.S. GAAP: CFI inflow of $1,000,000 and CFO outflow of $160,000. Under IFRS: Net CFI inflow of $840,000."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "The cash flow statement reconciles the beginning and ending balances of ___ in the balance sheet over an accounting period.",
+      "answers": [
+        "cash"
+      ],
+      "explanation": "The primary purpose of the cash flow statement is to reconcile the beginning and ending cash balances reported on the balance sheet."
+    },
+    {
+      "prompt": "Under the indirect method, ___ charges such as depreciation are added back to net income because they do not require a cash outlay.",
+      "answers": [
+        "noncash",
+        "non-cash"
+      ],
+      "explanation": "Noncash charges like depreciation reduce net income but involve no cash outflow, so they must be added back when computing CFO indirectly."
+    },
+    {
+      "prompt": "Under U.S. GAAP, interest paid on debt is classified as a(n) ___ cash outflow.",
+      "answers": [
+        "operating"
+      ],
+      "explanation": "U.S. GAAP mandates that interest paid and received be classified as operating cash flows."
+    },
+    {
+      "prompt": "The net change in a company's total operating assets and operating liabilities is known as its investment in ___ capital.",
+      "answers": [
+        "working"
+      ],
+      "explanation": "Investment in working capital (WCINV) represents the net change in noncash operating working capital items."
+    },
+    {
+      "prompt": "Under IFRS, interest and dividends received may be classified as either operating or ___ cash inflows.",
+      "answers": [
+        "investing"
+      ],
+      "explanation": "IFRS provides companies flexibility, allowing interest and dividends received to be classified as operating or investing cash flows."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following is least likely to be classified as a financing activity under U.S. GAAP?",
+      "options": [
+        "Issuance of common stock",
+        "Payment of cash dividends to shareholders",
+        "Payment of interest on bank borrowings"
+      ],
+      "correctIndex": 2,
+      "explanation": "Under U.S. GAAP, payment of interest on debt is classified as an operating cash outflow, whereas issuing stock and paying dividends are financing activities."
+    },
+    {
+      "question": "An increase in accounts receivable during the accounting period indicates that:",
+      "options": [
+        "sales revenues exceeded cash collections from customers.",
+        "cash collections from customers exceeded sales revenues.",
+        "net income is higher than cash flow from operations."
+      ],
+      "correctIndex": 0,
+      "explanation": "When accounts receivable increase, the company has extended more credit on sales than it has collected in cash, meaning sales exceed cash collections."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Why can a profitable company with high net income experience severe liquidity problems and cash shortages?",
+      "modelAnswer": "Net income is calculated using accrual accounting, which recognizes revenues when earned and expenses when incurred, regardless of cash timing. A profitable company can tie up all its cash in rapid inventory buildup, slow-paying accounts receivable, or heavy capital expenditures before cash is actually collected from customers."
+    },
+    {
+      "question": "Explain why depreciation expense is added back to net income under the indirect method of CFO, but completely ignored when using the direct method.",
+      "modelAnswer": "Under the indirect method, net income is the starting point, and depreciation was previously deducted as an expense on the income statement even though it required no cash outflow. It is added back to remove this noncash impact. Under the direct method, we do not start with net income; instead, we look only at actual cash receipts and disbursements, so noncash expenses like depreciation are naturally excluded from the start."
+    },
+    {
+      "question": "How does the classification of interest paid and received differ between U.S. GAAP and IFRS?",
+      "modelAnswer": "Under U.S. GAAP, interest paid and interest received must be classified strictly as operating cash flows. Under IFRS, companies have flexibility: interest paid can be classified as operating or financing, and interest received can be classified as operating or investing."
+    },
+    {
+      "question": "What does a significant and consistent divergence between net income and cash flow from operations (CFO) suggest about a company's quality of earnings?",
+      "modelAnswer": "If reported earnings consistently exceed CFO, it suggests lower earnings quality because the reported profits are driven by accounting accruals rather than real cash generation. This can be a warning sign of aggressive revenue recognition or working capital manipulation."
+    },
+    {
+      "question": "When disposing of a long-lived asset like equipment, why do we use only the disposal proceeds in the investing cash flow section rather than the entire gross book value?",
+      "modelAnswer": "The gross book value and accumulated depreciation represent the historical cost accounting of the asset, while the gain or loss is an income statement adjustment. The actual cash generated from the transaction is solely the cash proceeds received from the buyer, which is reported under investing activities (CFI)."
+    }
+  ],
+  "flashcards": []
+}
