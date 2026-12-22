@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T12:08:15.056Z",
-  "currentChapterId": "b2-r30",
+  "updatedAt": "2026-12-22T11:13:48.031Z",
+  "currentChapterId": "b2-r31",
   "totalCatalogChapters": 65,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -51,16 +51,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r31",
       "dayIndex": 5,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 31,
-      "title": "Analyzing Statements Of Cash Flows II"
-    },
+      "title": "Analyzing Statements Of Cash Flows II",
+      "publishedAt": "2026-12-22T11:13:48.002Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r32",
       "dayIndex": 6,
@@ -123,6 +128,13 @@
       "bookNumber": 2,
       "readingNumber": 40,
       "title": "Security Market Indexes"
+    },
+    {
+      "id": "b2-r41",
+      "dayIndex": 15,
+      "bookNumber": 2,
+      "readingNumber": 41,
+      "title": "Market Efficiency"
     }
   ]
 }

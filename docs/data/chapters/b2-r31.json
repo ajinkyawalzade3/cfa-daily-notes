@@ -1,0 +1,258 @@
+{
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 31,
+  "title": "Analyzing Statements Of Cash Flows II",
+  "dayIndex": 5,
+  "readTime": "15 min read",
+  "publishedAt": "2026-12-22T11:13:48.002Z",
+  "overview": "This reading covers the advanced analysis and interpretation of cash flow statements, including common-size analysis, free cash flow measures (FCFF and FCFE), and cash flow performance and coverage ratios. Analysts use these tools to evaluate a firm's liquidity, solvency, earnings quality, and financial flexibility across its corporate life cycle.",
+  "glossary": [
+    {
+      "term": "FCFF",
+      "fullForm": "Free Cash Flow to the Firm",
+      "meaning": "The cash flow available to all investors in the firm, including both equity owners and debtholders, after covering capital expenditures and working capital needs."
+    },
+    {
+      "term": "FCFE",
+      "fullForm": "Free Cash Flow to Equity",
+      "meaning": "The cash flow available for distribution to common shareholders after all operating expenses, interest, net debt payments, and fixed capital investments have been made."
+    },
+    {
+      "term": "CFO",
+      "fullForm": "Cash Flow from Operating Activities",
+      "meaning": "The cash generated or used by a firm's core business and earnings-related activities."
+    },
+    {
+      "term": "CFI",
+      "fullForm": "Cash Flow from Investing Activities",
+      "meaning": "The cash flows associated with the acquisition and disposal of long-term assets, such as property, plant, and equipment, as well as investments in securities."
+    },
+    {
+      "term": "CFF",
+      "fullForm": "Cash Flow from Financing Activities",
+      "meaning": "The cash flows resulting from transactions with capital providers, including issuing or repaying debt and equity, and paying dividends."
+    },
+    {
+      "term": "FCINV",
+      "fullForm": "Fixed Capital Investment",
+      "meaning": "Net cash spent on fixed assets (cash spent on fixed assets minus cash received from selling fixed assets)."
+    }
+  ],
+  "los": [
+    {
+      "id": "31.a",
+      "text": "Analyze and interpret both reported and common-size cash flow statements."
+    },
+    {
+      "id": "31.b",
+      "text": "Calculate and interpret free cash flow to the firm, free cash flow to equity, and performance and coverage cash flow ratios."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Free Cash Flow Derivation Tree",
+      "caption": "Relationship between Net Income, CFO, FCFF, and FCFE",
+      "mermaid": "flowchart TD\n    NI[Net Income] -->|Add Noncash Charges & Net Int.(1-t)| CFO[Operating Cash Flow]\n    CFO -->|Subtract Fixed Capital Investment| FCFF[FCFF: Firm Cash Flow]\n    FCFF -->|Subtract Interest(1-t) & Add Net Borrowing| FCFE[FCFE: Equity Cash Flow]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Analyzing Cash Flow Statements and Corporate Life Cycle",
+      "points": [
+        "The statement of cash flows assesses a firm's <strong>liquidity</strong>, <strong>solvency</strong>, and <strong>financial flexibility</strong>.",
+        "Sources and uses of cash evolve as a firm moves through its <strong>corporate life cycle</strong> (e.g., early-stage firms often experience negative operating cash flow financed externally).",
+        "Over the long term, successful firms must generate operating cash flows that exceed capital expenditures and provide adequate returns to capital providers.",
+        "Operating cash flow provides a vital check on <strong>earnings quality</strong>; a stable relationship between net income and CFO indicates high earnings quality."
+      ],
+      "example": {
+        "title": "Evaluating Operating Cash Flow Quality",
+        "scenario": "A growing manufacturing firm reports rising net income over three years, but operating cash flows have declined and turned negative due to massive increases in inventory and accounts receivable.",
+        "solution": "The analyst should recognize that the firm is funding growth through noncash working capital accumulation, which is unsustainable. Earnings quality is suspect because reported profits are not converting into cash."
+      }
+    },
+    {
+      "title": "Common-Size Cash Flow Statements",
+      "points": [
+        "Common-size cash flow statements express each line item as a <strong>percentage of revenue</strong> or as a percentage of total cash inflows/outflows.",
+        "Revenue-based common-size statements are particularly useful for <strong>forecasting future cash flows</strong> and identifying structural trends over time.",
+        "Analyzing trends in common-size components helps identify whether cash is being consumed by operations, capital investments, or debt service."
+      ],
+      "tables": {
+        "headers": [
+          "Common-Size Format",
+          "Calculation Method",
+          "Primary Analytical Use"
+        ],
+        "rows": [
+          [
+            "Revenue-Based",
+            "Line Item / Revenue",
+            "Forecasting future cash flows and tracking operational efficiency trends."
+          ],
+          [
+            "Inflow/Outflow Based",
+            "Inflow (Outflow) / Total Inflows (Outflows)",
+            "Identifying primary sources of financing and major cash deployment areas."
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "Common-Size Analysis",
+          "text": "Unlike income statements which are naturally percentage-of-revenue, cash flow statements can be evaluated via revenue percentage or percentage of total cash movements."
+        }
+      ],
+      "example": {
+        "title": "Common-Size Analysis Interpretation",
+        "scenario": "Triple Y Corporation's common-size cash flow statement shows operating cash flow as a percentage of revenue dropping from 15% to 5% over two years, while inventory investments increased from 2% to 12% of revenue.",
+        "solution": "The decrease in total cash flow percentage is driven by accumulating inventories, indicating either planned expansion or unintended inventory buildup requiring management inquiry."
+      }
+    },
+    {
+      "title": "Free Cash Flow Measures: FCFF and FCFE",
+      "points": [
+        "<strong>Free Cash Flow to the Firm (FCFF)</strong> represents cash available to all investors (both debt and equity holders).",
+        "Formula from Net Income: <em>FCFF = Net Income + Noncash charges + [Cash interest paid × (1 − tax rate)] − Fixed capital investment − Working capital investment</em>.",
+        "Formula from CFO: <em>FCFF = CFO + [Cash interest paid × (1 − tax rate)] − Fixed capital investment</em>.",
+        "<strong>Free Cash Flow to Equity (FCFE)</strong> represents cash available specifically to common shareholders after all obligations and debt service are met: <em>FCFE = CFO − Fixed capital investment + Net borrowing</em>."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "IFRS Adjustments for Interest and Dividends",
+          "text": "Under IFRS, if interest paid is classified as a financing activity, no interest adjustment to CFO is needed when computing FCFF. If dividends paid are classified as operating activities under IFRS, they must be added back to CFO when calculating FCFE."
+        }
+      ],
+      "example": {
+        "title": "Calculating FCFF and FCFE",
+        "scenario": "A company has CFO = $50,000, cash interest paid = $500, tax rate = 40%, fixed capital investment = $0, and net borrowing = $5,000.",
+        "solution": "FCFF = $50,000 + $500(1 − 0.4) − $0 = $50,300. FCFE = $50,000 − $0 + $5,000 = $55,000."
+      }
+    },
+    {
+      "title": "Cash Flow Performance and Coverage Ratios",
+      "points": [
+        "<strong>Performance ratios</strong> evaluate operating return relative to revenue, assets, or equity (e.g., cash return on assets = CFO / Total Assets).",
+        "<strong>Coverage ratios</strong> evaluate a firm's ability to cover debt, interest, capital expenditures, and dividends using operating cash flow.",
+        "Key coverage ratios include the <strong>Debt Coverage Ratio</strong> (CFO / Total Debt) and the <strong>Interest Coverage Ratio</strong> (CFO + Interest + Taxes / Interest)."
+      ],
+      "tables": {
+        "headers": [
+          "Ratio Category",
+          "Ratio Name",
+          "Formula"
+        ],
+        "rows": [
+          [
+            "Performance",
+            "Cash Return-on-Assets",
+            "CFO / Total Assets"
+          ],
+          [
+            "Coverage",
+            "Debt Coverage Ratio",
+            "CFO / Total Debt"
+          ],
+          [
+            "Coverage",
+            "Reinvestment Ratio",
+            "CFO / Cash Paid for Long-Term Assets"
+          ]
+        ]
+      },
+      "example": {
+        "title": "Reinvestment Ratio Calculation",
+        "scenario": "A firm generates $1,000,000 in CFO and spends $400,000 on long-term capital assets.",
+        "solution": "Reinvestment Ratio = $1,000,000 / $400,000 = 2.5x, indicating strong internal financing capacity for capital expenditures."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "Free cash flow to the firm represents cash available to all investors, including both equity owners and ___.",
+      "answers": [
+        "debtholders",
+        "creditors"
+      ],
+      "explanation": "FCFF measures the cash available to all capital providers, which includes both equity shareholders and debtholders."
+    },
+    {
+      "prompt": "When converting a cash flow statement to common-size format, each line item is typically expressed as a percentage of ___.",
+      "answers": [
+        "revenue",
+        "sales"
+      ],
+      "explanation": "Revenue-based common-size cash flow statements express every line item relative to total revenue for trend and forecasting analysis."
+    },
+    {
+      "prompt": "Free cash flow to equity is the cash flow available for distribution specifically to common ___.",
+      "answers": [
+        "shareholders",
+        "stockholders"
+      ],
+      "explanation": "FCFE is the residual cash flow available to common shareholders after meeting all operating expenses, debt obligations, and capital investments."
+    },
+    {
+      "prompt": "A stable relationship between net income and operating cash flow is a key indicator of high earnings ___.",
+      "answers": [
+        "quality"
+      ],
+      "explanation": "Earnings quality is confirmed when net income corresponds closely with stable operating cash generation."
+    },
+    {
+      "prompt": "The ratio that measures a firm's ability to acquire long-term assets using operating cash flow is called the ___ ratio.",
+      "answers": [
+        "reinvestment"
+      ],
+      "explanation": "The reinvestment ratio is calculated as CFO divided by cash paid for long-term assets."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following adjustments is required when calculating Free Cash Flow to the Firm (FCFF) starting from Operating Cash Flow (CFO)?",
+      "options": [
+        "Subtract fixed capital investment and add back interest expense net of tax.",
+        "Add fixed capital investment and subtract interest expense net of tax.",
+        "Subtract both fixed capital investment and interest expense net of tax."
+      ],
+      "correctIndex": 0,
+      "explanation": "FCFF from CFO is calculated as: CFO + [cash interest paid × (1 − tax rate)] − fixed capital investment."
+    },
+    {
+      "question": "What does a declining operating cash flow to revenue ratio typically indicate about a growing firm?",
+      "options": [
+        "Improved operational efficiency and immediate profitability.",
+        "Potential aggressive accounting or excessive capital tied up in working capital items like inventory.",
+        "Decreased financial risk and higher earnings quality."
+      ],
+      "correctIndex": 1,
+      "explanation": "A falling cash flow to revenue ratio often signals that earnings are not converting into cash due to inventory accumulation or receivables buildup, pointing to potential earnings quality issues."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Why is operating cash flow considered a better gauge of earnings quality than net income alone?",
+      "modelAnswer": "Net income is subject to accrual accounting choices, estimates, and management discretion (such as revenue recognition timing). Operating cash flow measures actual cash collected from core business activities, making it much harder to manipulate and providing a direct check on whether reported profits are backed by real cash inflows."
+    },
+    {
+      "question": "Explain the conceptual difference between FCFF and FCFE and why interest is added back when calculating FCFF from Net Income.",
+      "modelAnswer": "FCFF is available to all capital providers (both debt and equity), whereas FCFE is available solely to equity holders after debt obligations are satisfied. Interest is added back to net income when calculating FCFF because interest is a cash flow distributed to debtholders, who are part of the total firm investor base."
+    },
+    {
+      "question": "How do IFRS and U.S. GAAP differences regarding interest and dividend classification affect the calculation of CFO, FCFF, and FCFE?",
+      "modelAnswer": "Under U.S. GAAP, interest paid and dividends paid are always operating and financing outflows respectively. Under IFRS, interest paid and dividends paid can optionally be classified as operating or financing activities. If interest is in operating activities under IFRS, no interest add-back is needed for FCFF. If dividends are in operating activities under IFRS, they must be added back to CFO when computing FCFE."
+    },
+    {
+      "question": "What are the limitations of using noncash working capital reduction to generate positive operating cash flow in the short term?",
+      "modelAnswer": "Reducing noncash working capital (e.g., liquidating inventory or accelerating accounts receivable collection) can boost short-term cash flow, but it is unsustainable. Inventories cannot fall below zero, receivables cannot be squeezed indefinitely without harming customer relationships, and payables must eventually be paid. Long-term survival requires core operational profitability."
+    },
+    {
+      "question": "How can an analyst use common-size cash flow statements to forecast future financial performance?",
+      "modelAnswer": "By expressing cash flow items as a percentage of revenue, analysts can establish historical operational relationships. Once future revenue is forecasted, these historical percentages allow analysts to project cash outflows for operating expenses, working capital needs, and capital expenditures with greater accuracy."
+    }
+  ],
+  "flashcards": [],
+  "id": "b2-r31"
+}
