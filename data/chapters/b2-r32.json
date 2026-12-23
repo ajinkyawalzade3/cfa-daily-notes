@@ -1,0 +1,318 @@
+{
+  "id": "b2-r32",
+  "dayIndex": 6,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 32,
+  "title": "Analysis Of Inventories",
+  "readTime": "15 min read",
+  "publishedAt": "2026-12-23T03:14:10.396Z",
+  "overview": "This reading explores inventory measurement rules under IFRS and U.S. GAAP, the effects of inflation and deflation on financial statements under FIFO and LIFO, and the analytical evaluation of inventory disclosures and ratios.",
+  "glossary": [
+    {
+      "term": "FIFO",
+      "fullForm": "First-In, First-Out",
+      "meaning": "An inventory cost flow method where the oldest inventory purchases are assumed to be sold first."
+    },
+    {
+      "term": "LIFO",
+      "fullForm": "Last-In, First-Out",
+      "meaning": "An inventory cost flow method where the most recent inventory purchases are assumed to be sold first."
+    },
+    {
+      "term": "NRV",
+      "fullForm": "Net Realizable Value",
+      "meaning": "Expected sales price less estimated selling costs and completion costs."
+    },
+    {
+      "term": "COGS",
+      "fullForm": "Cost of Goods Sold",
+      "meaning": "The direct costs attributable to the production of the goods sold by a company."
+    },
+    {
+      "term": "ROA",
+      "fullForm": "Return on Assets",
+      "meaning": "A profitability ratio measured as net income divided by average total assets."
+    },
+    {
+      "term": "ROE",
+      "fullForm": "Return on Equity",
+      "meaning": "A profitability ratio measured as net income divided by average total stockholders' equity."
+    }
+  ],
+  "los": [
+    {
+      "id": "32.a",
+      "text": "Describe the measurement of inventory at the lower of cost and net realisable value and its implications for financial statements and ratios."
+    },
+    {
+      "id": "32.b",
+      "text": "Calculate and explain how inflation and deflation of inventory costs affect the financial statements and ratios of companies that use different inventory valuation methods."
+    },
+    {
+      "id": "32.c",
+      "text": "Describe the presentation and disclosures relating to inventories and explain issues that analysts should consider when examining a company's inventory disclosures and other sources of information."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Lower of Cost and Market (U.S. GAAP for LIFO/Retail)",
+      "caption": "Market value is constrained within a band defined by NRV and NRV minus a normal profit margin.",
+      "mermaid": "flowchart TD\n    A[Replacement Cost] -->|Compare with Band| B{Within Band?}\n    B -->|Yes| C[Market = Replacement Cost]\n    B -->|RC > NRV| D[Market = NRV]\n    B -->|RC < NRV - Margin| E[Market = NRV - Normal Profit Margin]"
+    },
+    {
+      "title": "FIFO vs LIFO during Inflation",
+      "caption": "Impact of rising prices on inventory balances and cost flows.",
+      "mermaid": "flowchart TD\n    subgraph Inflation\n        A[FIFO] -->|Older/Lower Costs in COGS| B[Higher Ending Inventory & Higher Net Income]\n        C[LIFO] -->|Recent/Higher Costs in COGS| D[Lower Ending Inventory & Lower Net Income]\n    end"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Inventory Measurement: IFRS vs. U.S. GAAP",
+      "points": [
+        "Under <strong>IFRS</strong>, inventory is reported at the lower of cost and <strong>net realizable value (NRV)</strong>.",
+        "NRV equals expected sales price minus estimated selling and completion costs.",
+        "If NRV drops below cost, inventory is written down, and subsequent write-ups are allowed up to the original write-down amount.",
+        "Under <strong>U.S. GAAP</strong>, lower of cost or NRV is used for non-LIFO methods, whereas LIFO or retail methods use lower of cost or <strong>market</strong>.",
+        "U.S. GAAP market is replacement cost constrained by an upper limit (NRV) and lower limit (NRV minus normal profit margin). U.S. GAAP does <strong>not</strong> permit inventory write-ups."
+      ],
+      "tables": {
+        "headers": [
+          "Accounting Standard",
+          "Valuation Basis",
+          "Write-Ups Allowed?"
+        ],
+        "rows": [
+          [
+            "IFRS",
+            "Lower of Cost or NRV",
+            "Yes (up to original write-down)"
+          ],
+          [
+            "U.S. GAAP (FIFO/Average Cost)",
+            "Lower of Cost or NRV",
+            "No"
+          ],
+          [
+            "U.S. GAAP (LIFO/Retail)",
+            "Lower of Cost or Market",
+            "No"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Net Realizable Value (NRV)",
+          "text": "NRV = Expected Sales Price - Estimated Selling Costs - Completion Costs"
+        }
+      ],
+      "example": {
+        "title": "Inventory Write-Down Example",
+        "scenario": "Zoom, Inc. has inventory with an original cost of $210, expected selling price of $225, selling costs of $22, replacement cost of $197, and normal profit margin of $12.",
+        "solution": "Under lower of cost or NRV, NRV = $225 - $22 = $203. Since cost ($210) > NRV ($203), inventory is written down to $203 (a $7 loss). Under lower of cost or market (U.S. GAAP), market is replacement cost ($197) because it lies within the band [$191, $203]. Inventory is written down to $197 (a $13 loss)."
+      }
+    },
+    {
+      "title": "Financial Statement and Ratio Impact of Write-Downs",
+      "points": [
+        "Inventory write-downs decrease current assets, total assets, and stockholders' equity.",
+        "The <strong>current ratio</strong> decreases, while the <strong>quick ratio</strong> remains unaffected because inventory is excluded from its numerator.",
+        "Inventory turnover increases, which shortens days' inventory on hand and the cash conversion cycle.",
+        "Profitability metrics (gross margin, operating margin, net profit margin, ROA, and ROE) decline in the period of the write-down due to higher COGS.",
+        "In subsequent periods, lower carrying values reduce COGS, artificially boosting future profit margins and returns."
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Quick Ratio Trap",
+          "text": "An inventory write-down reduces current assets and lowers the current ratio, but it leaves the quick ratio completely unchanged!"
+        }
+      ],
+      "example": {
+        "title": "Ratio Effects of Write-Downs",
+        "scenario": "A firm records a large inventory write-down of $50,000, reported inside COGS.",
+        "solution": "COGS increases by $50,000, lowering net income. Total assets fall by $50,000. Asset turnover (Revenue / Average Assets) increases because assets drop while revenue is unchanged. Debt-to-equity rises because equity falls via lower retained earnings."
+      }
+    },
+    {
+      "title": "Inflation and Deflation Impact on FIFO and LIFO",
+      "points": [
+        "During periods of <strong>inflation</strong> and stable or growing inventory quantities, LIFO assigns higher recent costs to COGS, resulting in lower gross profit and lower ending inventory than FIFO.",
+        "FIFO assigns older, lower costs to COGS, resulting in higher net income and higher ending inventory values that better approximate economic value.",
+        "During <strong>deflationary</strong> periods, these impacts are completely reversed (LIFO yields lower COGS and higher ending inventory).",
+        "<strong>LIFO liquidation</strong> occurs when inventory quantities decline, causing older, lower costs to flow into COGS, temporarily inflating gross margins and tax liabilities."
+      ],
+      "tables": {
+        "headers": [
+          "Metric (Rising Prices)",
+          "FIFO",
+          "LIFO",
+          "Average Cost"
+        ],
+        "rows": [
+          [
+            "COGS",
+            "Lower",
+            "Higher",
+            "Intermediate"
+          ],
+          [
+            "Ending Inventory",
+            "Higher",
+            "Lower",
+            "Intermediate"
+          ],
+          [
+            "Gross Profit / Net Income",
+            "Higher",
+            "Lower",
+            "Intermediate"
+          ],
+          [
+            "Current Ratio",
+            "Higher",
+            "Lower",
+            "Intermediate"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "LIFO Liquidation Distortion",
+          "text": "LIFO liquidations release historical low costs into COGS during sales, creating a temporary, unsustainable surge in operating profit margins."
+        }
+      ],
+      "example": {
+        "title": "LIFO Liquidation Analysis",
+        "scenario": "A company experiences falling inventory quantities in Year 3 due to a supplier strike while input prices inflate at 5%.",
+        "solution": "The reduction in inventory triggers a LIFO liquidation. Older, lower costs from previous layers enter COGS, depressing COGS and artificially spiking the Year 3 gross profit margin."
+      }
+    },
+    {
+      "title": "Inventory Presentation, Disclosures, and Ratio Analysis",
+      "points": [
+        "Required disclosures include the cost flow method used, carrying values by classification (raw materials, work in progress, finished goods), inventory pledged as collateral, and valuation allowances.",
+        "IFRS firms must disclose write-down reversals, whereas U.S. GAAP firms do not.",
+        "Analyzing the mix of inventory categories provides insights: rising raw materials/WIP signal future growth, whereas rising finished goods relative to sales signal falling demand and potential obsolescence.",
+        "<strong>Inventory turnover</strong> and <strong>days of inventory on hand (DOH)</strong> measure operational efficiency, but exceptionally high turnover with low sales growth can indicate understocking and lost sales."
+      ],
+      "tables": {
+        "headers": [
+          "Inventory Trend Sign",
+          "Potential Business Implication"
+        ],
+        "rows": [
+          [
+            "Raw materials & WIP rising",
+            "Expected increase in future demand and production"
+          ],
+          [
+            "Finished goods growing faster than sales",
+            "Declining demand, potential obsolescence, future write-downs"
+          ],
+          [
+            "High turnover + low sales growth",
+            "Inadequate inventory levels, lost customer sales"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Key Activity Ratios",
+          "text": "Inventory Turnover = Cost of Sales / Average Inventory\nDays of Inventory on Hand (DOH) = 365 / Inventory Turnover"
+        }
+      ],
+      "example": {
+        "title": "Hyzer Corp Inventory Evaluation",
+        "scenario": "Hyzer Corp reports a dramatic drop in ending inventory from $900k to $300k in 20X7 alongside a 36% jump in sales, while raw materials and WIP proportions remain stable.",
+        "solution": "Because raw materials and WIP did not drop proportionately, and finished goods allowances did not spike, obsolescence or falling demand is ruled out. Combined with surging sales, the drop points to supply-side constraints or efficiency gains."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "Under IFRS, inventory is reported on the balance sheet at the lower of cost and ___ value.",
+      "answers": [
+        "net realizable|net realisable"
+      ],
+      "explanation": "Under IFRS, inventory is measured at the lower of cost and net realizable value (NRV)."
+    },
+    {
+      "prompt": "Unlike IFRS, U.S. GAAP strictly prohibits any subsequent ___ of inventory once a write-down has been recognized.",
+      "answers": [
+        "write-up|write up"
+      ],
+      "explanation": "U.S. GAAP does not allow inventory values to be written back up following a prior write-down."
+    },
+    {
+      "prompt": "During periods of rising prices and stable inventory levels, the ___ inventory method results in the highest cost of goods sold.",
+      "answers": [
+        "LIFO",
+        "last-in, first-out"
+      ],
+      "explanation": "Under LIFO, the most recent and higher purchase costs are assigned to COGS during inflationary cycles."
+    },
+    {
+      "prompt": "A ___ liquidation occurs when a LIFO firm's inventory quantities decline, releasing older, lower costs into COGS and temporarily inflating profit margins.",
+      "answers": [
+        "LIFO"
+      ],
+      "explanation": "LIFO liquidation happens when inventory sales exceed purchases, drawing down older historical layers."
+    },
+    {
+      "prompt": "Manufacturing firms typically report inventory across three distinct accounts: raw materials, work in progress, and ___ goods.",
+      "answers": [
+        "finished"
+      ],
+      "explanation": "Manufacturing disclosures break down inventory into raw materials, work in progress, and finished goods."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A firm writes down its inventory from cost to net realizable value. Which of the following financial statement impacts will occur in the period of the write-down?",
+      "options": [
+        "The quick ratio will decrease.",
+        "Total asset turnover will increase.",
+        "Stockholders' equity will remain unchanged."
+      ],
+      "correctIndex": 1,
+      "explanation": "An inventory write-down reduces current and total assets. Since revenue is unchanged while total assets decline, total asset turnover (Revenue / Average Assets) increases. The quick ratio is unaffected because inventory is excluded from its numerator, and equity decreases due to lower net income."
+    },
+    {
+      "question": "During a period of rising purchase prices and stable inventory quantities, a company using FIFO compared to LIFO will report:",
+      "options": [
+        "higher cost of goods sold and lower net income.",
+        "lower ending inventory and higher gross profit.",
+        "lower cost of goods sold and higher ending inventory."
+      ],
+      "correctIndex": 2,
+      "explanation": "Under FIFO, older and lower costs are assigned to COGS, resulting in lower COGS, higher net income, and higher ending inventory compared to LIFO during inflationary periods."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain why an inventory write-down impacts the current ratio and the quick ratio differently.",
+      "modelAnswer": "The current ratio includes inventory in current assets, so an inventory write-down reduces current assets and decreases the current ratio. The quick ratio excludes inventory from its numerator (using only cash, marketable securities, and receivables), making it completely unaffected by an inventory write-down."
+    },
+    {
+      "question": "Why are LIFO firms less likely to recognize inventory write-downs during inflationary periods compared to FIFO firms?",
+      "modelAnswer": "LIFO ending inventory is valued using older, historical costs which are typically much lower than current economic values or replacement costs (assuming inflation). Because historical book values are well below current net realizable value, impairment triggers are rarely met under LIFO."
+    },
+    {
+      "question": "What is a LIFO liquidation, and why should analysts view the resulting increase in profit margins with caution?",
+      "modelAnswer": "A LIFO liquidation occurs when inventory quantities decline, forcing older, lower-cost inventory layers into COGS. This temporarily depresses COGS and inflates operating margins. Analysts view this with caution because it is an unsustainable, non-recurring boost driven by liquidating safety stocks rather than core operating efficiency."
+    },
+    {
+      "question": "How can an analyst use the directional changes in raw materials, work in progress, and finished goods inventories to forecast future company earnings?",
+      "modelAnswer": "An increase in raw materials or work in progress signals that management anticipates higher future demand and production expansion, pointing toward higher future revenues and earnings. Conversely, rising finished goods while raw materials decline suggests softening demand and potential future write-downs."
+    },
+    {
+      "question": "Discuss the primary differences between IFRS and U.S. GAAP regarding the reversal of inventory write-downs.",
+      "modelAnswer": "IFRS permits the reversal of inventory write-downs if net realizable value subsequently recovers, recognizing a gain in the income statement (capped at the original write-down amount). U.S. GAAP strictly prohibits any subsequent write-ups of inventory, regardless of market recovery."
+    }
+  ],
+  "flashcards": []
+}
