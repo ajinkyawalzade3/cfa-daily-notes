@@ -301,5 +301,76 @@
       "modelAnswer": "When an asset is reclassified as held for sale, depreciation and amortization cease immediately. The asset is tested for impairment (carrying value versus fair value less selling costs) and written down if necessary. Under both IFRS and U.S. GAAP, subsequent recoveries in value for assets held for sale can be recognized up to the original carrying amount before impairment."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What is the key accounting distinction between finite-lived and indefinite-lived intangible assets?",
+      "back": "Finite-lived intangibles are amortized over their useful lives and tested for impairment; indefinite-lived intangibles are not amortized but must be tested for impairment at least annually."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do IFRS and U.S. GAAP differ regarding the accounting treatment of Research and Development (R&D) costs?",
+      "back": "IFRS expenses research costs as incurred but allows capitalization of development costs once specific technical and economic feasibility criteria are met. U.S. GAAP expenses all R&D costs as incurred (with specific exceptions for software)."
+    },
+    {
+      "tag": "Concept",
+      "front": "How are unrecorded internal intangibles handled under the acquisition method in a business combination?",
+      "back": "The purchase price is allocated to all identifiable intangible assets at fair value. Any residual unallocated purchase price is assigned to goodwill."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Can an impairment loss be reversed under U.S. GAAP for long-term assets held for use?",
+      "back": "No. Impairment loss reversals are strictly prohibited under U.S. GAAP for assets held for use. (Note: IFRS does permit reversals up to historical cost)."
+    },
+    {
+      "tag": "Comparison",
+      "front": "What is the primary difference in the impairment test trigger between IFRS and U.S. GAAP?",
+      "back": "IFRS requires an annual assessment of impairment indicators. U.S. GAAP only tests for impairment when specific events or changes in circumstances indicate that the carrying value may not be recoverable."
+    },
+    {
+      "tag": "Formula",
+      "front": "Under IFRS, how is the impairment loss calculated, and what is the benchmark called?",
+      "back": "Impairment Loss = Carrying Value - Recoverable Amount, where the Recoverable Amount is the greater of fair value less costs to sell and value in use."
+    },
+    {
+      "tag": "Formula",
+      "front": "Under U.S. GAAP, describe the two-step impairment process.",
+      "back": "Step 1 (Recoverability Test): Compare carrying value to undiscounted future cash flows. Step 2 (Loss Measurement): If carrying value > undiscounted cash flows, the loss is measured as Carrying Value - Fair Value."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for calculating the Gain or Loss upon the derecognition/sale of a long-term asset?",
+      "back": "Gain / Loss = Sale Proceeds - Carrying Value, where Carrying Value = Original Cost - Accumulated Depreciation - Impairment Charges."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for Average Age of an asset base (assuming straight-line depreciation)?",
+      "back": "Accumulated Depreciation / Annual Depreciation Expense"
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for Total Useful Life of an asset base (assuming straight-line depreciation)?",
+      "back": "Gross PP&E / Annual Depreciation Expense"
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for Remaining Useful Life of an asset base (assuming straight-line depreciation)?",
+      "back": "Net PP&E / Annual Depreciation Expense (or Gross PP&E minus Accumulated Depreciation, divided by Annual Depreciation Expense)"
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What major assumption can severely distort analytical age and life formulas for long-term assets?",
+      "back": "They assume straight-line depreciation and zero salvage value. Accelerated depreciation methods or large salvage values will heavily distort the calculated metrics."
+    },
+    {
+      "tag": "Example",
+      "front": "Equipment cost is $900k, accumulated depreciation is $100k, and IFRS recoverable amount is $785k. What is the impairment loss?",
+      "back": "Carrying value is $800,000 ($900k - $100k). Since $800,000 > recoverable amount of $785,000, an impairment loss of $15,000 is recognized."
+    },
+    {
+      "tag": "Example",
+      "front": "A company acquires a target for $10M with identifiable net assets of $6M. An identifiable patent worth $1.5M is recognized. What is the goodwill?",
+      "back": "Identifiable net assets total $7.5M ($6M + $1.5M patent). Goodwill = Purchase Price ($10M) - Net Identifiable Assets ($7.5M) = $2.5M."
+    }
+  ]
 }

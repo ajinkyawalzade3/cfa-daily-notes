@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:15:39.465Z",
+  "updatedAt": "2026-12-24T12:05:44.180Z",
   "currentChapterId": "b2-r33",
   "totalCatalogChapters": 65,
   "publishedCount": 7,
@@ -84,8 +84,8 @@
       "readingNumber": 33,
       "title": "Analysis Of Long-Term Assets",
       "publishedAt": "2026-12-24T03:15:39.430Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],
