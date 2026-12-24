@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T03:14:10.425Z",
-  "currentChapterId": "b2-r32",
+  "updatedAt": "2026-12-24T03:15:39.465Z",
+  "currentChapterId": "b2-r33",
   "totalCatalogChapters": 65,
-  "publishedCount": 6,
+  "publishedCount": 7,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -75,16 +75,21 @@
       "hasFlashcards": false,
       "flashcardsCount": 0,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r33",
       "dayIndex": 7,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 33,
-      "title": "Analysis Of Long-Term Assets"
-    },
+      "title": "Analysis Of Long-Term Assets",
+      "publishedAt": "2026-12-24T03:15:39.430Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r34",
       "dayIndex": 8,
@@ -147,6 +152,13 @@
       "bookNumber": 2,
       "readingNumber": 42,
       "title": "Overview Of Equity Securities"
+    },
+    {
+      "id": "b2-r43",
+      "dayIndex": 17,
+      "bookNumber": 2,
+      "readingNumber": 43,
+      "title": "Company Analysis: Past And Present"
     }
   ]
 }

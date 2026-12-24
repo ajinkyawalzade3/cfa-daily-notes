@@ -1,0 +1,305 @@
+{
+  "id": "b2-r33",
+  "dayIndex": 7,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 33,
+  "title": "Analysis Of Long-Term Assets",
+  "readTime": "15 min read",
+  "publishedAt": "2026-12-24T03:15:39.430Z",
+  "overview": "This reading covers the financial reporting, impairment, derecognition, and disclosures of long-lived assets, including tangible property, plant, and equipment and intangible assets under both IFRS and U.S. GAAP. It details how capitalization, impairments, and asset disposals impact financial statements and key analytical ratios.",
+  "glossary": [
+    {
+      "term": "PP&E",
+      "fullForm": "Property, Plant, and Equipment",
+      "meaning": "Tangible long-lived assets held for use in the production or supply of goods or services, for rental to others, or for administrative purposes."
+    },
+    {
+      "term": "IFRS",
+      "fullForm": "International Financial Reporting Standards",
+      "meaning": "Global accounting standards issued by the International Accounting Standards Board (IASB)."
+    },
+    {
+      "term": "U.S. GAAP",
+      "fullForm": "United States Generally Accepted Accounting Principles",
+      "meaning": "Accounting standards formulated by the Financial Accounting Standards Board (FASB) for use in the United States."
+    },
+    {
+      "term": "R&D",
+      "fullForm": "Research and Development",
+      "meaning": "Activities directed toward innovation, introduction, and improvement of products and processes."
+    },
+    {
+      "term": "ROA",
+      "fullForm": "Return on Assets",
+      "meaning": "A profitability ratio measured as net income divided by total assets."
+    },
+    {
+      "term": "ROE",
+      "fullForm": "Return on Equity",
+      "meaning": "A profitability ratio measured as net income divided by total shareholders' equity."
+    },
+    {
+      "term": "OCI",
+      "fullForm": "Other Comprehensive Income",
+      "meaning": "Revenues, expenses, gains, and losses that are excluded from net income on the income statement but included in equity."
+    },
+    {
+      "term": "CFO",
+      "fullForm": "Cash Flow from Operations",
+      "meaning": "Cash flows generated from core operating activities."
+    },
+    {
+      "term": "CFI",
+      "fullForm": "Cash Flow from Investing",
+      "meaning": "Cash flows associated with the acquisition and disposal of long-term assets and investments."
+    }
+  ],
+  "los": [
+    {
+      "id": "33.a",
+      "text": "Compare the financial reporting of the following types of intangible assets: purchased, internally developed, and acquired in a business combination."
+    },
+    {
+      "id": "33.b",
+      "text": "Explain and evaluate how impairment and derecognition of property, plant, and equipment and intangible assets affect the financial statements and ratios."
+    },
+    {
+      "id": "33.c",
+      "text": "Analyze and interpret financial statement disclosures regarding property, plant, and equipment and intangible assets."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Impairment Testing and Measurement Framework",
+      "caption": "Comparison of Impairment Testing under IFRS and U.S. GAAP",
+      "mermaid": "flowchart TD\n    A[Long-Lived Asset Impairment Test] --> B[IFRS: Carrying Value vs. Recoverable Amount]\n    A --> C[U.S. GAAP: Step 1 Recoverability Test]\n    B --> B1[Recoverable Amount = Greater of Fair Value Less Selling Costs & Value in Use]\n    C --> C1[Test: Carrying Value vs Undiscounted Future Cash Flows]\n    C1 -->|Carrying Value > Undiscounted CFs| C2[Step 2: Measure Loss as Carrying Value minus Fair Value]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Intangible Long-Lived Assets",
+      "points": [
+        "<strong>Intangible assets</strong> are long-term assets lacking physical substance, such as patents, copyrights, franchises, and brand names.",
+        "Finite-lived intangibles are amortized over their useful lives; indefinite-lived intangibles are not amortized but tested for impairment at least annually.",
+        "Under <strong>IFRS</strong>, research costs are expensed as incurred, but development costs may be capitalized if specific criteria are met.",
+        "Under <strong>U.S. GAAP</strong>, both research and development costs are generally expensed as incurred, with specific exceptions for software development for sale or internal use.",
+        "In a <strong>business combination</strong>, the acquisition method requires allocating the purchase price to all identifiable intangible assets at fair value, with any residual assigned to goodwill."
+      ],
+      "tables": {
+        "headers": [
+          "Intangible Type",
+          "Accounting Treatment",
+          "Amortization / Impairment"
+        ],
+        "rows": [
+          [
+            "Purchased Intangible",
+            "Capitalized at purchase cost/fair value",
+            "Amortized if finite life; annual impairment test if indefinite life"
+          ],
+          [
+            "Internally Developed (IFRS)",
+            "Research expensed; development capitalized if criteria met",
+            "Amortized over useful life once available for use"
+          ],
+          [
+            "Internally Developed (GAAP)",
+            "Generally expensed as incurred (except software)",
+            "Expensed when incurred"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "IFRS vs. U.S. GAAP R&D",
+          "text": "IFRS allows capitalization of development costs once technical and economic feasibility criteria are met. U.S. GAAP expenses all R&D as incurred, except for capitalized software development costs."
+        }
+      ],
+      "example": {
+        "title": "Business Combination Intangibles Allocation",
+        "scenario": "A company acquires a target firm for $10,000,000. The fair value of the target's identifiable net assets (excluding previously unrecorded internally developed intangibles) is $6,000,000. Upon acquisition, an identifiable patent with a fair value of $1,500,000 is recognized.",
+        "solution": "The identifiable patent is capitalized at its fair value of $1,500,000. The net identifiable assets acquired now total $7,500,000 ($6,000,000 + $1,500,000). Goodwill recorded is the excess of purchase price over net identifiable assets: $10,000,000 - $7,500,000 = $2,500,000."
+      }
+    },
+    {
+      "title": "Impairment and Derecognition",
+      "points": [
+        "An <strong>impairment</strong> represents an unanticipated decline in an asset's value below its carrying value, resulting in a write-down and an income statement loss.",
+        "Under <strong>IFRS</strong>, an asset is impaired if carrying value exceeds the <strong>recoverable amount</strong> (greater of fair value less selling costs and value in use). Loss reversals are permitted up to historical cost.",
+        "Under <strong>U.S. GAAP</strong>, an asset is tested via a <strong>recoverability test</strong> using undiscounted future cash flows. If impaired, the loss is measured as carrying value minus fair value. Subsequent recoveries are prohibited for assets held for use.",
+        "<strong>Derecognition</strong> occurs when an asset is sold, abandoned, or exchanged, removing its carrying value and recognizing a gain or loss in the income statement."
+      ],
+      "tables": {
+        "headers": [
+          "Feature",
+          "IFRS",
+          "U.S. GAAP"
+        ],
+        "rows": [
+          [
+            "Impairment Test Trigger",
+            "Annual assessment of indicators",
+            "Tested only when events indicate non-recoverability"
+          ],
+          [
+            "Impairment Test Measure",
+            "Carrying value vs. Recoverable Amount",
+            "Carrying value vs. Undiscounted Cash Flows (Step 1)"
+          ],
+          [
+            "Loss Measurement",
+            "Carrying value minus Recoverable Amount",
+            "Carrying value minus Fair Value (Step 2)"
+          ],
+          [
+            "Loss Reversals",
+            "Permited (up to original carrying value)",
+            "Not permitted for assets held for use"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Gain/Loss on Sale of Long-Term Asset",
+          "text": "Gain or Loss = Sale Proceeds - Carrying Value (where Carrying Value = Original Cost - Accumulated Depreciation - Impairment Charges)."
+        }
+      ],
+      "example": {
+        "title": "Asset Impairment Calculation under IFRS and GAAP",
+        "scenario": "Equipment has an original cost of $900,000 and accumulated depreciation of $100,000 (carrying value = $800,000). Under IFRS, the recoverable amount is $785,000. Under U.S. GAAP, expected future undiscounted cash flows are $795,000 and fair value is $790,000.",
+        "solution": "Under IFRS, carrying value ($800,000) > recoverable amount ($785,000), so an impairment loss of $15,000 is recognized. Under U.S. GAAP, carrying value ($800,000) > undiscounted cash flows ($795,000), so the asset is impaired; the loss is measured as carrying value minus fair value: $800,000 - $790,000 = $10,000."
+      }
+    },
+    {
+      "title": "Long-Term Asset Disclosures and Analytical Tools",
+      "points": [
+        "Companies must disclose measurement bases, depreciation methods, useful lives, gross carrying values, accumulated depreciation, and reconciliation of carrying amounts.",
+        "Analysts use financial statement disclosures to estimate asset age, total useful life, and remaining useful life to evaluate operational efficiency and capital expenditure needs.",
+        "<strong>Average Age</strong> can be approximated as Accumulated Depreciation / Annual Depreciation Expense (assuming straight-line depreciation).",
+        "<strong>Total Useful Life</strong> can be approximated as Gross PP&E / Annual Depreciation Expense.",
+        "<strong>Remaining Useful Life</strong> can be approximated as Net PP&E / Annual Depreciation Expense."
+      ],
+      "tables": {
+        "headers": [
+          "Metric",
+          "Formula (Straight-Line Assumption)",
+          "Analytical Purpose"
+        ],
+        "rows": [
+          [
+            "Average Age",
+            "Accumulated Depreciation / Annual Depreciation Expense",
+            "Estimates how old the asset base is; indicates modernization needs."
+          ],
+          [
+            "Total Useful Life",
+            "Gross PP&E / Annual Depreciation Expense",
+            "Estimates expected total lifespan of asset mix."
+          ],
+          [
+            "Remaining Useful Life",
+            "Net PP&E / Annual Depreciation Expense",
+            "Estimates remaining productive capacity before replacement."
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Straight-Line Assumptions",
+          "text": "The age and life formulas assume straight-line depreciation and zero salvage value. They can be heavily distorted if the company uses accelerated depreciation methods or maintains significant salvage values."
+        }
+      ],
+      "example": {
+        "title": "Calculating Asset Age and Lives",
+        "scenario": "At year-end, a company reports Gross PP&E of $3,000,000, Accumulated Depreciation of $1,000,000, and annual depreciation expense of $500,000.",
+        "solution": "Average Age = $1,000,000 / $500,000 = 2.0 years. Total Useful Life = $3,000,000 / $500,000 = 6.0 years. Remaining Useful Life = ($3,000,000 - $1,000,000) / $500,000 = 4.0 years."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "Under IFRS, development costs may be capitalized if the firm can demonstrate the technical feasibility and intent to complete and use or sell the asset, whereas research costs are ___ as incurred.",
+      "answers": [
+        "expensed"
+      ],
+      "explanation": "Research costs under IFRS are always expensed as incurred, whereas development costs can be capitalized if criteria are met."
+    },
+    {
+      "prompt": "Goodwill is an unidentifiable intangible asset created exclusively in a ___ combination and is tested for impairment at least annually.",
+      "answers": [
+        "business"
+      ],
+      "explanation": "Goodwill only arises and is recognized when acquired through a business combination; internally generated goodwill cannot be capitalized."
+    },
+    {
+      "prompt": "Under U.S. GAAP, the first step of testing an asset for impairment requires comparing the asset's carrying value with its expected future ___ cash flows.",
+      "answers": [
+        "undiscounted"
+      ],
+      "explanation": "U.S. GAAP uses undiscounted future cash flows for the recoverability test to determine whether an impairment has occurred."
+    },
+    {
+      "prompt": "When an impaired long-lived asset is written down, the resulting impairment charge is recognized as a(n) ___ in the income statement.",
+      "answers": [
+        "loss"
+      ],
+      "explanation": "Impairments reduce asset carrying values and are recognized as losses on the income statement."
+    },
+    {
+      "prompt": "The remaining useful life of a firm's PP&E can be estimated by dividing net PP&E by the annual ___ expense.",
+      "answers": [
+        "depreciation"
+      ],
+      "explanation": "Remaining useful life is calculated as Net PP&E divided by annual depreciation expense under straight-line assumptions."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following statements regarding the impairment of long-lived assets under IFRS and U.S. GAAP is most accurate?",
+      "options": [
+        "Under IFRS, subsequent reversals of impairment losses are permitted up to the original historical cost.",
+        "Under U.S. GAAP, impairment losses on assets held for use can be reversed if market conditions improve.",
+        "Both IFRS and U.S. GAAP require the use of undiscounted future cash flows to measure the impairment loss amount."
+      ],
+      "correctIndex": 0,
+      "explanation": "Under IFRS, impairment loss reversals are permitted up to the original historical cost. U.S. GAAP prohibits impairment reversals for assets held for use and measures impairment losses using fair value or discounted cash flows."
+    },
+    {
+      "question": "An analyst is evaluating a company that capitalizes an expenditure rather than expensing it immediately. In the year of the expenditure, the company's financial statements will report:",
+      "options": [
+        "lower net income, lower assets, and lower operating cash flow.",
+        "higher net income, higher assets, and higher operating cash flow.",
+        "higher net income, higher assets, and lower operating cash flow."
+      ],
+      "correctIndex": 1,
+      "explanation": "Capitalizing an expenditure results in higher net income in the first year (due to lower expense), higher assets on the balance sheet, and higher operating cash flow because the outflow is classified as an investing cash outflow in CFI rather than an operating cash outflow in CFO."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain how management discretion in determining asset impairments can be used for earnings management.",
+      "modelAnswer": "Because impairment testing under both IFRS and U.S. GAAP relies heavily on subjective estimates of future cash flows, fair values, and discount rates, management has considerable discretion over timing and amounts. Managers may delay impairment charges during profitable periods to smooth earnings, or take 'big bath' write-downs during down years or management transitions to boost future ROA and ROE through lower future depreciation."
+    },
+    {
+      "question": "Compare the financial statement impact of internally generated intangible assets versus purchased intangible assets.",
+      "modelAnswer": "Internally generated intangibles (aside from capitalized software and development under IFRS) are expensed as incurred, leading to lower assets, lower equity, and lower net income in the year of creation. Purchased intangibles are capitalized on the balance sheet at fair value, resulting in higher assets, higher equity, and higher initial net income (followed by lower net income in subsequent periods due to amortization)."
+    },
+    {
+      "question": "Why does U.S. GAAP use undiscounted cash flows for the recoverability test but fair value (or discounted cash flows) to measure the actual impairment loss?",
+      "modelAnswer": "Using undiscounted cash flows for the initial recoverability test prevents normal macroeconomic fluctuations or temporary increases in discount rates from inappropriately triggering impairments on long-lived operating assets. Once impairment is confirmed, fair value (or discounted cash flows) provides a realistic measure of the economic loss to be recorded on the balance sheet."
+    },
+    {
+      "question": "What are the limitations of using historical cost, accumulated depreciation, and annual depreciation expense to estimate the average age and useful life of a firm's PP&E?",
+      "modelAnswer": "These estimations rely on strict assumptions: straight-line depreciation and zero salvage value. They can be severely distorted if a company uses accelerated depreciation methods, holds assets past their estimated useful lives, or has a diverse mix of asset classes with varying depreciation rates."
+    },
+    {
+      "question": "Describe the accounting treatment when a long-lived asset is reclassified from 'held for use' to 'held for sale'.",
+      "modelAnswer": "When an asset is reclassified as held for sale, depreciation and amortization cease immediately. The asset is tested for impairment (carrying value versus fair value less selling costs) and written down if necessary. Under both IFRS and U.S. GAAP, subsequent recoveries in value for assets held for sale can be recognized up to the original carrying amount before impairment."
+    }
+  ],
+  "flashcards": []
+}
