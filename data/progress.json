@@ -1,7 +1,7 @@
 {
   "currentDay": 8,
   "currentChapterId": "b2-r34",
-  "status": "notes_published",
+  "status": "flashcards_published",
   "completedChapters": [
     "b2-r27",
     "b2-r28",
@@ -59,7 +59,7 @@
       "day": 8,
       "chapterId": "b2-r34",
       "notesPublishedAt": "2026-12-25T03:16:51.959Z",
-      "flashcardsPublishedAt": null
+      "flashcardsPublishedAt": "2026-12-25T11:59:41.035Z"
     }
   ]
 }

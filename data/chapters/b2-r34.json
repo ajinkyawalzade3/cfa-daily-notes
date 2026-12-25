@@ -362,5 +362,76 @@
       "modelAnswer": "A sales-type lease occurs when the lessor is a manufacturer or dealer; the lessor derecognizes the asset, records revenue equal to the present value of lease payments, records cost of sales, and recognizes an upfront profit or loss at inception. A direct financing lease occurs when the lessor is a financial institution; any initial gain or loss on derecognition is deferred and recognized over the lease term as interest income."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What does ROU stand for and what does it represent?",
+      "back": "Right-of-Use. It is an intangible asset representing a lessee's right to use an underlying asset for the lease term."
+    },
+    {
+      "tag": "Concept",
+      "front": "How are leases classified under both IFRS and U.S. GAAP?",
+      "back": "Leases are classified as either a finance lease (if substantially all risks and rewards of ownership are transferred) or an operating lease."
+    },
+    {
+      "tag": "Formula",
+      "front": "How are the initial ROU asset and lease liability calculated for a lessee?",
+      "back": "Both are calculated as the present value of future lease payments discounted at the implicit interest rate."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do IFRS and U.S. GAAP differ regarding lessee income statement presentation for finance vs. operating leases?",
+      "back": "For finance leases, both report separate interest and amortization expense. For operating leases, U.S. GAAP reports a single combined lease expense, whereas IFRS treats all leases as finance leases (recognizing separate interest and ROU amortization)."
+    },
+    {
+      "tag": "Comparison",
+      "front": "What is the difference between a sales-type lease and a direct financing lease for a lessor?",
+      "back": "A sales-type lease involves a manufacturer/dealer recognizing an upfront profit or loss at inception. A direct financing lease (by a financial company) defers any initial gain or loss to be recognized as interest income over the lease life."
+    },
+    {
+      "tag": "Concept",
+      "front": "Who bears the investment risk in a defined contribution plan vs. a defined benefit plan?",
+      "back": "In a defined contribution plan, the employee bears the investment risk. In a defined benefit plan, the employer bears the investment risk."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the full form of PVDBO (IFRS) and PBO (U.S. GAAP)?",
+      "back": "PVDBO: Present Value of Defined Benefit Obligation (IFRS). PBO: Projected Benefit Obligation (U.S. GAAP, incorporates future salary growth)."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do IFRS and U.S. GAAP differ in treating actuarial gains and losses in defined benefit pension plans?",
+      "back": "IFRS takes actuarial gains and losses directly to OCI (remeasurements, never reclassified to the income statement). U.S. GAAP takes them to OCI and amortizes them to the income statement over time."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Does the choice of accounting framework (IFRS vs. U.S. GAAP) change the total economic periodic pension cost?",
+      "back": "No. The total economic periodic pension cost is identical under both; only the timing and allocation between the Income Statement and OCI differ."
+    },
+    {
+      "tag": "Concept",
+      "front": "At what point in time and at what value are stock grants and options valued for share-based compensation?",
+      "back": "They are valued at the grant date fair value and expensed over the vesting (service) period."
+    },
+    {
+      "tag": "Comparison",
+      "front": "What valuation methods are used for Stock Grants versus Stock Options?",
+      "back": "Stock grants are valued using the market price of the stock on the grant date. Stock options are valued using option pricing models like Black-Scholes-Merton or binomial models."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Why can stock options create a risk-incentive trap for managers compared to stock grants or SARs?",
+      "back": "Because options have asymmetric payoffs (cannot fall below zero if the stock price drops), they can incentivize managers to take excessive, high-risk bets."
+    },
+    {
+      "tag": "Concept",
+      "front": "What does SARs stand for and how do they function?",
+      "back": "Stock Appreciation Rights. They grant employees cash payments linked to increases in the company's share price without actually issuing new shares."
+    },
+    {
+      "tag": "Formula",
+      "front": "How are lease liabilities classified on the balance sheet regarding maturities?",
+      "back": "Next year's principal repayment is classified as a current liability, while all remaining principal repayments are classified as long-term liabilities."
+    }
+  ]
 }

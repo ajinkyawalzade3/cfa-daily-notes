@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:16:51.992Z",
+  "updatedAt": "2026-12-25T11:59:41.090Z",
   "currentChapterId": "b2-r34",
   "totalCatalogChapters": 65,
   "publishedCount": 8,
@@ -96,8 +96,8 @@
       "readingNumber": 34,
       "title": "Topics In Long-Term Liabilities And Equity",
       "publishedAt": "2026-12-25T03:16:51.959Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],
