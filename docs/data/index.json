@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T12:05:44.180Z",
-  "currentChapterId": "b2-r33",
+  "updatedAt": "2026-12-25T03:16:51.992Z",
+  "currentChapterId": "b2-r34",
   "totalCatalogChapters": 65,
-  "publishedCount": 7,
+  "publishedCount": 8,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -87,16 +87,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r34",
       "dayIndex": 8,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 34,
-      "title": "Topics In Long-Term Liabilities And Equity"
-    },
+      "title": "Topics In Long-Term Liabilities And Equity",
+      "publishedAt": "2026-12-25T03:16:51.959Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r35",
       "dayIndex": 9,
@@ -159,6 +164,13 @@
       "bookNumber": 2,
       "readingNumber": 43,
       "title": "Company Analysis: Past And Present"
+    },
+    {
+      "id": "b2-r44",
+      "dayIndex": 18,
+      "bookNumber": 2,
+      "readingNumber": 44,
+      "title": "Industry And Competitive Analysis"
     }
   ]
 }

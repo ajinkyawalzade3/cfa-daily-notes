@@ -1,0 +1,366 @@
+{
+  "id": "b2-r34",
+  "dayIndex": 8,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 34,
+  "title": "Topics In Long-Term Liabilities And Equity",
+  "readTime": "20 min read",
+  "publishedAt": "2026-12-25T03:16:51.959Z",
+  "overview": "This chapter covers the financial reporting and analysis of long-term liabilities and equity, focusing extensively on lease accounting for both lessees and lessors, deferred compensation plans including defined contribution and defined benefit pensions, and share-based compensation.",
+  "glossary": [
+    {
+      "term": "ROU",
+      "fullForm": "Right-of-Use",
+      "meaning": "An intangible asset representing a lessee's right to use an underlying asset for the lease term."
+    },
+    {
+      "term": "IFRS",
+      "fullForm": "International Financial Reporting Standards",
+      "meaning": "Accounting standards issued by the International Accounting Standards Board (IASB)."
+    },
+    {
+      "term": "U.S. GAAP",
+      "fullForm": "United States Generally Accepted Accounting Principles",
+      "meaning": "Accounting standards formulated by the Financial Accounting Standards Board (FASB) in the United States."
+    },
+    {
+      "term": "PVDBO",
+      "fullForm": "Present Value of Defined Benefit Obligation",
+      "meaning": "The actuarial present value of expected future pension payments earned by employees to date under IFRS."
+    },
+    {
+      "term": "PBO",
+      "fullForm": "Projected Benefit Obligation",
+      "meaning": "The actuarial present value of future pension benefits earned to date under U.S. GAAP, incorporating future salary growth assumptions."
+    },
+    {
+      "term": "OCI",
+      "fullForm": "Other Comprehensive Income",
+      "meaning": "Revenues, expenses, gains, and losses that bypass the income statement and are reported directly in equity."
+    },
+    {
+      "term": "APIC",
+      "fullForm": "Additional Paid-In Capital",
+      "meaning": "The excess of issue price over par value of common or preferred stock."
+    },
+    {
+      "term": "SARs",
+      "fullForm": "Stock Appreciation Rights",
+      "meaning": "Share-based compensation awards that grant employees cash payments linked to increases in the company's share price without issuing new shares."
+    }
+  ],
+  "los": [
+    {
+      "id": "34.a",
+      "text": "Explain the financial reporting of leases from the perspectives of lessors and lessees."
+    },
+    {
+      "id": "34.b",
+      "text": "Explain the financial reporting of defined contribution, defined benefit, and stock-based compensation plans."
+    },
+    {
+      "id": "34.c",
+      "text": "Describe the financial statement presentation of and disclosures relating to long-term liabilities and share-based compensation."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Lease Classification and Lessee Reporting Framework",
+      "caption": "Overview of lease classification rules and balance sheet/income statement recognition for lessees under IFRS and U.S. GAAP.",
+      "mermaid": "flowchart TD\n    A[Lease Contract] --> B{Finance Lease Criteria Met?}\n    B -->|Yes| C[Finance Lease: Record ROU Asset & Lease Liability]\n    B -->|No| D[Operating Lease]\n    C --> E[IFRS & US GAAP: Separate Interest & Amortization Expense]\n    D --> F[IFRS: Same as Finance Lease (ROU Asset & Liability)]\n    D --> G[US GAAP: Single Lease Expense, ROU Asset matches Liability]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Lease Accounting for Lessees",
+      "points": [
+        "A lease gives the <strong>lessee</strong> the right to use a specific asset owned by the <strong>lessor</strong> in exchange for periodic payments.",
+        "Under both IFRS and U.S. GAAP, a lease is classified as a <strong>finance lease</strong> if it transfers substantially all the risks and rewards of ownership (e.g., transfers ownership, contains a purchase option expected to be exercised, lasts for most of the asset's useful life, PV of payments >= fair value, or asset is specialized). Otherwise, it is an <strong>operating lease</strong>.",
+        "<strong>IFRS Lessee Accounting</strong>: Except for short-term (<12 months) or low-value leases, the lessee recognizes an <strong>ROU asset</strong> and a <strong>lease liability</strong> equal to the present value of lease payments. On the income statement, interest expense and ROU asset amortization are reported separately.",
+        "<strong>U.S. GAAP Lessee Accounting</strong>: Finance leases are reported identically to IFRS. For operating leases, a lease liability and ROU asset are also recorded, but the ROU asset is amortized by the principal repayment amount each period so that the ROU asset equals the lease liability, and a single combined <strong>lease expense</strong> is reported."
+      ],
+      "tables": {
+        "headers": [
+          "Financial Statement",
+          "Finance Lease (IFRS & US GAAP)",
+          "Operating Lease (US GAAP)"
+        ],
+        "rows": [
+          [
+            "Balance Sheet",
+            "ROU Asset amortized straight-line; Lease Liability amortized via loan amortization.",
+            "ROU Asset equals Lease Liability; ROU amortized by principal payment amount."
+          ],
+          [
+            "Income Statement",
+            "Separate Interest Expense and Amortization Expense.",
+            "Single combined Lease Expense (Interest + Amortization)."
+          ],
+          [
+            "Cash Flow Statement",
+            "Principal repayment = Financing CFO/CFF; Interest = Operating (US GAAP) or Operating/Financing (IFRS).",
+            "Full lease payment classified as Operating cash outflow."
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Initial ROU Asset & Lease Liability",
+          "text": "Both initial ROU Asset and Lease Liability are calculated as the present value of future lease payments discounted at the implicit interest rate."
+        }
+      ],
+      "example": {
+        "title": "Finance Lease Lessee Accounting",
+        "scenario": "A company leases a machine for 4 years with annual payments of $10,000 paid at the end of each year. The interest rate implicit in the lease is 5%. The PV of lease payments is $35,460.",
+        "solution": "At inception, record an ROU asset and lease liability of $35,460. Each year, the ROU asset is amortized straight-line by $35,460 / 4 = $8,865 to amortization expense. Interest expense is calculated on the remaining lease liability balance (e.g., Year 1 interest = $35,460 * 5% = $1,773)."
+      }
+    },
+    {
+      "title": "Lease Accounting for Lessors",
+      "points": [
+        "Lessors classify leases as either <strong>finance leases</strong> or <strong>operating leases</strong>, matching the lessee's classification.",
+        "For a finance lease where the lessor is a manufacturer or dealer, the treatment is a <strong>sales-type lease</strong>: the asset is removed from inventory, revenue is recognized at the present value of lease payments, and cost of sales is recorded, resulting in an upfront profit or loss.",
+        "If the lessor is a financing company, it is a <strong>direct financing lease</strong>: any initial gain or loss is deferred and recognized over the lease life as interest income.",
+        "For an <strong>operating lease</strong>, the lessor retains the asset on its balance sheet in PP&E, continues to depreciate it, and recognizes lease rental income on a straight-line basis."
+      ],
+      "tables": {
+        "headers": [
+          "Lessor Lease Type",
+          "Balance Sheet Treatment",
+          "Income Statement Impact",
+          "Cash Flow Impact"
+        ],
+        "rows": [
+          [
+            "Sales-Type Lease",
+            "Removes asset from inventory; records Lease Receivable.",
+            "Upfront profit/loss on sale + Interest income over time.",
+            "Operating cash inflow."
+          ],
+          [
+            "Direct Financing Lease",
+            "Removes asset; records Lease Receivable; defers initial gain/loss.",
+            "Interest income recognized over the life of the lease.",
+            "Operating cash inflow."
+          ],
+          [
+            "Operating Lease",
+            "Retains asset in PP&E; depreciates over asset life.",
+            "Rental income and depreciation expense.",
+            "Operating cash inflow."
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Lessor Classification Trap",
+          "text": "Do not confuse sales-type leases with direct financing leases. Sales-type leases involve a manufacturer/dealer profit recognized at inception, whereas direct financing leases defer any profit to be recognized as interest income over time."
+        }
+      ],
+      "example": {
+        "title": "Lessor Sales-Type Lease",
+        "scenario": "A manufacturing lessor leases equipment with PV of lease payments of $35,460 and expected residual value PV of $1,645 (Net investment = $37,105). Carrying value of inventory is $30,000.",
+        "solution": "Cost of sales equals carrying value minus PV of residual value ($30,000 - $1,645 = $28,355). Revenue is $35,460. The initial profit recognized on derecognition is Revenue ($35,460) - Cost of Sales ($28,355) = $7,105."
+      }
+    },
+    {
+      "title": "Pension Plans: Defined Contribution vs. Defined Benefit",
+      "points": [
+        "In a <strong>defined contribution plan</strong>, the employer makes periodic contributions into an employee's retirement account but promises no future benefit amount. The employee bears all investment risk. Pension expense equals the cash contribution, and no liability is carried on the balance sheet.",
+        "In a <strong>defined benefit plan</strong>, the employer promises a specific periodic retirement benefit based on salary and tenure, thereby bearing the investment risk.",
+        "The <strong>funded status</strong> is the net pension asset (if plan assets exceed the pension obligation) or net pension liability (if the obligation exceeds plan assets).",
+        "Under <strong>IFRS</strong>, the net pension liability is termed the Present Value of Defined Benefit Obligation (PVDBO); under <strong>U.S. GAAP</strong>, it is the Projected Benefit Obligation (PBO)."
+      ],
+      "tables": {
+        "headers": [
+          "Accounting Element",
+          "IFRS Treatment",
+          "U.S. GAAP Treatment"
+        ],
+        "rows": [
+          [
+            "Service Cost",
+            "Included in Income Statement",
+            "Included in Income Statement"
+          ],
+          [
+            "Interest Cost & Expected Return",
+            "Net interest expense/income in Income Statement",
+            "Separately reported in Income Statement"
+          ],
+          [
+            "Past Service Costs",
+            "Recognized immediately in Income Statement",
+            "Recognized in OCI and amortized to Income Statement"
+          ],
+          [
+            "Actuarial Gains & Losses",
+            "Taken to OCI (Remeasurements, never reclassified)",
+            "Taken to OCI and amortized to Income Statement"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "Total Periodic Pension Cost",
+          "text": "Regardless of whether IFRS or U.S. GAAP is used, the total economic periodic cost of a defined benefit plan is identical; only the timing and allocation between the Income Statement and OCI differ."
+        }
+      ],
+      "example": {
+        "title": "Defined Benefit Obligation Calculation",
+        "scenario": "An employee earns a retirement benefit of 2% of final salary for each year of service. With 20 years of service and a final salary of $100,000, calculate the annual retirement benefit.",
+        "solution": "Annual Benefit = Final Salary ($100,000) × Benefit Rate (2%) × Years of Service (20) = $40,000 per year until death."
+      }
+    },
+    {
+      "title": "Share-Based Compensation",
+      "points": [
+        "Share-based compensation aligns manager and shareholder interests and reduces agency costs without requiring immediate cash outflows, though it dilutes existing shareholders.",
+        "Both IFRS and U.S. GAAP require companies to estimate the <strong>fair value</strong> of stock grants or stock options at the <strong>grant date</strong> and expense it to the income statement over the <strong>vesting period</strong> (service period).",
+        "<strong>Stock Grants</strong>: Valued at the market price on the grant date. If vesting is immediate, the full amount is expensed immediately. If subject to a service period, it is expensed straight-line, increasing Additional Paid-In Capital (APIC) or equity reserves.",
+        "<strong>Stock Options</strong>: Valued using valuation models like <strong>Black-Scholes-Merton</strong> or binomial models, which require subjective inputs such as expected stock price volatility. Upon exercise, cash increases by the exercise price, and new shares are issued."
+      ],
+      "tables": {
+        "headers": [
+          "Award Type",
+          "Valuation Basis",
+          "Income Statement Expense",
+          "Balance Sheet Equity Impact"
+        ],
+        "rows": [
+          [
+            "Stock Grants",
+            "Market price on grant date",
+            "Expensed straight-line over service period",
+            "Increases Common Stock and APIC"
+          ],
+          [
+            "Stock Options",
+            "Option pricing model (Black-Scholes)",
+            "Expensed straight-line over vesting period",
+            "Increases APIC; increases Common Stock upon exercise"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Stock Option Risk Incentive Trap",
+          "text": "Because options have asymmetric payoffs (cannot fall below zero if stock price drops), they can incentivize managers to take excessive risk, unlike stock grants or stock appreciation rights."
+        }
+      ],
+      "example": {
+        "title": "Stock Grant Expense Recognition",
+        "scenario": "A company grants restricted stock worth $1,200,000 to executives, vesting evenly over a 3-year service period.",
+        "solution": "Annual compensation expense recognized in the income statement over each of the 3 years is $1,200,000 / 3 = $400,000, with a corresponding credit to Additional Paid-In Capital (APIC)."
+      }
+    },
+    {
+      "title": "Financial Statement Disclosures for Long-Term Items",
+      "points": [
+        "The objective of disclosures under IFRS and U.S. GAAP is to provide financial statement users with sufficient information to evaluate the nature, timing, and uncertainty of cash flows and risks.",
+        "<strong>Lease Disclosures</strong>: Lessees disclose ROU assets by class, maturity analysis of lease liabilities, total cash outflows, and variable lease payment expenses. Lessors disclose selling profits, finance income, and maturity analyses of lease receivables.",
+        "<strong>Pension Disclosures</strong>: Companies must disclose the characteristics and risks of defined benefit plans, reconciliations of beginning and ending funded status, sensitivity analyses to key actuarial assumptions, and expected employer contributions.",
+        "<strong>Share-Based Compensation Disclosures</strong>: Companies disclose the nature of plans, grant and vesting terms, fair value determination methodologies, and the impact of share-based awards on net income and financial position."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Lease Liability Maturity Presentation",
+          "text": "Next year's principal repayment is presented as a current liability, while all remaining principal repayments are classified as long-term liabilities on the balance sheet."
+        }
+      ],
+      "example": {
+        "title": "Lease Disclosure Breakdown",
+        "scenario": "An analyst reviews a company's financial statement notes to evaluate off-balance sheet exposures.",
+        "solution": "The analyst examines the maturity analysis table to identify undiscounted lease payments due in each of the next five years and the aggregate thereafter, as well as qualitative disclosures regarding variable lease payments tied to inflation indexes."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "Under IFRS, except for short-term and low-value leases, a lessee recognizes a right-of-use asset and a lease ___ on its balance sheet.",
+      "answers": [
+        "liability"
+      ],
+      "explanation": "Lessees under IFRS record both an ROU asset and a lease liability equal to the present value of future lease payments."
+    },
+    {
+      "prompt": "When a manufacturer leases equipment and treats it as a finance lease, the transaction is referred to as a sales-type ___.",
+      "answers": [
+        "lease"
+      ],
+      "explanation": "Manufacturer or dealer lessors account for finance leases as sales-type leases, recognizing upfront profit or loss upon derecognition."
+    },
+    {
+      "prompt": "The net pension asset or liability representing the difference between plan assets and pension obligations is referred to as the funded ___.",
+      "answers": [
+        "status"
+      ],
+      "explanation": "Funded status measures whether a defined benefit pension plan is overfunded (net asset) or underfunded (net liability)."
+    },
+    {
+      "prompt": "Under IFRS, actuarial gains and losses on defined benefit pension plans are recognized directly in other comprehensive ___.",
+      "answers": [
+        "income"
+      ],
+      "explanation": "IFRS requires remeasurements (actuarial gains and losses) to be taken to OCI and never reclassified to profit or loss."
+    },
+    {
+      "prompt": "The period of time between the grant date and when an employee can first exercise a stock option is known as the ___ period.",
+      "answers": [
+        "vesting|service"
+      ],
+      "explanation": "The vesting period or service period is the duration over which the fair value of stock options or grants is expensed."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Compared to an operating lease under U.S. GAAP, a finance lease under IFRS in the early years of the lease will most likely result in:",
+      "options": [
+        "lower total income statement expense.",
+        "higher total income statement expense.",
+        "identical income statement expense."
+      ],
+      "correctIndex": 1,
+      "explanation": "In the early years of a finance lease, the sum of separate interest expense (calculated on a larger initial liability balance) and straight-line amortization expense is higher than the single lease expense recognized under a U.S. GAAP operating lease. Over the total life of the lease, total expenses are identical."
+    },
+    {
+      "question": "Which of the following pension plan types results in a balance sheet liability if the plan is underfunded?",
+      "options": [
+        "Defined contribution plans only.",
+        "Defined benefit plans only.",
+        "Both defined contribution and defined benefit plans."
+      ],
+      "correctIndex": 1,
+      "explanation": "Only defined benefit pension plans give rise to balance sheet net pension assets or liabilities based on their funded status. Defined contribution plans do not create balance sheet assets or liabilities once the required annual contribution is paid."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain why financial analysts prefer capitalizing operating leases (as required under IFRS 16 and ASC Topic 842) when comparing companies that lease versus purchase their fixed assets.",
+      "modelAnswer": "Capitalizing operating leases brings lease liabilities and ROU assets onto the balance sheet, improving comparability between firms that finance asset purchases with debt and those that lease assets. It prevents off-balance sheet financing distortion, providing a more accurate reflection of a company's true financial leverage and asset base."
+    },
+    {
+      "question": "Contrast how IFRS and U.S. GAAP treat past service costs and actuarial gains/losses for defined benefit pension plans.",
+      "modelAnswer": "Under IFRS, past service costs are expensed immediately in the income statement, whereas U.S. GAAP recognizes past service costs in OCI and amortizes them to the income statement over the employees' remaining service period. For actuarial gains and losses (remeasurements), IFRS recognizes them immediately in OCI with no subsequent amortization into net income, while U.S. GAAP permits recognition in OCI with potential subsequent amortization into the income statement."
+    },
+    {
+      "question": "Discuss the primary agency cost arguments for and against the use of stock options as executive compensation.",
+      "modelAnswer": "Proponents argue that stock options align executive interests with shareholders by rewarding stock price appreciation and avoiding immediate cash outflows. Critics argue that options have asymmetric payoffs (zero value if stock falls below exercise price) which can encourage excessive risk-taking, and that stock prices can be heavily influenced by broad market movements outside executive control."
+    },
+    {
+      "question": "How does the income statement presentation differ between a finance lease and an operating lease for a lessee under U.S. GAAP?",
+      "modelAnswer": "Under U.S. GAAP, a finance lease reports separate interest expense and amortization expense on the income statement. In contrast, a U.S. GAAP operating lease reports a single combined lease expense that includes both interest and ROU asset amortization components."
+    },
+    {
+      "question": "Explain the difference between a sales-type lease and a direct financing lease from the lessor's perspective.",
+      "modelAnswer": "A sales-type lease occurs when the lessor is a manufacturer or dealer; the lessor derecognizes the asset, records revenue equal to the present value of lease payments, records cost of sales, and recognizes an upfront profit or loss at inception. A direct financing lease occurs when the lessor is a financial institution; any initial gain or loss on derecognition is deferred and recognized over the lease term as interest income."
+    }
+  ],
+  "flashcards": []
+}
