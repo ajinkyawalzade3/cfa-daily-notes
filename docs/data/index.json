@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T11:59:41.090Z",
-  "currentChapterId": "b2-r34",
+  "updatedAt": "2026-12-26T03:12:11.819Z",
+  "currentChapterId": "b2-r35",
   "totalCatalogChapters": 65,
-  "publishedCount": 8,
+  "publishedCount": 9,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -99,16 +99,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r35",
       "dayIndex": 9,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 35,
-      "title": "Analysis Of Income Taxes"
-    },
+      "title": "Analysis Of Income Taxes",
+      "publishedAt": "2026-12-26T03:12:11.787Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r36",
       "dayIndex": 10,
@@ -171,6 +176,13 @@
       "bookNumber": 2,
       "readingNumber": 44,
       "title": "Industry And Competitive Analysis"
+    },
+    {
+      "id": "b2-r45",
+      "dayIndex": 19,
+      "bookNumber": 2,
+      "readingNumber": 45,
+      "title": "Company Analysis: Forecasting"
     }
   ]
 }

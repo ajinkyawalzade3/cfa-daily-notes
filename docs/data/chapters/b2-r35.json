@@ -1,0 +1,246 @@
+{
+  "id": "b2-r35",
+  "dayIndex": 9,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 35,
+  "title": "Analysis Of Income Taxes",
+  "readTime": "15 min read",
+  "publishedAt": "2026-12-26T03:12:11.787Z",
+  "overview": "This chapter explores the differences between financial accounting profit and taxable income, explaining how temporary and permanent differences give rise to deferred tax assets and liabilities, and how analysts evaluate tax rate reconciliations and disclosures.",
+  "glossary": [
+    {
+      "term": "DTA",
+      "fullForm": "Deferred Tax Asset",
+      "meaning": "A balance sheet amount resulting from an excess of taxes payable over income tax expense that is expected to be recovered from future operations."
+    },
+    {
+      "term": "DTL",
+      "fullForm": "Deferred Tax Liability",
+      "meaning": "A balance sheet amount resulting from an excess of income tax expense over taxes payable that is expected to result in future cash outflows."
+    },
+    {
+      "term": "IFRS",
+      "fullForm": "International Financial Reporting Standards",
+      "meaning": "Global accounting standards issued by the International Accounting Standards Board (IASB)."
+    },
+    {
+      "term": "U.S. GAAP",
+      "fullForm": "United States Generally Accepted Accounting Principles",
+      "meaning": "Accounting standards established by the Financial Accounting Standards Board (FASB) in the United States."
+    },
+    {
+      "term": "LIFO",
+      "fullForm": "Last-In, First-Out",
+      "meaning": "An inventory cost flow assumption where the most recently purchased items are assumed to be sold first."
+    }
+  ],
+  "los": [
+    {
+      "id": "35.a",
+      "text": "Contrast accounting profit, taxable income, taxes payable, and income tax expense and temporary versus permanent differences between accounting profit and taxable income."
+    },
+    {
+      "id": "35.b",
+      "text": "Explain how deferred tax liabilities and assets are created and the factors that determine how a company's deferred tax liabilities and assets should be treated for the purposes of financial analysis."
+    },
+    {
+      "id": "35.c",
+      "text": "Calculate, interpret, and contrast an issuer's effective tax rate, statutory tax rate, and cash tax rate."
+    },
+    {
+      "id": "35.d",
+      "text": "Analyze disclosures relating to deferred tax items and the effective tax rate reconciliation and explain how information included in these disclosures affects a company's financial statements and financial ratios."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Creation of Deferred Tax Assets and Liabilities",
+      "caption": "Flowchart illustrating how temporary timing differences create DTAs and DTLs based on the relationship between accounting profit and taxable income.",
+      "mermaid": "flowchart TD\n    A[Temporary Difference] -->|Taxable Income < Accounting Profit| B[Income Tax Expense > Taxes Payable]\n    A -->|Taxable Income > Accounting Profit| C[Taxes Payable > Income Tax Expense]\n    B --> D[Create Deferred Tax Liability (DTL)]\n    C --> E[Create Deferred Tax Asset (DTA)]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Differences Between Accounting Profit and Taxable Income",
+      "points": [
+        "<strong>Accounting profit</strong> is pretax financial income based on financial accounting standards (income before tax).",
+        "<strong>Taxable income</strong> is income subject to tax based on the rules and information filed with tax authorities.",
+        "<strong>Taxes payable</strong> represents the actual tax liability owed to the government for the current period (current tax expense).",
+        "<strong>Income tax expense</strong> is the total expense recognized in the income statement, comprising taxes payable plus changes in deferred tax assets and liabilities.",
+        "<strong>Temporary differences</strong> arise when the carrying value of an asset or liability differs from its tax base, resulting in future taxable or deductible amounts.",
+        "<strong>Permanent differences</strong> are differences between taxable and pretax income that will never reverse in the future and do not create DTAs or DTLs."
+      ],
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "Taxes Payable vs. Income Tax Expense",
+          "text": "Taxes payable is what you legally owe the government right now based on the tax return. Income tax expense is an accrual accounting figure reported on the income statement that includes taxes payable plus adjustments for future tax consequences (deferred taxes)."
+        }
+      ],
+      "example": {
+        "title": "Permanent Differences Impact",
+        "scenario": "A U.S. company earns $100,000 in pretax income, which includes $10,000 of tax-exempt interest received on municipal bonds.",
+        "solution": "Taxable income will be $90,000 ($100,000 - $10,000). Because municipal bond interest never reverses on tax returns, it is a permanent difference. No DTA or DTL is created, but the permanent difference causes the effective tax rate to differ from the statutory rate."
+      }
+    },
+    {
+      "title": "Deferred Tax Liabilities and Assets",
+      "points": [
+        "A <strong>Deferred Tax Liability (DTL)</strong> is created when income tax expense exceeds taxes payable, typically occurring when accelerated depreciation is used for tax purposes while straight-line depreciation is used for financial reporting.",
+        "A <strong>Deferred Tax Asset (DTA)</strong> is created when taxes payable exceed income tax expense, often caused by unearned revenue, warranty provisions, or tax loss carryforwards.",
+        "Under <strong>U.S. GAAP</strong>, if it is 'more likely than not' that some or all of a DTA will not be realized, companies must reduce the net DTA via a contra account called a <strong>valuation allowance</strong>.",
+        "Under <strong>IFRS</strong>, companies simply reduce the carrying amount of the DTA directly without maintaining a separate valuation allowance account.",
+        "For <strong>analytical purposes</strong>, if a DTL is expected to continue growing due to ongoing capital expenditures and will not reverse, analysts should reclassify it from a liability to equity."
+      ],
+      "tables": {
+        "headers": [
+          "Feature",
+          "Deferred Tax Liability (DTL)",
+          "Deferred Tax Asset (DTA)"
+        ],
+        "rows": [
+          [
+            "Definition",
+            "Future cash outflows expected",
+            "Future tax savings expected"
+          ],
+          [
+            "Creation Trigger",
+            "Income Tax Expense > Taxes Payable",
+            "Taxes Payable > Income Tax Expense"
+          ],
+          [
+            "Common Cause",
+            "Accelerated tax depreciation",
+            "Warranties, bad debts, tax loss carryforwards"
+          ],
+          [
+            "Valuation adjustment",
+            "N/A",
+            "Subject to Valuation Allowance (U.S. GAAP)"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Income Tax Expense Formula",
+          "text": "Income Tax Expense = Taxes Payable + ΔDTL - ΔDTA"
+        }
+      ],
+      "example": {
+        "title": "Computing Income Tax Expense",
+        "scenario": "A company reports taxes payable of $500,000. During the year, the DTL balance increased from $400,000 to $500,000, and the DTA balance decreased from $350,000 to $300,000.",
+        "solution": "Change in DTL = $500,000 - $400,000 = $100,000 increase. Change in DTA = $300,000 - $350,000 = -$50,000 decrease. Income Tax Expense = $500,000 + $100,000 - (-$50,000) = $650,000."
+      }
+    },
+    {
+      "title": "Tax Rates and Financial Statement Disclosures",
+      "points": [
+        "The <strong>statutory tax rate</strong> is the enacted corporate income tax rate in the country where the company is domiciled.",
+        "The <strong>effective tax rate</strong> is calculated as Income Tax Expense divided by Pretax Income (Earnings Before Tax).",
+        "The <strong>cash tax rate</strong> is calculated as Cash Taxes Paid divided by Pretax Income, useful for forecasting cash flows.",
+        "Companies must provide a footnote reconciliation bridging the statutory tax rate to the effective tax rate, explaining differences caused by foreign tax rates, tax credits, and permanent differences.",
+        "Analysts must distinguish between continuous reconciliation items (e.g., permanent foreign tax differentials) and sporadic/volatile items (e.g., one-time tax holidays or asset sales) when forecasting future earnings."
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Temporary Differences and Tax Rates",
+          "text": "Temporary timing differences do not cause the statutory tax rate and effective tax rate to differ. Only permanent differences, foreign tax rate variations, tax credits, and statutory rate changes cause the effective rate to diverge from the statutory rate."
+        }
+      ],
+      "example": {
+        "title": "Effective Tax Rate Calculation",
+        "scenario": "A company reports pretax income of $200,000 and an income tax expense of $55,000. Its statutory tax rate is 25%.",
+        "solution": "Effective Tax Rate = Income Tax Expense / Pretax Income = $55,000 / $200,000 = 27.5%. This is higher than the 25% statutory rate, likely due to nondeductible expenses or higher foreign tax rates."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "A temporary difference where the carrying value of an asset exceeds its tax base will result in the creation of a deferred tax ___.",
+      "answers": [
+        "liability",
+        "DTL"
+      ],
+      "explanation": "When carrying value exceeds tax base for an asset, future taxable amounts will arise when the difference reverses, creating a deferred tax liability (DTL)."
+    },
+    {
+      "prompt": "Under U.S. GAAP, if it is more likely than not that some portion of a deferred tax asset will not be realized, companies must establish a valuation ___.",
+      "answers": [
+        "allowance"
+      ],
+      "explanation": "A valuation allowance is a contra account used under U.S. GAAP to reduce the carrying value of deferred tax assets that are unlikely to be realized."
+    },
+    {
+      "prompt": "Differences between taxable income and pretax income that will never reverse in future periods are known as ___ differences.",
+      "answers": [
+        "permanent"
+      ],
+      "explanation": "Permanent differences do not reverse and therefore never result in the creation of deferred tax assets or deferred tax liabilities."
+    },
+    {
+      "prompt": "The tax rate used to calculate income tax expense when statutory tax rates change is the ___ tax rate.",
+      "answers": [
+        "enacted",
+        "statutory enacted"
+      ],
+      "explanation": "Existing DTLs and DTAs must be adjusted when the enacted statutory tax rate changes to reflect the rate expected to be in effect when the reversal occurs."
+    },
+    {
+      "prompt": "Income tax expense equals taxes payable plus the increase in deferred tax liabilities minus the increase in deferred tax ___.",
+      "answers": [
+        "assets",
+        "DTAs"
+      ],
+      "explanation": "Income tax expense = Taxes Payable + ΔDTL - ΔDTA. Increases in DTAs reduce current period income tax expense."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following items is most likely to result in the creation of a deferred tax asset (DTA)?",
+      "options": [
+        "Accelerated depreciation used for tax purposes compared to straight-line depreciation for financial reporting.",
+        "Unearned revenue collected in advance before it is recognized in the income statement.",
+        "Interest income received from municipal bonds that is exempt from taxation."
+      ],
+      "correctIndex": 1,
+      "explanation": "Unearned revenue is taxable when collected (creating taxes payable before income tax expense), which results in a DTA. Accelerated depreciation creates a DTL. Municipal bond interest is a permanent difference."
+    },
+    {
+      "question": "An analyst is evaluating a company that reports a large deferred tax liability resulting from accelerated depreciation on equipment. If the company is expected to continuously grow its capital expenditures in the foreseeable future, how should the analyst treat this DTL?",
+      "options": [
+        "Treat the DTL as a liability at its full present value.",
+        "Treat the DTL as equity because the reversal is not expected to occur in the foreseeable future.",
+        "Eliminate the DTL entirely from the balance sheet without any offsetting adjustments."
+      ],
+      "correctIndex": 1,
+      "explanation": "When capital expenditures are expected to keep growing, the total DTL will not reverse in the foreseeable future. Analysts recommend treating such permanent-growth DTLs as equity rather than debt."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain why changes in the enacted statutory tax rate require adjustments to existing deferred tax assets and liabilities, and describe the impact on the income statement.",
+      "modelAnswer": "Deferred tax assets and liabilities represent future tax savings or cash outflows based on temporary differences that will reverse in later periods. Because they must eventually reverse at the tax rate expected to be in effect at that time, any change in the enacted statutory tax rate requires restating existing DTL and DTA balances. An increase in the tax rate increases both DTAs and DTLs, while a decrease reduces them. These adjustments flow directly through the income statement, impacting current period income tax expense and net income."
+    },
+    {
+      "question": "Compare and contrast how IFRS and U.S. GAAP handle uncertainty regarding the future realization of deferred tax assets.",
+      "modelAnswer": "Under IFRS, companies assess the recoverability of DTAs at each balance sheet date and directly reduce the carrying amount of the DTA if future taxable income is insufficient, immediately increasing income tax expense. Under U.S. GAAP, the gross DTA is maintained on the balance sheet, but a separate contra account called a 'valuation allowance' is established to reduce the net DTA. Creating or increasing a valuation allowance under U.S. GAAP similarly increases income tax expense and reduces net income, achieving the same economic result through different presentation mechanics."
+    },
+    {
+      "question": "Why do permanent differences between accounting profit and taxable income cause the effective tax rate to differ from the statutory tax rate, whereas temporary differences typically do not?",
+      "modelAnswer": "Permanent differences (such as tax-exempt municipal bond interest or nondeductible fines) affect either pretax accounting income or taxable income permanently without ever reversing. Because they permanently alter the numerator (income tax expense) relative to pretax income, they cause the effective tax rate to diverge from the statutory rate. Temporary differences, by contrast, affect both accounting profit and taxable income over the life of an asset or liability, just in different periods. They affect deferred tax accounts rather than the statutory-to-effective rate relationship."
+    },
+    {
+      "question": "An analyst notices that a company's income tax expense has consistently exceeded its taxes payable over the past three years. What does this indicate about the company's deferred tax items?",
+      "modelAnswer": "Income tax expense equals taxes payable plus the net change in deferred taxes (increase in DTLs minus increase in DTAs). If income tax expense consistently exceeds taxes payable, it indicates that the company's deferred tax liabilities are growing faster than its deferred tax assets (or DTLs are increasing while DTAs are decreasing). This commonly occurs in growing companies utilizing accelerated depreciation for tax purposes while maintaining straight-line depreciation for financial reporting."
+    },
+    {
+      "question": "How can an analyst use effective tax rate reconciliations found in financial statement footnotes to forecast future earnings?",
+      "modelAnswer": "Effective tax rate reconciliations bridge the statutory tax rate to the reported effective tax rate by itemizing permanent differences, foreign tax differentials, and tax credits. To forecast future earnings accurately, analysts must separate continuous reconciliation items (like permanent foreign tax rate advantages or permanent non-deductible expenses) from sporadic, volatile items (like one-time asset sales or expiring tax holidays). By projecting continuous tax rate adjustments onto future pretax earnings, analysts can arrive at a more precise forecast of future net income and cash flows."
+    }
+  ],
+  "flashcards": []
+}
