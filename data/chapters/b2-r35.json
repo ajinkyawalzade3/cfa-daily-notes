@@ -242,5 +242,76 @@
       "modelAnswer": "Effective tax rate reconciliations bridge the statutory tax rate to the reported effective tax rate by itemizing permanent differences, foreign tax differentials, and tax credits. To forecast future earnings accurately, analysts must separate continuous reconciliation items (like permanent foreign tax rate advantages or permanent non-deductible expenses) from sporadic, volatile items (like one-time asset sales or expiring tax holidays). By projecting continuous tax rate adjustments onto future pretax earnings, analysts can arrive at a more precise forecast of future net income and cash flows."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What is the full form and meaning of DTL?",
+      "back": "Deferred Tax Liability: A balance sheet amount resulting from an excess of income tax expense over taxes payable that is expected to result in future cash outflows."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is the full form and meaning of DTA?",
+      "back": "Deferred Tax Asset: A balance sheet amount resulting from an excess of taxes payable over income tax expense that is expected to be recovered from future operations."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do taxes payable differ from income tax expense?",
+      "back": "Taxes payable is the actual legal liability owed to the government based on the current tax return. Income tax expense is the accrual figure on the income statement, equal to taxes payable adjusted for changes in DTAs and DTLs."
+    },
+    {
+      "tag": "Concept",
+      "front": "Do permanent differences create deferred taxes (DTAs or DTLs)?",
+      "back": "No. Permanent differences will never reverse in the future, so they do not create temporary differences or deferred tax assets/liabilities."
+    },
+    {
+      "tag": "Concept",
+      "front": "What triggers the creation of a Deferred Tax Liability (DTL)?",
+      "back": "Income tax expense exceeds taxes payable (e.g., using accelerated depreciation for tax purposes and straight-line for financial reporting)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What common transactions trigger the creation of a Deferred Tax Asset (DTA)?",
+      "back": "Unearned revenue, warranty provisions, bad debt provisions, and tax loss carryforwards (where taxes payable exceed income tax expense)."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for Income Tax Expense incorporating deferred taxes?",
+      "back": "Income Tax Expense = Taxes Payable + ΔDTL - ΔDTA"
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do U.S. GAAP and IFRS differ regarding the treatment of uncertain DTA realization?",
+      "back": "U.S. GAAP requires a contra account called a valuation allowance if it's 'more likely than not' a DTA won't be realized. IFRS reduces the carrying amount of the DTA directly without a separate allowance account."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Exam Trap: Do temporary timing differences cause the effective tax rate to diverge from the statutory tax rate?",
+      "back": "No! Temporary differences do not cause the effective tax rate to differ from the statutory rate. Only permanent differences, foreign tax rate variations, tax credits, and statutory rate changes cause this divergence."
+    },
+    {
+      "tag": "Formula",
+      "front": "How is the Effective Tax Rate calculated?",
+      "back": "Effective Tax Rate = Income Tax Expense / Pretax Income (Earnings Before Tax)"
+    },
+    {
+      "tag": "Formula",
+      "front": "How is the Cash Tax Rate calculated, and why is it useful?",
+      "back": "Cash Tax Rate = Cash Taxes Paid / Pretax Income. It is useful for forecasting future cash flows since cash taxes paid can differ significantly from income tax expense."
+    },
+    {
+      "tag": "Concept",
+      "front": "Under what analytical condition should an analyst reclassify a DTL from a liability to equity?",
+      "back": "When a DTL is expected to continue growing due to ongoing capital expenditures and will never realistically reverse."
+    },
+    {
+      "tag": "Concept",
+      "front": "What information must companies provide in footnotes regarding statutory and effective tax rates?",
+      "back": "A footnote reconciliation bridging the statutory tax rate to the effective tax rate, detailing the impact of foreign tax rates, tax credits, and permanent differences."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Exam Trap: When forecasting future earnings, how should an analyst treat reconciliation items in the tax footnote?",
+      "back": "Distinguish between continuous/recurring items (e.g., permanent foreign tax differentials) and sporadic/volatile items (e.g., one-time tax holidays or asset sales) to project sustainable earnings."
+    }
+  ]
 }
