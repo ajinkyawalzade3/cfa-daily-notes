@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:15:12.866Z",
+  "updatedAt": "2026-12-27T11:57:23.875Z",
   "currentChapterId": "b2-r36",
   "totalCatalogChapters": 65,
   "publishedCount": 10,
@@ -120,8 +120,8 @@
       "readingNumber": 36,
       "title": "Financial Reporting Quality",
       "publishedAt": "2026-12-27T03:15:12.838Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],

@@ -348,5 +348,76 @@
       "modelAnswer": "On the income statement, capitalizing expenses instead of expensing them immediately reduces current-period operating expenses, thereby increasing pretax and net income. On the balance sheet, an intangible or tangible asset is created, increasing total assets and equity. On the statement of cash flows, the cash outflow is classified as an investing cash outflow rather than an operating cash outflow, which increases reported Cash Flow from Operations (CFO)."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What is the primary distinction between financial reporting quality and the quality of reported results?",
+      "back": "Financial reporting quality refers to adherence to GAAP and decision usefulness (transparency and disclosures). Quality of reported results refers to the underlying economic performance, specifically the level and sustainability of earnings and cash flows."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Can a firm have high financial reporting quality and low quality of reported results simultaneously?",
+      "back": "Yes. A firm can transparently and fully disclose its financials in compliance with GAAP (high reporting quality), but the earnings may consist largely of unsustainable one-time gains (low quality of reported results)."
+    },
+    {
+      "tag": "Comparison",
+      "front": "What is the difference between conservative and aggressive accounting choices?",
+      "back": "Conservative choices decrease current-period earnings and financial position (e.g., immediate expensing, large bad-debt allowances). Aggressive choices increase current-period earnings and financial position (e.g., capitalizing costs, extending useful lives)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is 'cookie jar reserves'?",
+      "back": "The practice of using conservative accounting choices to defer earnings from high-earnings periods into reserves, which can then be drawn upon to smooth earnings in future low-earnings periods."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Is conservative financial reporting always considered 'good' for equity analysts?",
+      "back": "No. While conservative accounting protects against downside surprises, it is a departure from neutral representation and reduces the decision usefulness of financial statements by understating assets and current earnings."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the three components of the Fraud Triangle that motivate low-quality or fraudulent reporting?",
+      "back": "1. Motivation (or pressure), 2. Opportunity (weak controls or complex standards), 3. Rationalization (internal justification for unethical actions)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What organization coordinates securities regulators globally and acts as the international standard setter for securities regulation?",
+      "back": "IOSCO (International Organization of Securities Commissions)."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "Does an unqualified ('clean') audit opinion guarantee that financial statements are free from fraud?",
+      "back": "No. An unqualified audit opinion provides only reasonable assurance that statements are fairly presented in accordance with GAAP; it is not a guarantee against fraud."
+    },
+    {
+      "tag": "Comparison",
+      "front": "What are the regulatory conditions for reporting non-GAAP measures under the U.S. SEC?",
+      "back": "Firms must: (1) display the most comparable GAAP measure with equal prominence, (2) explain why the non-GAAP measure is useful, (3) reconcile the non-GAAP measure to the GAAP measure, and (4) not exclude items likely to recur."
+    },
+    {
+      "tag": "Example",
+      "front": "How does capitalizing an operating expense (instead of expensing it immediately) affect net income, assets, and CFO in the current period?",
+      "back": "Current-period net income increases (lower expense via amortization), assets increase (capitalized asset created), and CFO increases (cash outflow shifted from operating to investing activities)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is 'channel stuffing' and how does it affect financial statements?",
+      "back": "Channel stuffing involves pressuring distributors to buy more inventory than they need near the end of a period. It accelerates revenue and increases current-period income, but harms future sales."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is a 'LIFO liquidation' and what is its impact on financial statements?",
+      "back": "A LIFO liquidation occurs when a firm sells more inventory than it purchases, drawing down older, cheaper inventory layers under U.S. GAAP. This results in artificially lower COGS and higher current-period operating profit."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What cash flow manipulation technique increases CFO without altering net income or total cash flow?",
+      "back": "Stretching accounts payable (delaying payments to suppliers past normal credit terms). This boosts current-period CFO by artificially retaining cash."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do FIFO and weighted-average inventory costing impact COGS and gross profit during a period of rising prices?",
+      "back": "FIFO results in lower COGS and higher gross profit/inventory values because older, lower costs are expensed first. Weighted-average yields higher COGS and lower gross profit compared to FIFO."
+    }
+  ]
 }
