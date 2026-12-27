@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T11:56:58.238Z",
-  "currentChapterId": "b2-r35",
+  "updatedAt": "2026-12-27T03:15:12.866Z",
+  "currentChapterId": "b2-r36",
   "totalCatalogChapters": 65,
-  "publishedCount": 9,
+  "publishedCount": 10,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -111,16 +111,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r36",
       "dayIndex": 10,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 36,
-      "title": "Financial Reporting Quality"
-    },
+      "title": "Financial Reporting Quality",
+      "publishedAt": "2026-12-27T03:15:12.838Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r37",
       "dayIndex": 11,
@@ -183,6 +188,13 @@
       "bookNumber": 2,
       "readingNumber": 45,
       "title": "Company Analysis: Forecasting"
+    },
+    {
+      "id": "b2-r46",
+      "dayIndex": 20,
+      "bookNumber": 2,
+      "readingNumber": 46,
+      "title": "Equity Valuation: Concepts And Basic Tools"
     }
   ]
 }
