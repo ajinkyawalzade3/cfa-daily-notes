@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T11:57:23.875Z",
-  "currentChapterId": "b2-r36",
+  "updatedAt": "2026-12-28T03:16:20.956Z",
+  "currentChapterId": "b2-r37",
   "totalCatalogChapters": 65,
-  "publishedCount": 10,
+  "publishedCount": 11,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -123,16 +123,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r37",
       "dayIndex": 11,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 37,
-      "title": "Financial Analysis Techniques"
-    },
+      "title": "Financial Analysis Techniques",
+      "publishedAt": "2026-12-28T03:16:20.931Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r38",
       "dayIndex": 12,
@@ -195,6 +200,13 @@
       "bookNumber": 2,
       "readingNumber": 46,
       "title": "Equity Valuation: Concepts And Basic Tools"
+    },
+    {
+      "id": "b3-r74",
+      "dayIndex": 21,
+      "bookNumber": 3,
+      "readingNumber": 74,
+      "title": "Option Replication Using Put-Call Parity"
     }
   ]
 }

@@ -1,0 +1,386 @@
+{
+  "id": "b2-r37",
+  "dayIndex": 11,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 37,
+  "title": "Financial Analysis Techniques",
+  "readTime": "25 min read",
+  "publishedAt": "2026-12-28T03:16:20.931Z",
+  "overview": "This reading explores comprehensive financial statement analysis tools, including common-size analysis, ratios (activity, liquidity, solvency, profitability), the DuPont framework, and forecasting techniques. Mastery of these metrics enables an analyst to evaluate firm performance, assess risk, and model future earnings.",
+  "glossary": [
+    {
+      "term": "FSA",
+      "fullForm": "Financial Statement Analysis",
+      "meaning": "The process of reviewing and analyzing a company's financial reports to make better economic decisions."
+    },
+    {
+      "term": "ROE",
+      "fullForm": "Return on Equity",
+      "meaning": "Net income divided by average total equity, measuring the profitability of equity investments."
+    },
+    {
+      "term": "ROA",
+      "fullForm": "Return on Assets",
+      "meaning": "Net income (or adjusted for interest) divided by average total assets, measuring asset productivity."
+    },
+    {
+      "term": "ROIC",
+      "fullForm": "Return on Invested Capital",
+      "meaning": "After-tax operating profit divided by average long-term capital, measuring returns on all long-term capital sources."
+    },
+    {
+      "term": "COGS",
+      "fullForm": "Cost of Goods Sold",
+      "meaning": "The direct costs attributable to the production of the goods sold by a company."
+    },
+    {
+      "term": "SG&A",
+      "fullForm": "Selling, General, and Administrative Expenses",
+      "meaning": "All direct and indirect selling expenses and all general and administrative expenses."
+    },
+    {
+      "term": "EBIT",
+      "fullForm": "Earnings Before Interest and Taxes",
+      "meaning": "Operating profit before deduction of interest and income tax expenses."
+    },
+    {
+      "term": "EBITDA",
+      "fullForm": "Earnings Before Interest, Taxes, Depreciation, and Amortization",
+      "meaning": "Operating cash flow approximation before noncash depreciation and amortization charges."
+    },
+    {
+      "term": "EBT",
+      "fullForm": "Earnings Before Taxes",
+      "meaning": "Operating and non-operating profits before the deduction of income taxes."
+    },
+    {
+      "term": "AR",
+      "fullForm": "Accounts Receivable",
+      "meaning": "Money owed to a company by its debtors for goods or services delivered on credit."
+    },
+    {
+      "term": "AP",
+      "fullForm": "Accounts Payable",
+      "meaning": "A company's obligation to short-term creditors for services or parts purchased on credit."
+    }
+  ],
+  "los": [
+    {
+      "id": "37.a",
+      "text": "Describe tools and techniques used in financial analysis, including their uses and limitations."
+    },
+    {
+      "id": "37.b",
+      "text": "Calculate and interpret activity, liquidity, solvency, and profitability ratios."
+    },
+    {
+      "id": "37.c",
+      "text": "Describe relationships among ratios and evaluate a company using ratio analysis."
+    },
+    {
+      "id": "37.d",
+      "text": "Demonstrate the application of DuPont analysis of return on equity and calculate and interpret effects of changes in its components."
+    },
+    {
+      "id": "37.e",
+      "text": "Describe the uses of industry-specific ratios used in financial analysis."
+    },
+    {
+      "id": "37.f",
+      "text": "Describe how ratio analysis and other techniques can be used to model and forecast earnings."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Three-Part and Five-Part DuPont Decomposition of ROE",
+      "caption": "Breakdown of Return on Equity into margin, turnover, leverage, and burden components.",
+      "mermaid": "flowchart TD\n    ROE[\"Return on Equity (ROE)\"] --> ThreePart[\"Original 3-Part DuPont\"]\n    ROE --> FivePart[\"Extended 5-Part DuPont\"]\n    ThreePart --> NPM[\"Net Profit Margin\"]\n    ThreePart --> TAT[\"Total Asset Turnover\"]\n    ThreePart --> FL[\"Financial Leverage (Assets/Equity)\"]\n    FivePart --> TB[\"Tax Burden (NI / EBT)\"]\n    FivePart --> IB[\"Interest Burden (EBT / EBIT)\"]\n    FivePart --> EBITM[\"EBIT Margin (EBIT / Revenue)\"]\n    FivePart --> TAT5[\"Total Asset Turnover\"]\n    FivePart --> FL5[\"Financial Leverage\"]\n"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tools and Techniques of Financial Analysis",
+      "points": [
+        "<strong>Financial statement analysis framework Step 3</strong> involves making appropriate adjustments to statements, calculating ratios, performing statistical analysis, and preparing graphical exhibits.",
+        "<strong>Ratio analysis</strong> expresses relationships among data to project future earnings, evaluate flexibility, assess management performance, and compare firms over time or against peers.",
+        "<strong>Limitations of ratios</strong> include lack of usefulness in isolation, distortions from differing accounting treatments across firms, difficulty in finding comparable peers for multi-industry firms, and subjectivity in target ranges.",
+        "<strong>Vertical common-size analysis</strong> normalizes balance sheets by dividing all accounts by total assets, and income statements by dividing all items by sales.",
+        "<strong>Horizontal common-size analysis</strong> uses a base year (first year valued at 1.0) to track relative growth and trends over time.",
+        "<strong>Graphical analysis</strong> utilizes stacked column graphs and line graphs to visualize compositional shifts and identify potential liquidity concerns.",
+        "<strong>Regression analysis</strong> identifies statistical relationships between variables (e.g., GDP and sales) for forecasting purposes."
+      ],
+      "tables": {
+        "headers": [
+          "Analysis Tool",
+          "Primary Use",
+          "Main Limitation"
+        ],
+        "rows": [
+          [
+            "Ratio Analysis",
+            "Internal/external comparison & trend identification",
+            "Varying definitions & not useful in isolation"
+          ],
+          [
+            "Vertical Common-Size",
+            "Cross-firm and internal cost structure comparison",
+            "Does not reveal absolute scale or dollar magnitude"
+          ],
+          [
+            "Horizontal Common-Size",
+            "Tracking multi-year growth trends relative to base year",
+            "Distorted if base year is atypical or abnormal"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "Vertical vs. Horizontal Common-Size",
+          "text": "Vertical common-size expresses balance sheet items as % of assets and income statement items as % of sales. Horizontal common-size sets base-year values to 1.0 to track relative growth over time."
+        }
+      ],
+      "example": {
+        "title": "Common-Size Cost Trend Interpretation",
+        "scenario": "An analyst examines a vertical common-size income statement and notes that SG&A dropped by 0.5% of sales, while net profit margin increased by 5% in 20X6. However, amortization expense dropped by over 3% of sales.",
+        "solution": "The analyst must investigate whether the amortization drop represents a permanent change or a noncash adjustment that has no direct implication for future cash flows."
+      }
+    },
+    {
+      "title": "Financial Ratios: Activity, Liquidity, Solvency, and Profitability",
+      "points": [
+        "<strong>Activity ratios</strong> (asset utilization) measure how efficiently a firm manages assets: <strong>Receivables Turnover</strong> = Annual Sales / Average AR; <strong>Inventory Turnover</strong> = COGS / Average Inventory; <strong>Payables Turnover</strong> = Purchases / Average AP.",
+        "<strong>Days metrics (inversion of turnover * 365)</strong> include Days of Sales Outstanding (DSO), Days of Inventory on Hand (DOH), and Payables Payment Period.",
+        "<strong>Total Asset Turnover</strong> = Revenue / Average Total Assets. Capital-intensive firms have lower turnover (near 1), while retailers have higher turnover (near 10).",
+        "<strong>Liquidity ratios</strong> measure short-term debt-paying ability: <strong>Current Ratio</strong> = CA / CL; <strong>Quick Ratio</strong> = (Cash + Marketable Securities + AR) / CL; <strong>Cash Ratio</strong> = (Cash + Marketable Securities) / CL.",
+        "<strong>Cash Conversion Cycle</strong> = DSO + DOH - Payables Payment Period, representing the days from cash investment in inventory to cash collection from customers.",
+        "<strong>Solvency ratios</strong> measure financial leverage and long-term obligation capacity: <strong>Debt-to-Equity</strong> = Total Debt / Total Equity; <strong>Interest Coverage</strong> = EBIT / Interest Expense; <strong>Fixed Charge Coverage</strong> = (EBIT + Lease Payments) / (Interest Expense + Lease Payments)."
+      ],
+      "tables": {
+        "headers": [
+          "Ratio Category",
+          "Key Metric Examples",
+          "Core Economic Meaning"
+        ],
+        "rows": [
+          [
+            "Activity",
+            "Inventory Turnover, Total Asset Turnover",
+            "Operational efficiency and asset utilization speed"
+          ],
+          [
+            "Liquidity",
+            "Current Ratio, Quick Ratio, Cash Conversion Cycle",
+            "Short-term obligation coverage and working capital health"
+          ],
+          [
+            "Solvency",
+            "Debt-to-Equity, Interest Coverage",
+            "Long-term financial leverage and debt-service capacity"
+          ],
+          [
+            "Profitability",
+            "Gross/Operating/Net Margins, ROA, ROE",
+            "Earnings generation relative to sales, assets, and equity"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Purchases Calculation",
+          "text": "Purchases = Ending Inventory - Beginning Inventory + Cost of Goods Sold."
+        },
+        {
+          "type": "trap",
+          "label": "CFA Exam Lease Trap",
+          "text": "The CFA Level I curriculum specifies that lease obligations should be excluded from total debt when calculating total debt-to-equity ratios for exam purposes, despite being interest-bearing."
+        }
+      ],
+      "example": {
+        "title": "Calculating Activity Ratios",
+        "scenario": "RGB Inc. has annual sales of $150,000, COGS of $105,000, average inventory of $15,000, and average accounts receivable of $25,000.",
+        "solution": "Inventory Turnover = 105,000 / 15,000 = 7 times. Receivables Turnover = 150,000 / 25,000 = 6 times. Average Collection Period = 365 / 6 = 60.8 days."
+      }
+    },
+    {
+      "title": "DuPont Analysis of Return on Equity",
+      "points": [
+        "<strong>DuPont analysis</strong> decomposes ROE into component ratios to evaluate the relative impact of profit margins, asset turnover, and financial leverage.",
+        "<strong>Original 3-part DuPont equation</strong>: ROE = (Net Income / Revenue) * (Revenue / Average Assets) * (Average Assets / Average Equity) = Net Profit Margin * Total Asset Turnover * Financial Leverage.",
+        "<strong>Extended 5-part DuPont equation</strong> decomposes Net Profit Margin into three parts: Tax Burden (Net Income / EBT) * Interest Burden (EBT / EBIT) * EBIT Margin (EBIT / Revenue), multiplied by Asset Turnover and Financial Leverage.",
+        "An increase in tax burden (lower tax rate) or interest burden (lower interest relative to EBIT) increases ROE, while higher interest expense or tax rates reduce ROE.",
+        "While leverage boosts ROE, excessive leverage increases the interest burden, which can offset the positive mathematical impact of financial leverage."
+      ],
+      "tables": {
+        "headers": [
+          "DuPont Variant",
+          "Formula Components",
+          "Analytical Benefit"
+        ],
+        "rows": [
+          [
+            "3-Part DuPont",
+            "Net Profit Margin * Total Asset Turnover * Financial Leverage",
+            "Isolates profitability, asset efficiency, and leverage impacts on ROE"
+          ],
+          [
+            "5-Part DuPont",
+            "Tax Burden * Interest Burden * EBIT Margin * Asset Turnover * Leverage",
+            "Isolates tax efficiency, debt-servicing cost, operating profitability, and asset use"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Extended DuPont Equation",
+          "text": "ROE = (Net Income / EBT) * (EBT / EBIT) * (EBIT / Revenue) * (Revenue / Average Assets) * (Average Assets / Average Equity)"
+        }
+      ],
+      "example": {
+        "title": "3-Part DuPont Decomposition",
+        "scenario": "Staret Inc. reports Net Income of $18M, Revenue of $200M, Average Assets of $300M, and Average Equity of $100M.",
+        "solution": "Net Profit Margin = 18 / 200 = 9%. Total Asset Turnover = 200 / 300 = 0.67. Financial Leverage = 300 / 100 = 3.0. ROE = 9% * 0.67 * 3.0 = 18.0%."
+      }
+    },
+    {
+      "title": "Industry-Specific Ratios and Forecasting Techniques",
+      "points": [
+        "<strong>Service and consulting firms</strong> utilize net income per employee and sales per employee.",
+        "<strong>Retail and restaurant firms</strong> monitor same-store sales growth and sales per square foot.",
+        "<strong>Hotel industry metrics</strong> include Average Daily Rate (ADR) and occupancy rates.",
+        "<strong>Financial institutions</strong> are regulated via capital adequacy, reserve requirements, liquid asset requirements, and Net Interest Margin (NIM).",
+        "<strong>Coefficient of variation</strong> (Standard Deviation / Mean) measures relative size-adjusted volatility of earnings or revenue.",
+        "<strong>Forecasting techniques</strong> include sensitivity analysis (what-if analysis), scenario analysis (multi-variable outcomes), and simulation (probability distributions)."
+      ],
+      "tables": {
+        "headers": [
+          "Industry",
+          "Key Performance Indicator (KPI)",
+          "Measurement Focus"
+        ],
+        "rows": [
+          [
+            "Retail / Restaurant",
+            "Same-store sales growth",
+            "Organic store growth excluding new openings"
+          ],
+          [
+            "Hotel",
+            "ADR & Occupancy rate",
+            "Pricing power and room utilization"
+          ],
+          [
+            "Banking",
+            "Net Interest Margin (NIM)",
+            "Spread between interest earned and paid on assets"
+          ],
+          [
+            "Subscription / SaaS",
+            "Average Revenue Per User (ARPU)",
+            "Monetization per active customer base"
+          ]
+        ]
+      },
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Coefficient of Variation Formula Trap",
+          "text": "Remember that the coefficient of variation is calculated by dividing the standard deviation by the expected value (mean), NOT the mean divided by the standard deviation."
+        }
+      ],
+      "example": {
+        "title": "Pro Forma Forecasting",
+        "scenario": "An analyst forecasts next-period sales of $1,200M based on a prior common-size COGS percentage of 40% and an operating profit margin of 15%.",
+        "solution": "Forecasted COGS = $1,200M * 40% = $480M. Forecasted Operating Profit = $1,200M * 15% = $180M."
+      }
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "Vertical common-size balance sheets express all balance sheet accounts as a percentage of total ___.",
+      "answers": [
+        "assets"
+      ],
+      "explanation": "Vertical common-size balance sheets standardize all balance sheet items relative to total assets."
+    },
+    {
+      "prompt": "The inverse of inventory turnover multiplied by 365 gives the average inventory processing period, also known as days of inventory on ___.",
+      "answers": [
+        "hand"
+      ],
+      "explanation": "Days of inventory on hand (DOH) measures how many days inventory is held before sale."
+    },
+    {
+      "prompt": "The extended 5-part DuPont system decomposes net profit margin into tax burden, interest burden, and ___ margin.",
+      "answers": [
+        "EBIT",
+        "operating"
+      ],
+      "explanation": "The three components of net profit margin in the 5-part DuPont are tax burden, interest burden, and EBIT (or operating) margin."
+    },
+    {
+      "prompt": "The coefficient of variation is calculated by dividing the standard deviation by the ___ value.",
+      "answers": [
+        "expected",
+        "mean",
+        "average"
+      ],
+      "explanation": "Coefficient of variation is standard deviation divided by the expected value or mean to provide a size-adjusted measure of risk."
+    },
+    {
+      "prompt": "In retail and restaurant analysis, growth in ___ sales measures revenue growth excluding the impact of newly opened locations.",
+      "answers": [
+        "same-store"
+      ],
+      "explanation": "Same-store sales growth evaluates organic growth from existing customer locations."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following transactions will increase a firm's current ratio if the current ratio is currently greater than 1.0?",
+      "options": [
+        "Accounts payable are paid off using cash.",
+        "Fixed assets are purchased using cash.",
+        "Inventory is purchased on credit."
+      ],
+      "correctIndex": 0,
+      "explanation": "When the current ratio is greater than 1.0, decreasing both current assets (cash) and current liabilities (accounts payable) by the exact same dollar amount causes the denominator to decrease by a greater percentage than the numerator, resulting in an increased current ratio."
+    },
+    {
+      "question": "In the extended 5-part DuPont analysis, an increase in the interest burden ratio (meaning EBT / EBIT increases closer to 1.0, representing a lower relative interest burden) will have what impact on return on equity, all else equal?",
+      "options": [
+        "Decrease ROE",
+        "Increase ROE",
+        "Have no impact on ROE"
+      ],
+      "correctIndex": 1,
+      "explanation": "In the 5-part DuPont equation, interest burden is calculated as EBT / EBIT. Since interest reduces EBT relative to EBIT, this ratio is less than 1.0 (representing the proportion of EBIT remaining as EBT). An increase in this ratio means interest expense is lower relative to operating profit, which increases net income and therefore increases ROE."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Why must financial ratios never be analyzed in isolation, and what contextual factors must an analyst consider?",
+      "modelAnswer": "Ratios in isolation lack benchmark meaning. An analyst must evaluate ratios relative to historical performance, industry competitors, stated company strategy, analyst expectations, and the current position in the business cycle."
+    },
+    {
+      "question": "Explain the potential ambiguity when interpreting a high receivables turnover ratio.",
+      "modelAnswer": "A high receivables turnover ratio can indicate superior credit management and efficient collections. However, it can also signal overly stringent credit terms that cause the firm to lose market share and sales to competitors who offer more lenient terms."
+    },
+    {
+      "question": "Compare and contrast the 3-part and 5-part DuPont frameworks. What additional insights does the 5-part model provide?",
+      "modelAnswer": "The 3-part DuPont model breaks ROE down into net profit margin, total asset turnover, and financial leverage. The 5-part model further decomposes net profit margin into tax burden, interest burden, and EBIT margin. This allows the analyst to isolate the exact impact of financing costs (interest) and tax efficiency on shareholder returns."
+    },
+    {
+      "question": "Why is the quick ratio considered a more stringent liquidity measure than the current ratio, and when might the cash ratio be preferred?",
+      "modelAnswer": "The quick ratio excludes inventory and prepaid expenses because they may take longer to liquidate or be illiquid at book value during financial distress. The cash ratio is even more conservative, excluding receivables as well, and is preferred when assessing immediate cash obligations during severe liquidity crunches."
+    },
+    {
+      "question": "How do industry-specific metrics assist analysts when traditional cross-industry financial ratios are insufficient?",
+      "modelAnswer": "Traditional ratios like asset turnover or debt-to-equity may not capture operational realities in specialized sectors. Industry-specific metrics (such as ADR and occupancy rates for hotels, or same-store sales for retail) focus directly on the core operational drivers and key performance indicators unique to that business model."
+    }
+  ],
+  "flashcards": []
+}
