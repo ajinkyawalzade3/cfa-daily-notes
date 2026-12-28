@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:16:20.956Z",
+  "updatedAt": "2026-12-28T12:11:35.395Z",
   "currentChapterId": "b2-r37",
   "totalCatalogChapters": 65,
   "publishedCount": 11,
@@ -132,8 +132,8 @@
       "readingNumber": 37,
       "title": "Financial Analysis Techniques",
       "publishedAt": "2026-12-28T03:16:20.931Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],

@@ -382,5 +382,76 @@
       "modelAnswer": "Traditional ratios like asset turnover or debt-to-equity may not capture operational realities in specialized sectors. Industry-specific metrics (such as ADR and occupancy rates for hotels, or same-store sales for retail) focus directly on the core operational drivers and key performance indicators unique to that business model."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What are the main limitations of financial ratio analysis?",
+      "back": "Ratios are not useful in isolation, can be distorted by differing accounting treatments across firms, are difficult to apply to multi-industry firms with disparate peers, and rely on subjective target ranges."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do vertical and horizontal common-size analyses differ?",
+      "back": "Vertical common-size expresses balance sheet items as a % of total assets and income statement items as a % of sales. Horizontal common-size sets a base-year value to 1.0 to track relative growth and trends over time."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for calculating inventory purchases using COGS?",
+      "back": "Purchases = Ending Inventory - Beginning Inventory + Cost of Goods Sold (COGS)."
+    },
+    {
+      "tag": "Formula",
+      "front": "How is the Cash Conversion Cycle calculated?",
+      "back": "Cash Conversion Cycle = Days of Sales Outstanding (DSO) + Days of Inventory on Hand (DOH) - Payables Payment Period."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What is the CFA exam rule regarding lease obligations in Debt-to-Equity ratios?",
+      "back": "Despite being interest-bearing, lease obligations should be excluded from total debt when calculating total debt-to-equity ratios specifically for CFA exam purposes."
+    },
+    {
+      "tag": "Formula",
+      "front": "What are the three components of the original 3-part DuPont analysis of ROE?",
+      "back": "ROE = Net Profit Margin (Net Income / Revenue) × Total Asset Turnover (Revenue / Average Assets) × Financial Leverage (Average Assets / Average Equity)."
+    },
+    {
+      "tag": "Formula",
+      "front": "What are the components of the extended 5-part DuPont analysis?",
+      "back": "ROE = Tax Burden (Net Income / EBT) × Interest Burden (EBT / EBIT) × EBIT Margin (EBIT / Revenue) × Total Asset Turnover × Financial Leverage."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "How is the coefficient of variation structured to avoid calculation traps?",
+      "back": "Coefficient of Variation = Standard Deviation / Mean (or Expected Value). Do not invert it as Mean / Standard Deviation."
+    },
+    {
+      "tag": "Example",
+      "front": "What key performance indicators (KPIs) are specific to the retail and restaurant industry?",
+      "back": "Same-store sales growth and sales per square foot."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the core metrics used to evaluate hotel industry performance?",
+      "back": "Average Daily Rate (ADR) and occupancy rates."
+    },
+    {
+      "tag": "Concept",
+      "front": "What does a company's Fixed Charge Coverage ratio measure, and what is its numerator?",
+      "back": "It measures long-term debt-service capacity including fixed obligations. Numerator = EBIT + Lease Payments."
+    },
+    {
+      "tag": "Formula",
+      "front": "How is the Quick Ratio (Acid-Test Ratio) formulated?",
+      "back": "Quick Ratio = (Cash + Marketable Securities + Accounts Receivable) / Current Liabilities."
+    },
+    {
+      "tag": "Comparison",
+      "front": "How do capital-intensive firms generally compare to retail firms in Total Asset Turnover?",
+      "back": "Capital-intensive firms have lower asset turnover (closer to 1), while retailers have higher asset turnover (closer to 10)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is Step 3 of the financial statement analysis framework?",
+      "back": "Making appropriate adjustments to financial statements, calculating ratios, performing statistical analysis, and preparing graphical exhibits."
+    }
+  ]
 }
