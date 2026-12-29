@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:32:51.611Z",
+  "updatedAt": "2026-12-29T12:05:34.196Z",
   "currentChapterId": "b2-r38",
   "totalCatalogChapters": 65,
   "publishedCount": 12,
@@ -144,8 +144,8 @@
       "readingNumber": 38,
       "title": "Introduction to Financial Statement Modeling",
       "publishedAt": "2026-12-29T04:32:51.586Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],

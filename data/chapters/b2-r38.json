@@ -254,5 +254,76 @@
       "modelAnswer": "Overcomplicating a model leads to overfitting, causing it to perform poorly out of sample and concealing underlying assumptions that need updating. Analysts can prevent this by focusing solely on variables with proven explanatory power and keeping models simple."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What are the full forms of COGS, SG&A, PP&E, GDP, and P/E?",
+      "back": "COGS: Cost of Goods Sold\nSG&A: Selling, General, and Administrative Expenses\nPP&E: Property, Plant, and Equipment\nGDP: Gross Domestic Product\nP/E: Price-to-Earnings"
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the standard step-by-step workflow for a sales-based pro forma model?",
+      "back": "1. Estimate Revenue growth\n2. Estimate COGS & SG&A\n3. Determine Operating Income\n4. Calculate Financing costs & Taxes -> Net Income\n5. Model Balance Sheet Working Capital & PP&E\n6. Construct Pro Forma Cash Flow Statement"
+    },
+    {
+      "tag": "Concept",
+      "front": "Overconfidence Bias",
+      "back": "Manifestation: Too much faith in one's own work, resulting in narrow confidence intervals.\nRemedial Action: Use scenario analysis and critique past errors."
+    },
+    {
+      "tag": "Concept",
+      "front": "Illusion of Control Bias",
+      "back": "Manifestation: Overestimating control and creating overly complex or overfitted models.\nRemedial Action: Keep models simple and use valid, proven explanatory variables."
+    },
+    {
+      "tag": "Concept",
+      "front": "Conservatism Bias (Anchoring)",
+      "back": "Manifestation: Making only small, lagged adjustments to prior forecasts when new information arrives.\nRemedial Action: Conduct periodic error evaluations and keep models simpler."
+    },
+    {
+      "tag": "Concept",
+      "front": "Representativeness Bias",
+      "back": "Manifestation: Relying on known classifications leading to base-rate neglect, where inside views overshadow outside views.\nRemedial Action: Incorporate outside industry views and base rates."
+    },
+    {
+      "tag": "Concept",
+      "front": "Confirmation Bias",
+      "back": "Manifestation: Seeking out supporting data and ignoring contradictory evidence.\nRemedial Action: Consult opposing research viewpoints and independent colleagues."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Porter's Five Forces: Supplier Bargaining Power vs. Customer/Rival Forces",
+      "back": "Supplier Power: Directly impacts input costs and COGS.\nSubstitutes, Rivalry, Customers, & New Entrants: Primarily affect pricing power and revenue."
+    },
+    {
+      "tag": "Concept",
+      "front": "What characterizes Elastic Demand during price inflation?",
+      "back": "The percentage reduction in unit sales exceeds the percentage increase in price, causing total sales revenue to drop."
+    },
+    {
+      "tag": "Concept",
+      "front": "How do buy-side analysts typically choose their forecast horizon?",
+      "back": "They align the horizon with the expected holding period of the stock (e.g., 4 years for 25% annual turnover), ensure cyclical companies reach midcycle normalized earnings, and allow enough time for acquisitions to realize benefits."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What is the primary danger when estimating Terminal Value using a DCF perpetuity approach?",
+      "back": "Small changes in the perpetual growth rate can drastically and unrealistically alter the estimated stock valuation due to extreme sensitivity."
+    },
+    {
+      "tag": "Example",
+      "front": "How can a company manage commodity input cost inflation?",
+      "back": "Through financial derivatives, fixed-price contracts, vertical integration, or passing costs on to customers via price increases."
+    },
+    {
+      "tag": "Concept",
+      "front": "What industry conditions increase industry rivalry and reduce pricing power?",
+      "back": "High industry concentration, slow market growth, high fixed costs, and undifferentiated products."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "In a sales-based pro forma model, which financial statement section is typically modeled last to ensure all linkages are captured?",
+      "back": "The Cash Flow Statement (modeled after constructing the income statement and balance sheet working capital/PP&E accounts)."
+    }
+  ]
 }
