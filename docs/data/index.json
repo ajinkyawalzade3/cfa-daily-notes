@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T12:11:35.395Z",
-  "currentChapterId": "b2-r37",
+  "updatedAt": "2026-12-29T04:32:51.611Z",
+  "currentChapterId": "b2-r38",
   "totalCatalogChapters": 65,
-  "publishedCount": 11,
+  "publishedCount": 12,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -135,16 +135,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r38",
       "dayIndex": 12,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 38,
-      "title": "Introduction to Financial Statement Modeling"
-    },
+      "title": "Introduction to Financial Statement Modeling",
+      "publishedAt": "2026-12-29T04:32:51.586Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r39",
       "dayIndex": 13,
@@ -207,6 +212,13 @@
       "bookNumber": 3,
       "readingNumber": 74,
       "title": "Option Replication Using Put-Call Parity"
+    },
+    {
+      "id": "b3-r47",
+      "dayIndex": 22,
+      "bookNumber": 3,
+      "readingNumber": 47,
+      "title": "Fixed-Income Instrument Features"
     }
   ]
 }

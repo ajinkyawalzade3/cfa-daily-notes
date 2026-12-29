@@ -1,0 +1,258 @@
+{
+  "id": "b2-r38",
+  "dayIndex": 12,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 38,
+  "title": "Introduction to Financial Statement Modeling",
+  "readTime": "15 min read",
+  "publishedAt": "2026-12-29T04:32:51.586Z",
+  "overview": "This chapter introduces sales-based pro forma financial statement modeling, behavioral biases in forecasting, and industry competitive analysis via Porter's five forces. It also covers handling input price inflation, demand elasticity, and choosing appropriate short-term and terminal forecast horizons.",
+  "glossary": [
+    {
+      "term": "COGS",
+      "fullForm": "Cost of Goods Sold",
+      "meaning": "The direct costs attributable to the production of the goods sold or services provided."
+    },
+    {
+      "term": "SG&A",
+      "fullForm": "Selling, General, and Administrative Expenses",
+      "meaning": "Non-production operating expenses incurred by a company."
+    },
+    {
+      "term": "PP&E",
+      "fullForm": "Property, Plant, and Equipment",
+      "meaning": "Tangible long-term assets used in operations."
+    },
+    {
+      "term": "GDP",
+      "fullForm": "Gross Domestic Product",
+      "meaning": "The total monetary value of all finished goods and services produced within a country's borders."
+    },
+    {
+      "term": "P/E",
+      "fullForm": "Price-to-Earnings",
+      "meaning": "A valuation ratio of a company's share price to its per-share earnings."
+    }
+  ],
+  "los": [
+    {
+      "id": "38.a",
+      "text": "Demonstrate the development of a sales-based pro forma company model."
+    },
+    {
+      "id": "38.b",
+      "text": "Explain how behavioral factors affect analyst forecasts and recommend remedial actions for analyst biases."
+    },
+    {
+      "id": "38.c",
+      "text": "Explain how the competitive position of a company based on a Porter’s five forces analysis affects prices and costs."
+    },
+    {
+      "id": "38.d",
+      "text": "Explain how to forecast industry and company sales and costs when they are subject to price inflation or deflation."
+    },
+    {
+      "id": "38.e",
+      "text": "Explain considerations in the choice of an explicit forecast horizon and an analyst’s choices in developing projections beyond the short-term forecast horizon."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Sales-Based Pro Forma Model Steps",
+      "caption": "Sequential workflow for constructing pro forma financial statements from revenue projections down to the statement of cash flows.",
+      "mermaid": "flowchart TD\n    A[\"Step 1: Revenue Growth & Future Revenue\"] --> B[\"Step 2: Estimate COGS (% of sales)\"]\n    B --> C[\"Step 3: Estimate SG&A (Fixed or Variable)\"]\n    C --> D[\"Step 4: Estimate Financing Costs & Interest\"]\n    D --> E[\"Step 5: Estimate Tax Expense & Cash Taxes\"]\n    E --> F[\"Step 6 & 7: Model Balance Sheet (Working Capital & PP&E)\"]\n    F --> G[\"Step 8: Construct Pro Forma Cash Flow Statement\"]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Sales-Based Pro Forma Company Model",
+      "points": [
+        "A <strong>sales-based pro forma model</strong> projects future financial statements starting with an estimate of future revenues.",
+        "<strong>Step 1:</strong> Estimate revenue growth based on market growth, market share, trend growth rates, or GDP growth.",
+        "<strong>Step 2 to Step 5:</strong> Estimate income statement line items including <strong>COGS</strong> (as a % of sales), <strong>SG&A</strong>, financing costs, and income taxes.",
+        "<strong>Step 6 to Step 8:</strong> Model balance sheet working capital accounts, depreciation, capital expenditures, net PP&E, and finally construct a pro forma cash flow statement."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Pro Forma Workflow",
+          "text": "Revenue -> COGS & SG&A -> Operating Income -> Financing & Taxes -> Net Income -> Balance Sheet Working Capital & PP&E -> Cash Flow Statement."
+        }
+      ]
+    },
+    {
+      "title": "Behavioral Factors Affecting Analyst Forecasts",
+      "points": [
+        "<strong>Overconfidence bias:</strong> Having too much faith in one's own work, resulting in narrow confidence intervals. Mitigated by scenario analysis and critique.",
+        "<strong>Illusion of control bias:</strong> Overestimating control, seeking expert opinions to justify views, and creating overly complex or overfitted models. Mitigated by keeping models simple and using valid variables.",
+        "<strong>Conservatism bias (Anchoring):</strong> Making only small adjustments to prior forecasts when new information arrives. Mitigated by periodic error evaluation.",
+        "<strong>Representativeness bias:</strong> Relying on known classifications, leading to base-rate neglect where inside views overshadow outside views.",
+        "<strong>Confirmation bias:</strong> Seeking out supporting data and ignoring contradictory evidence. Mitigated by consulting opposing viewpoints and independent colleagues."
+      ],
+      "tables": {
+        "headers": [
+          "Bias Type",
+          "Core Manifestation",
+          "Remedial Action"
+        ],
+        "rows": [
+          [
+            "Overconfidence",
+            "Narrow confidence intervals",
+            "Scenario analysis, review past errors"
+          ],
+          [
+            "Illusion of Control",
+            "Overfitted/complex models",
+            "Focus on proven explanatory variables"
+          ],
+          [
+            "Conservatism",
+            "Lagged response to news",
+            "Periodic evaluation, simpler models"
+          ],
+          [
+            "Representativeness",
+            "Base-rate neglect (inside view)",
+            "Incorporate outside industry views"
+          ],
+          [
+            "Confirmation",
+            "Seeking supporting data only",
+            "Review opposing research and independent views"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Porter’s Five Forces and Competitive Position",
+      "points": [
+        "<strong>Threat of Substitutes & Switching Costs:</strong> Low substitutes and high switching costs increase pricing power.",
+        "<strong>Industry Rivalry:</strong> High concentration, slow growth, high fixed costs, and undifferentiated products increase rivalry and reduce pricing power.",
+        "<strong>Bargaining Power of Suppliers:</strong> Few suppliers increase input cost pressure and reduce earnings prospects.",
+        "<strong>Bargaining Power of Customers:</strong> A small number of major customers with low switching costs reduces pricing power.",
+        "<strong>Threat of New Entrants:</strong> Significant barriers to entry protect economic profits and support pricing power."
+      ],
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "Suppliers vs. Customers & Rivals",
+          "text": "Supplier bargaining power directly impacts input costs and COGS, whereas substitutes, rivalry, customers, and new entrants primarily affect pricing power and revenue."
+        }
+      ]
+    },
+    {
+      "title": "Inflation, Deflation, and Demand Elasticity",
+      "points": [
+        "Commodity input costs can be managed through derivatives, fixed-price contracts, or vertical integration.",
+        "When costs rise, a firm must decide how much to pass on to customers via price increases versus absorbing the cost.",
+        "<strong>Elastic Demand:</strong> The percentage reduction in unit sales exceeds the percentage increase in price, causing total sales revenue to drop.",
+        "Firms that are first to raise prices may lose volume; firms that delay price increases may suffer declining gross margins."
+      ],
+      "example": {
+        "title": "Price Inflation & Margin Impact",
+        "scenario": "Alfredo, Inc. has sales of $100,000, COGS of $40,000 (Gross Profit $60,000), and Operating Profit of $30,000. In 20X2, input costs increase by $5 per unit.",
+        "solution": "For 20X1: Gross Margin = $60,000 / $100,000 = 60%; Operating Margin = $30,000 / $100,000 = 30%. If price increases by $5 and unit sales drop by 50 units, Gross Margin becomes 57% and Operating Margin becomes 27%."
+      }
+    },
+    {
+      "title": "Forecast Horizons and Terminal Value",
+      "points": [
+        "Buy-side analysts often align the forecast horizon with the expected holding period of the stock (e.g., 4 years for 25% annual turnover).",
+        "For <strong>cyclical companies</strong>, the horizon must be long enough to include a full business cycle and reach midcycle <strong>normalized earnings</strong>.",
+        "Temporary events like acquisitions or restructurings require horizons long enough to realize their true benefits.",
+        "Beyond the short-term horizon, analysts estimate a <strong>terminal value</strong> using either a price multiple (P/E) approach or a discounted cash flow (DCF) perpetuity approach."
+      ],
+      "callouts": [
+        {
+          "type": "trap",
+          "label": "Terminal Value Sensitivity",
+          "text": "Small changes in the perpetual growth rate used in a DCF terminal value calculation can drastically alter the estimated stock valuation."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "A sales-based pro forma company model begins with an analyst's estimate of a company's future ___.",
+      "answers": [
+        "revenues"
+      ],
+      "explanation": "Step 1 of sales-based pro forma modeling requires estimating revenue growth and future revenue."
+    },
+    {
+      "prompt": "An analyst who makes only small adjustments to prior forecasts when new information arrives exhibits conservatism bias or ___.",
+      "answers": [
+        "anchoring"
+      ],
+      "explanation": "Conservatism bias is also referred to as anchoring."
+    },
+    {
+      "prompt": "When product demand is relatively ___, the percentage reduction in unit sales exceeds the percentage increase in price.",
+      "answers": [
+        "elastic"
+      ],
+      "explanation": "Elastic demand means price increases lead to a greater percentage drop in unit sales, reducing total revenue."
+    },
+    {
+      "prompt": "For highly cyclical companies, the forecast horizon should span a full business cycle to capture midcycle ___ earnings.",
+      "answers": [
+        "normalized"
+      ],
+      "explanation": "Normalized earnings represent expected midcycle earnings unaffected by temporary cyclical extremes."
+    },
+    {
+      "prompt": "Of Porter’s five forces, the bargaining power of ___ has the most direct influence on a company's input costs.",
+      "answers": [
+        "suppliers"
+      ],
+      "explanation": "Supplier bargaining power directly exerts pressure on input costs and COGS."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "An analyst continues to add independent variables to a forecasting model, even when doing so does not improve its accuracy significantly. The analyst most likely exhibits:",
+      "options": [
+        "confirmation bias.",
+        "illusion of control bias.",
+        "representativeness bias."
+      ],
+      "correctIndex": 1,
+      "explanation": "Making a forecasting model overly complex without significant improvement reflects illusion of control bias."
+    },
+    {
+      "question": "When analyzing a cyclical company, the forecast horizon should be chosen such that it includes:",
+      "options": [
+        "a full business cycle.",
+        "the midpoint of a business cycle.",
+        "the next change in phase of a business cycle."
+      ],
+      "correctIndex": 1,
+      "explanation": "The forecast horizon for a cyclical company should include the midpoint of a business cycle so the analyst can forecast normalized midcycle earnings."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain the difference between the 'inside view' and the 'outside view' in financial forecasting, and state how they relate to representativeness bias.",
+      "modelAnswer": "The inside view fixates on company-specific factors and standalone characteristics, while the outside view examines the company as a member of a broader industry group, accounting for base rates. Representativeness bias often leads analysts to suffer from base-rate neglect, overweighting company-specific information (inside view) while ignoring industry base rates (outside view)."
+    },
+    {
+      "question": "Why are terminal value calculations in discounted cash flow models particularly sensitive to small changes in perpetual growth rates?",
+      "modelAnswer": "Terminal value is calculated as the present value of a perpetuity growing at a constant rate ($CF_1 / (r - g)$). Because the perpetual growth rate ($g$) is subtracted from the required rate of return ($r$) in the denominator, small adjustments to $g$ significantly change the denominator, resulting in large swings in the estimated terminal value and current stock price."
+    },
+    {
+      "question": "Describe how vertical integration and hedging protect a company against input price inflation.",
+      "modelAnswer": "Vertical integration makes a company its own supplier, insulating it from external supplier price shocks. Hedging via derivatives or fixed-price forward contracts locks in input prices for a specified period, buffering the firm from short-term commodity price volatility and delaying the impact on COGS and earnings."
+    },
+    {
+      "question": "How does price elasticity of demand affect a firm's decision to pass on higher input costs to customers?",
+      "modelAnswer": "If demand is elastic, a price increase causes a greater percentage drop in unit sales, reducing total revenue and gross profit. If demand is inelastic, volume remains relatively stable, allowing the firm to pass on costs successfully without severe revenue destruction."
+    },
+    {
+      "question": "What is the primary danger of overcomplicating a forecasting model, and how can an analyst prevent it?",
+      "modelAnswer": "Overcomplicating a model leads to overfitting, causing it to perform poorly out of sample and concealing underlying assumptions that need updating. Analysts can prevent this by focusing solely on variables with proven explanatory power and keeping models simple."
+    }
+  ],
+  "flashcards": []
+}
