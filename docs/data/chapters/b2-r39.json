@@ -664,5 +664,79 @@
       "modelAnswer": "Regulations are necessary to maintain market integrity and investor trust. Without regulation, markets suffer from fraud and theft, insider trading exploitation, high information costs, and counterparty defaults. Regulations protect unsophisticated investors, enforce minimum capital standards, mandate consistent financial reporting, and penalize abusive practices."
     }
   ],
-  "flashcards": []
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What are the three primary functions of the financial system?",
+      "back": "1. Saving, borrowing, issuing equity, managing risk, and exchanging assets.\n2. Determining the equilibrium interest rate.\n3. Allocating capital to its most efficient uses."
+    },
+    {
+      "tag": "Formula",
+      "front": "What equation defines the Leverage Ratio for a margin account?",
+      "back": "Leverage Ratio = Asset Value / Equity Value = 1 / Initial Margin Percentage"
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What is the key difference in obligations between an option buyer and an option writer (seller)?",
+      "back": "The buyer holds a *right* (not an obligation) to exercise, whereas the writer incurs a *binding obligation* to fulfill the contract if exercised."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the formula for the margin call price ($P_{call}$) on a long position?",
+      "back": "P_call = P_0 × (1 - Initial Margin %) / (1 - Maintenance Margin %)"
+    },
+    {
+      "tag": "Comparison",
+      "front": "What is the fundamental difference between a broker and a dealer?",
+      "back": "Brokers act as agents connecting counterparties without taking inventory risk. Dealers act as principals trading out of their own inventory and taking price risk for the bid-ask spread."
+    },
+    {
+      "tag": "Concept",
+      "fullForm": "Alternative Trading System (ATS)",
+      "front": "What is an ATS (Alternative Trading System) and how does it differ from an exchange?",
+      "back": "An ATS serves the exact same trading function as an exchange by bringing buyers and sellers together, but it has no regulatory or disciplinary functions."
+    },
+    {
+      "tag": "Concept",
+      "fullForm": "Special Purpose Vehicle (SPV) / Special Purpose Entity (SPE)",
+      "front": "What is the purpose of an SPV / SPE in securitization?",
+      "back": "It is a separate legal entity established by a securitizer to buy assets and remove them from the originating firm's balance sheet, reducing funding costs."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Compare Quote-Driven, Order-Driven, and Brokered market structures.",
+      "back": "• Quote-Driven: Investors trade with dealers using inventory.\n• Order-Driven: Anonymous participants trade via matching and pricing rules on exchanges/ECNs.\n• Brokered: Brokers locate individual counterparties for unique assets."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What is the major execution risk associated with stop-loss orders?",
+      "back": "A stop-loss order converts into a market order once triggered. In a rapidly declining market, it can execute at a price significantly worse than the stop price."
+    },
+    {
+      "tag": "Concept",
+      "front": "What distinguishes primary markets from secondary markets?",
+      "back": "Primary markets involve issuers selling newly created securities to raise capital (e.g., IPOs). Secondary markets involve investors trading existing securities among themselves, providing liquidity and price discovery."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the four key types of market efficiency in a well-functioning financial system?",
+      "back": "1. Complete Markets (enabling savings, borrowing, hedging, and investing).\n2. Operational Efficiency (low transaction costs).\n3. Informational Efficiency (prices reflect all information).\n4. Allocational Efficiency (capital goes to most productive uses)."
+    },
+    {
+      "tag": "Formula",
+      "front": "What market quotation represents the market price for a security in a quote-driven market?",
+      "back": "The market quotation consists of the highest dealer bid and the lowest dealer ask across all active dealers for that security."
+    },
+    {
+      "tag": "Concept",
+      "fullForm": "Self-Regulating Organization (SRO)",
+      "front": "What is an SRO and what role do they play?",
+      "back": "An SRO is an organization authorized to enforce standards and rules within its membership (such as exchanges and clearinghouses), operating alongside government regulators."
+    },
+    {
+      "tag": "Example",
+      "front": "An investor sells a security they do not own by borrowing it from a broker. What position have they taken, and what is their market outlook?",
+      "back": "They have taken a **short position** via a **short sale**, and their market outlook is **bearish** (profiting if the asset price falls)."
+    }
+  ]
 }

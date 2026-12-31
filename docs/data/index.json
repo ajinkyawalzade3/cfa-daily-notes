@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:19:32.867Z",
+  "updatedAt": "2026-12-31T12:02:08.093Z",
   "currentChapterId": "b2-r39",
   "totalCatalogChapters": 65,
   "publishedCount": 13,
@@ -156,8 +156,8 @@
       "readingNumber": 39,
       "title": "Market Organization And Structure",
       "publishedAt": "2026-12-31T03:19:32.843Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],
