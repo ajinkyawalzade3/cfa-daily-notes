@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T12:05:34.196Z",
-  "currentChapterId": "b2-r38",
+  "updatedAt": "2026-12-31T03:19:32.867Z",
+  "currentChapterId": "b2-r39",
   "totalCatalogChapters": 65,
-  "publishedCount": 12,
+  "publishedCount": 13,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -147,16 +147,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r39",
       "dayIndex": 13,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 39,
-      "title": "Market Organization And Structure"
-    },
+      "title": "Market Organization And Structure",
+      "publishedAt": "2026-12-31T03:19:32.843Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r40",
       "dayIndex": 14,
@@ -219,6 +224,13 @@
       "bookNumber": 3,
       "readingNumber": 47,
       "title": "Fixed-Income Instrument Features"
+    },
+    {
+      "id": "b3-r48",
+      "dayIndex": 23,
+      "bookNumber": 3,
+      "readingNumber": 48,
+      "title": "Fixed-Income Cash Flows And Types"
     }
   ]
 }

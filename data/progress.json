@@ -1,7 +1,7 @@
 {
-  "currentDay": 12,
-  "currentChapterId": "b2-r38",
-  "status": "flashcards_published",
+  "currentDay": 13,
+  "currentChapterId": "b2-r39",
+  "status": "notes_published",
   "completedChapters": [
     "b2-r27",
     "b2-r28",
@@ -14,7 +14,8 @@
     "b2-r35",
     "b2-r36",
     "b2-r37",
-    "b2-r38"
+    "b2-r38",
+    "b2-r39"
   ],
   "history": [
     {
@@ -88,6 +89,12 @@
       "chapterId": "b2-r38",
       "notesPublishedAt": "2026-12-29T04:32:51.586Z",
       "flashcardsPublishedAt": "2026-12-29T12:05:34.166Z"
+    },
+    {
+      "day": 13,
+      "chapterId": "b2-r39",
+      "notesPublishedAt": "2026-12-31T03:19:32.843Z",
+      "flashcardsPublishedAt": null
     }
   ]
 }
