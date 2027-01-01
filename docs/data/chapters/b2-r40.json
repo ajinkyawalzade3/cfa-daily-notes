@@ -241,7 +241,78 @@
       "modelAnswer": "Commodity indexes are based on futures contracts rather than physical spot commodities. Futures contract returns incorporate the risk-free interest rate, changes in futures prices, and the roll yield when contracts are periodically rolled over into newer contract months. Thus, commodity index performance can diverge significantly from holding the physical commodity itself."
     }
   ],
-  "flashcards": [],
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What is a Security Market Index and what are constituent securities?",
+      "back": "A security market index represents the performance of an asset class, market, or segment. Constituent securities are the individual securities that make up the index."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Price Index vs. Return Index",
+      "back": "A price index reflects only the prices of constituents (price return). A return index incorporates both prices and interim cash flows like dividends or interest (total return)."
+    },
+    {
+      "tag": "Formula",
+      "front": "How do you geometrically link periodic returns over multiple periods?",
+      "back": "Compounded Return = [(1 + R1) × (1 + R2) × ... × (1 + Rn)] - 1"
+    },
+    {
+      "tag": "Concept",
+      "front": "What is the primary characteristic and disadvantage of a Price-Weighted Index?",
+      "back": "Weights are based on security prices. Advantage: Simple computation. Disadvantage: High-priced stocks dominate the index regardless of company size."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What happens to the divisor of a price-weighted index during a stock split?",
+      "back": "The divisor must be adjusted downward to prevent the index value from changing artificially solely due to the stock split."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is the main operational challenge of an Equal-Weighted Index?",
+      "back": "It requires frequent rebalancing to restore equal weights as stock prices change, leading to high transaction and turnover costs."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Market Capitalization-Weighted vs. Float-Adjusted Market Cap-Weighted",
+      "back": "Standard market-cap uses total shares outstanding (Price × Total Shares). Float-adjusted uses only shares available to the public (excluding insider, government, or controlling stakes)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is a Fundamental-Weighted Index and what is its main advantage?",
+      "back": "Weights are based on company fundamentals (revenue, earnings, dividends). Advantage: Avoids the overvaluation bias inherent in market-cap weighted indexes."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Rebalancing vs. Reconstitution",
+      "back": "Rebalancing: Adjusting constituent weights back to target weights (critical for equal-weighted). Reconstitution: Periodically adding or deleting securities that no longer meet index criteria."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the primary uses of security market indexes?",
+      "back": "1. Reflection of market sentiment\n2. Benchmark for active managers\n3. Measure of market return/risk\n4. Estimation of beta (CAPM)\n5. Model portfolios for index funds"
+    },
+    {
+      "tag": "Concept",
+      "front": "Why are fixed-income indexes more difficult and expensive to replicate than equity indexes?",
+      "back": "Fixed-income universes are massive, feature high turnover, rely on dealer-quoted illiquid markets, and bonds mature continually."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What are the key biases associated with Hedge Fund indexes?",
+      "back": "1. Survivorship bias (upward bias because defunct/failed funds are dropped).\n2. Voluntary reporting bias (funds only report when performance is good)."
+    },
+    {
+      "tag": "Concept",
+      "front": "How are Commodity Indexes typically constructed and what unique yield component do they possess?",
+      "back": "Commodity indexes are based on futures contracts rather than physical assets. They are subject to roll yield (gains/losses from rolling expiring futures contracts into newer ones)."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is the full form of CAPM and what does it measure?",
+      "back": "Capital Asset Pricing Model. It determines a theoretically appropriate required rate of return for an asset based on its systematic risk (beta)."
+    }
+  ],
   "id": "b2-r40",
   "dayIndex": 14,
   "bookNumber": 2,

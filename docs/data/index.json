@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:16:11.219Z",
+  "updatedAt": "2027-01-01T12:00:27.199Z",
   "currentChapterId": "b2-r40",
   "totalCatalogChapters": 65,
   "publishedCount": 14,
@@ -168,8 +168,8 @@
       "readingNumber": 40,
       "title": "Security Market Indexes",
       "publishedAt": "2027-01-01T03:16:11.190Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],
