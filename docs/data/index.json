@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T12:02:08.093Z",
-  "currentChapterId": "b2-r39",
+  "updatedAt": "2027-01-01T03:16:11.219Z",
+  "currentChapterId": "b2-r40",
   "totalCatalogChapters": 65,
-  "publishedCount": 13,
+  "publishedCount": 14,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -159,16 +159,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r40",
       "dayIndex": 14,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 40,
-      "title": "Security Market Indexes"
-    },
+      "title": "Security Market Indexes",
+      "publishedAt": "2027-01-01T03:16:11.190Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r41",
       "dayIndex": 15,
@@ -231,6 +236,13 @@
       "bookNumber": 3,
       "readingNumber": 48,
       "title": "Fixed-Income Cash Flows And Types"
+    },
+    {
+      "id": "b3-r49",
+      "dayIndex": 24,
+      "bookNumber": 3,
+      "readingNumber": 49,
+      "title": "Fixed-Income Issuance And Trading"
     }
   ]
 }

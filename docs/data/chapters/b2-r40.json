@@ -1,0 +1,251 @@
+{
+  "readTime": "15 min read",
+  "publishedAt": "2027-01-01T03:16:11.190Z",
+  "overview": "This chapter covers security market indexes, including their construction, weighting methods, calculation of returns, and use across asset classes such as equities, fixed income, and alternatives. It details key distinctions between price-weighted, equal-weighted, and market capitalization-weighted indexes, along with index rebalancing and reconstitution.",
+  "glossary": [
+    {
+      "term": "DJIA",
+      "fullForm": "Dow Jones Industrial Average",
+      "meaning": "A price-weighted index consisting of 30 prominent U.S. stocks."
+    },
+    {
+      "term": "REIT",
+      "fullForm": "Real Estate Investment Trust",
+      "meaning": "A company that owns, operates, or finances income-producing real estate and trades on public exchanges."
+    },
+    {
+      "term": "CAPM",
+      "fullForm": "Capital Asset Pricing Model",
+      "meaning": "A model used to determine a theoretically appropriate required rate of return of an asset based on its systematic risk (beta)."
+    }
+  ],
+  "los": [
+    {
+      "id": "40.a",
+      "text": "Describe a security market index."
+    },
+    {
+      "id": "40.b",
+      "text": "Calculate and interpret the value, price return, and total return of an index."
+    },
+    {
+      "id": "40.c",
+      "text": "Describe the choices and issues in index construction and management."
+    },
+    {
+      "id": "40.d",
+      "text": "Compare the different weighting methods used in index construction."
+    },
+    {
+      "id": "40.e",
+      "text": "Calculate and analyze the value and return of an index given its weighting method."
+    },
+    {
+      "id": "40.f",
+      "text": "Describe rebalancing and reconstitution of an index."
+    },
+    {
+      "id": "40.g",
+      "text": "Describe uses of security market indexes."
+    },
+    {
+      "id": "40.h",
+      "text": "Describe types of equity indexes."
+    },
+    {
+      "id": "40.i",
+      "text": "Compare types of security market indexes."
+    },
+    {
+      "id": "40.j",
+      "text": "Describe types of fixed-income indexes."
+    },
+    {
+      "id": "40.k",
+      "text": "Describe indexes representing alternative investments."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Index Weighting Methodologies",
+      "caption": "Comparison of major weighting schemes used in security market indexes.",
+      "mermaid": "flowchart TD\n    A[Index Weighting Methods] --> B[Price-Weighted]\n    A --> C[Equal-Weighted]\n    A --> D[Market Capitalization-Weighted]\n    A --> E[Fundamental-Weighted]\n    D --> F[Float-Adjusted Market Cap]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction to Security Market Indexes",
+      "points": [
+        "A <strong>security market index</strong> is used to represent the performance of an asset class, security market, or segment of a market.",
+        "Constituent securities are the individual securities that make up the index.",
+        "A <strong>price index</strong> uses only the prices of constituent securities, yielding a <strong>price return</strong>.",
+        "A <strong>return index</strong> incorporates both prices and interim cash flows (dividends, interest), yielding a <strong>total return</strong>."
+      ],
+      "callouts": [
+        {
+          "type": "formula",
+          "label": "Total Return vs Price Return",
+          "text": "Total return is greater than price return when the index constituents produce interim cash flows like dividends or interest payments."
+        }
+      ],
+      "example": {
+        "title": "Geometric Linking of Returns",
+        "scenario": "If periodic returns for two consecutive periods are 0.50% and 1.04%, calculate the compounded return.",
+        "solution": "(1 + 0.0050) × (1 + 0.0104) - 1 = 1.0050 × 1.0104 - 1 = 1.55%."
+      }
+    },
+    {
+      "title": "Index Weighting Schemes",
+      "points": [
+        "<strong>Price-weighted index:</strong> Arithmetic average of the prices of constituent securities. High-priced stocks have a greater impact. The divisor must be adjusted for stock splits.",
+        "<strong>Equal-weighted index:</strong> Arithmetic average of the returns of index stocks. Requires periodic rebalancing as prices change.",
+        "<strong>Market capitalization-weighted index:</strong> Weights are based on total market capitalization (price × shares outstanding).",
+        "<strong>Float-adjusted market capitalization-weighted index:</strong> Excludes shares held by controlling shareholders or governments that are not available to the public.",
+        "<strong>Fundamental-weighted index:</strong> Weights based on company fundamentals like earnings, revenue, dividends, or cash flows, avoiding the overvaluation bias of market-cap weighting."
+      ],
+      "tables": {
+        "headers": [
+          "Weighting Method",
+          "Key Characteristic",
+          "Primary Advantage",
+          "Primary Disadvantage"
+        ],
+        "rows": [
+          [
+            "Price-Weighted",
+            "Weights based on security price",
+            "Simple computation",
+            "High-priced stocks dominate"
+          ],
+          [
+            "Equal-Weighted",
+            "Equal dollar amount in each stock",
+            "Emphasizes smaller firms",
+            "High turnover/rebalancing costs"
+          ],
+          [
+            "Market Cap-Weighted",
+            "Weights based on total market value",
+            "Proportional to market wealth",
+            "Overweights overvalued stocks"
+          ],
+          [
+            "Fundamental-Weighted",
+            "Weights based on earnings, revenue, etc.",
+            "Avoids overvaluation bias",
+            "Requires fundamental data updates"
+          ]
+        ]
+      },
+      "example": {
+        "title": "Price-Weighted Index Stock Split Adjustment",
+        "scenario": "Stocks A ($10), B ($20), and C ($90) form an index with divisor 3. Index value = 40. Stock C splits 2-for-1. Find the new divisor.",
+        "solution": "After split, Stock C price becomes $45. To keep index at 40: (10 + 20 + 45) / d = 40 => d = 75 / 40 = 1.875."
+      }
+    },
+    {
+      "title": "Rebalancing and Reconstitution",
+      "points": [
+        "<strong>Rebalancing:</strong> Adjusting the weights of securities back to target weights; most critical for equal-weighted indexes.",
+        "<strong>Reconstitution:</strong> Periodically adding and deleting securities from an index because they no longer meet criteria or due to corporate events like bankruptcy."
+      ]
+    },
+    {
+      "title": "Uses and Types of Indexes",
+      "points": [
+        "<strong>Uses of indexes:</strong> Reflection of market sentiment, benchmark for active manager performance, measure of market return and risk, estimation of beta, and model portfolios for index funds.",
+        "<strong>Equity index types:</strong> Broad market, multi-market, sector, and style indexes.",
+        "<strong>Fixed-income indexes:</strong> Broad universe with high turnover, dealer-quoted illiquid markets, and difficult/expensive replication.",
+        "<strong>Alternative investment indexes:</strong> Cover commodities (based on futures contracts, subject to roll yield), real estate (REITs, appraisal, repeat sales), and hedge funds (subject to voluntary reporting and upward survivor bias)."
+      ]
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "An index that uses only the prices of constituent securities in its return calculation is called a ___ index.",
+      "answers": [
+        "price"
+      ],
+      "explanation": "A price index utilizes only security prices, resulting in a price return."
+    },
+    {
+      "prompt": "A market-capitalization weighted index that excludes shares held by controlling shareholders uses the market ___.",
+      "answers": [
+        "float"
+      ],
+      "explanation": "Market float represents the total value of shares actually available to the investing public."
+    },
+    {
+      "prompt": "Periodically adding and deleting securities from an index is known as index ___.",
+      "answers": [
+        "reconstitution"
+      ],
+      "explanation": "Reconstitution refers to changing index constituent securities when criteria are no longer met."
+    },
+    {
+      "prompt": "An index whose weights are based on financial metrics such as earnings or dividends rather than market values is a ___ weighted index.",
+      "answers": [
+        "fundamental"
+      ],
+      "explanation": "Fundamental weighting bases weights on economic footprint metrics like revenue, earnings, or cash flow."
+    },
+    {
+      "prompt": "Commodity indexes are typically calculated using the prices of commodity ___ contracts rather than spot prices.",
+      "answers": [
+        "futures"
+      ],
+      "explanation": "Most commodity indexes track futures contracts, which incorporate the risk-free rate, price changes, and roll yield."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following index weighting methods requires the most frequent rebalancing to maintain its target weights?",
+      "options": [
+        "Price-weighted index",
+        "Equal-weighted index",
+        "Market capitalization-weighted index"
+      ],
+      "correctIndex": 1,
+      "explanation": "An equal-weighted index requires frequent rebalancing because price movements naturally alter the relative weight of each stock in the portfolio, whereas price- and market-cap-weighted indexes automatically adjust with price changes."
+    },
+    {
+      "question": "A hedge fund index is most likely to exhibit an upward bias in its reported returns because:",
+      "options": [
+        "hedge funds are required to report performance to all index providers.",
+        "poorly performing or defunct funds often stop reporting performance voluntarily.",
+        "hedge fund indexes use equal weighting which always outperforms market capitalization weighting."
+      ],
+      "correctIndex": 1,
+      "explanation": "Because hedge fund reporting is voluntary, struggling or failed funds often stop reporting, leaving only successful funds in the index data and introducing an upward survivor bias."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain why a price-weighted index divisor must be adjusted when a constituent stock undergoes a stock split.",
+      "modelAnswer": "A stock split reduces the share price without changing the company's total market value. In a price-weighted index, the index value is the sum of prices divided by the divisor. If a stock splits, its price drops, which would artificially lower the index value unless the divisor is reduced downward to maintain index continuity."
+    },
+    {
+      "question": "Contrast market capitalization-weighted indexes with fundamental-weighted indexes regarding their sensitivity to overvalued and undervalued stocks.",
+      "modelAnswer": "Market capitalization-weighted indexes give higher weights to stocks whose prices have risen, effectively overweighting potentially overvalued stocks (similar to a momentum strategy). Fundamental-weighted indexes use metrics independent of price (e.g., earnings, sales), avoiding this bias and often providing a value tilt by overweighting firms with strong fundamental metrics relative to market value."
+    },
+    {
+      "question": "Why is replicating a fixed-income index significantly more difficult and expensive than replicating a broad equity market index?",
+      "modelAnswer": "The fixed-income universe is vastly larger and more heterogeneous than the equity universe, featuring millions of individual bond issues with varying maturities, coupons, and embedded options. Furthermore, bonds trade infrequently in dealer markets resulting in illiquidity, and bonds constantly mature and must be replaced, creating high turnover."
+    },
+    {
+      "question": "What is the difference between market float and free float in index construction?",
+      "modelAnswer": "Market float excludes shares held by controlling shareholders (such as founders, governments, or corporations) that are unlikely to be traded. Free float is a narrower measure that additionally excludes shares restricted from purchase by foreign investors."
+    },
+    {
+      "question": "Describe the potential issues associated with commodity index returns differing from direct spot investments in commodities.",
+      "modelAnswer": "Commodity indexes are based on futures contracts rather than physical spot commodities. Futures contract returns incorporate the risk-free interest rate, changes in futures prices, and the roll yield when contracts are periodically rolled over into newer contract months. Thus, commodity index performance can diverge significantly from holding the physical commodity itself."
+    }
+  ],
+  "flashcards": [],
+  "id": "b2-r40",
+  "dayIndex": 14,
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 40,
+  "title": "Security Market Indexes"
+}
