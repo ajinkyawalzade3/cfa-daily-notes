@@ -1,0 +1,260 @@
+{
+  "bookNumber": 2,
+  "bookLabel": "Book 2: Financial Statement Analysis & Equity",
+  "readingNumber": 41,
+  "title": "Market Efficiency",
+  "dayIndex": 15,
+  "readTime": "20 min read",
+  "publishedAt": "2027-01-02T03:12:40.707Z",
+  "overview": "This chapter covers the concept of market efficiency, the distinction between market and intrinsic value, and the three forms of the efficient markets hypothesis (weak, semi-strong, and strong). It also examines market anomalies, the role of behavioral finance, and the implications for active versus passive portfolio management.",
+  "glossary": [
+    {
+      "term": "EMH",
+      "fullForm": "Efficient Markets Hypothesis",
+      "meaning": "The hypothesis that security prices fully reflect all available information in capital markets."
+    },
+    {
+      "term": "CAPM",
+      "fullForm": "Capital Asset Pricing Model",
+      "meaning": "A model used to determine a theoretically appropriate required rate of return of an asset."
+    },
+    {
+      "term": "IPO",
+      "fullForm": "Initial Public Offering",
+      "meaning": "The first time a company sells its shares to the general public."
+    },
+    {
+      "term": "NAV",
+      "fullForm": "Net Asset Value",
+      "meaning": "Total assets minus total liabilities of an investment fund divided by the number of shares outstanding."
+    },
+    {
+      "term": "OTC",
+      "fullForm": "Over-The-Counter",
+      "meaning": "Decentralized markets where securities are traded directly between two parties without a central exchange."
+    },
+    {
+      "term": "P/E",
+      "fullForm": "Price-to-Earnings",
+      "meaning": "A valuation ratio of a company's current share price compared to its per-share earnings."
+    },
+    {
+      "term": "M/B",
+      "fullForm": "Market-to-Book",
+      "meaning": "A ratio used to compare a firm's market value to its book value."
+    }
+  ],
+  "los": [
+    {
+      "id": "41.a",
+      "text": "Describe market efficiency and related concepts, including their importance to investment practitioners."
+    },
+    {
+      "id": "41.b",
+      "text": "Contrast market value and intrinsic value."
+    },
+    {
+      "id": "41.c",
+      "text": "Explain factors that affect a market's efficiency."
+    },
+    {
+      "id": "41.d",
+      "text": "Contrast weak-form, semi-strong-form, and strong-form market efficiency."
+    },
+    {
+      "id": "41.e",
+      "text": "Explain the implications of each form of market efficiency for fundamental analysis, technical analysis, and the choice between active and passive portfolio management."
+    },
+    {
+      "id": "41.f",
+      "text": "Describe market anomalies."
+    },
+    {
+      "id": "41.g",
+      "text": "Describe behavioral finance and its potential relevance to understanding market anomalies."
+    }
+  ],
+  "diagrams": [
+    {
+      "title": "Forms of Market Efficiency (Cumulative Information Set)",
+      "caption": "Eugene Fama's three forms of market efficiency build upon nested information sets.",
+      "mermaid": "flowchart TD\n    A[Strong-Form: Public & Private / Inside Info] --> B[Semi-Strong-Form: All Public Info]\n    B --> C[Weak-Form: Past Price & Volume Market Data]"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Efficiency & Value Concepts",
+      "points": [
+        "An <strong>informationally efficient capital market</strong> is one in which current security prices fully, quickly, and rationally reflect all available information.",
+        "In a perfectly efficient market, expected returns equal the equilibrium return necessary to compensate investors for risk; active strategies cannot consistently beat the market after transaction costs.",
+        "<strong>Market value</strong> is the current trading price of an asset, whereas <strong>intrinsic value</strong> (fundamental value) is the value a rational investor with full knowledge would pay.",
+        "Only <strong>unexpected information</strong> (the surprise component) moves security prices; fully anticipated news has already been priced in."
+      ],
+      "example": {
+        "title": "Earnings Announcement Surprise",
+        "scenario": "A firm reports a 45% increase in quarterly earnings. Market participants had anticipated a 70% increase.",
+        "solution": "Despite earnings being up 45%, this is treated as bad news (negative surprise) because it fell short of the 70% expectation. Security prices will drop accordingly."
+      }
+    },
+    {
+      "title": "Factors Affecting Market Efficiency",
+      "points": [
+        "<strong>Number of market participants:</strong> A higher number of active analysts, investors, and traders increases informational efficiency.",
+        "<strong>Availability of information:</strong> Plentiful, regulated information (e.g., U.S. SEC Regulation FD) increases efficiency; emerging markets and OTC markets tend to be less efficient.",
+        "<strong>Impediments to trading and arbitrage:</strong> High transaction costs, lack of information, and restrictions on <strong>short selling</strong> impede arbitrage and allow mispricings to persist.",
+        "Short selling promotes efficiency by exerting downward price pressure on overvalued assets."
+      ],
+      "tables": {
+        "headers": [
+          "Factor",
+          "Effect on Efficiency"
+        ],
+        "rows": [
+          [
+            "More Market Participants",
+            "Increases Efficiency"
+          ],
+          [
+            "Abundant & Equal Information Access",
+            "Increases Efficiency"
+          ],
+          [
+            "High Transaction & Information Costs",
+            "Decreases Efficiency"
+          ],
+          [
+            "Restrictions on Short Selling",
+            "Decreases Efficiency"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Forms of the Efficient Market Hypothesis (EMH)",
+      "points": [
+        "<strong>Weak-form EMH:</strong> Prices reflect all past market data (price and volume). Technical analysis cannot consistently achieve abnormal profits.",
+        "<strong>Semi-strong-form EMH:</strong> Prices reflect all publicly available information (including past market data). Fundamental analysis cannot consistently yield abnormal profits.",
+        "<strong>Strong-form EMH:</strong> Prices reflect all public and private (inside) information. No group of investors can consistently achieve abnormal returns.",
+        "Empirical evidence supports weak and semi-strong forms in developed markets, but rejects strong-form efficiency due to illegal insider trading profits."
+      ],
+      "callouts": [
+        {
+          "type": "comparison",
+          "label": "EMH Hierarchy",
+          "text": "If a market is semi-strong efficient, it MUST also be weak-form efficient. However, weak-form efficiency does not imply semi-strong efficiency."
+        }
+      ]
+    },
+    {
+      "title": "Implications for Investment Analysis and Portfolio Management",
+      "points": [
+        "<strong>Technical analysis:</strong> Relies on historical price and volume data. Fails in weak-form efficient markets.",
+        "<strong>Fundamental analysis:</strong> Relies on public information (earnings, balance sheets). Fails in semi-strong-form efficient markets, though skilled analysts can still drive price discovery.",
+        "<strong>Active vs. Passive Management:</strong> In efficient markets, passive index investing outperforms most active managers after accounting for management fees and transaction costs.",
+        "Even in efficient markets, portfolio managers add value through asset allocation, diversification, risk management, and tax planning."
+      ]
+    },
+    {
+      "title": "Market Anomalies",
+      "points": [
+        "An <strong>anomaly</strong> is a pattern or deviation that appears to violate market efficiency.",
+        "<strong>Time-series anomalies:</strong> Include calendar anomalies (e.g., the January effect / turn-of-the-year effect), overreaction effects, and momentum effects.",
+        "<strong>Cross-sectional anomalies:</strong> Include the size effect (small-cap outperformance) and the value effect (value stocks outperforming growth stocks).",
+        "<strong>Other anomalies:</strong> Closed-end funds trading at discounts to NAV, delayed reactions to earnings surprises, and underperformance of long-term IPOs.",
+        "Most reported anomalies are attributed to research methodology errors, such as <strong>data snooping</strong> (data mining) or inadequate risk-adjustment models."
+      ]
+    },
+    {
+      "title": "Behavioral Finance and Investor Rationality",
+      "points": [
+        "<strong>Behavioral finance</strong> examines actual investor decision-making, recognizing that humans are not always rational utility-maximizers.",
+        "<strong>Loss aversion:</strong> Investors dislike losses more than they enjoy equivalent gains, exhibiting asymmetric risk preferences.",
+        "<strong>Overconfidence:</strong> Investors overestimate their analytical abilities and insight into intrinsic values.",
+        "<strong>Herding and Information Cascades:</strong> Uninformed investors mimic informed market participants, which can actually help incorporate information and push prices toward intrinsic values."
+      ]
+    }
+  ],
+  "fillInTheBlanks": [
+    {
+      "prompt": "An informationally efficient capital market is one where current security prices fully, quickly, and rationally reflect all ___ information.",
+      "answers": [
+        "available"
+      ],
+      "explanation": "Market efficiency requires that security prices reflect all available information about the security."
+    },
+    {
+      "prompt": "The weak form of the efficient market hypothesis states that prices fully reflect all past price and ___ data.",
+      "answers": [
+        "volume"
+      ],
+      "explanation": "Weak-form EMH encompasses historical market data, specifically past price and volume information."
+    },
+    {
+      "prompt": "The discovery of patterns by repeatedly testing various relationships on a data set until a significant result is found is called data snooping or data ___.",
+      "answers": [
+        "mining"
+      ],
+      "explanation": "Data snooping or data mining occurs when researchers test numerous variables until they find a statistically significant relationship purely by chance."
+    },
+    {
+      "prompt": "The tendency of investors to be more risk averse when faced with potential losses than when faced with equal potential gains is known as loss ___.",
+      "answers": [
+        "aversion"
+      ],
+      "explanation": "Loss aversion describes the psychological phenomenon where investors feel the pain of a loss more acutely than the joy of an equivalent gain."
+    },
+    {
+      "prompt": "In an efficient market, investors should choose a(n) ___ investment strategy, such as buying and holding a broad market index.",
+      "answers": [
+        "passive"
+      ],
+      "explanation": "Because active strategies incur higher fees and transaction costs without consistently generating positive risk-adjusted returns, passive strategies are recommended."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "An investor who uses historical stock charts and trading volume data to try to earn abnormal profits is relying on:",
+      "options": [
+        "fundamental analysis, which is effective if the market is semi-strong form efficient.",
+        "technical analysis, which is inconsistent with weak-form market efficiency.",
+        "insider trading, which violates strong-form market efficiency."
+      ],
+      "correctIndex": 1,
+      "explanation": "Technical analysis relies on historical price and volume data. Weak-form market efficiency states that past market data is already fully reflected in prices, meaning technical analysis cannot consistently produce abnormal profits."
+    },
+    {
+      "question": "Which of the following forms of market efficiency asserts that security prices reflect all public and private information?",
+      "options": [
+        "Weak-form market efficiency",
+        "Semi-strong-form market efficiency",
+        "Strong-form market efficiency"
+      ],
+      "correctIndex": 2,
+      "explanation": "Strong-form market efficiency encompasses all information from both public and private (inside) sources."
+    }
+  ],
+  "openEndedQuestions": [
+    {
+      "question": "Explain the difference between market value and intrinsic value, and discuss how discrepancies between the two drive active portfolio management.",
+      "modelAnswer": "Market value is the current observable trading price of an asset, while intrinsic value is the fundamental value estimated by a rational investor with full knowledge of asset characteristics. In imperfectly efficient markets, active managers seek mispriced assets where intrinsic value exceeds market value (to buy) or falls below market value (to sell)."
+    },
+    {
+      "question": "Why does the presence of short selling improve informational market efficiency?",
+      "modelAnswer": "Short selling introduces downward selling pressure on overvalued securities, preventing bubbles and correcting asset prices that would otherwise remain overvalued due to restrictions or one-sided bullish sentiment."
+    },
+    {
+      "question": "Contrast the information sets required for weak-form, semi-strong-form, and strong-form market efficiency.",
+      "modelAnswer": "Weak-form includes only past security market data (price and volume). Semi-strong-form includes all publicly available information (including market data and fundamental news). Strong-form includes all information from public and private/inside sources."
+    },
+    {
+      "question": "What is data snooping, and how can investment analysts avoid drawing false conclusions from apparent market anomalies?",
+      "modelAnswer": "Data snooping (data mining) occurs when analysts test numerous variables on historical data until a statistically significant pattern emerges by random chance. Analysts can avoid it by ensuring there is a sound economic rationale for the relationship and testing the strategy across out-of-sample data and different subperiods."
+    },
+    {
+      "question": "How does behavioral finance explain market anomalies without necessarily invalidating the core tenets of market efficiency?",
+      "modelAnswer": "Behavioral finance identifies psychological biases (like loss aversion, overconfidence, and herding) that cause individual investors to act irrationally. However, market efficiency only requires that investors cannot consistently earn abnormal risk-adjusted returns on average, not that every single participant is fully rational."
+    }
+  ],
+  "flashcards": [],
+  "id": "b2-r41"
+}

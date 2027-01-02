@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T12:00:27.199Z",
-  "currentChapterId": "b2-r40",
+  "updatedAt": "2027-01-02T03:12:40.747Z",
+  "currentChapterId": "b2-r41",
   "totalCatalogChapters": 65,
-  "publishedCount": 14,
+  "publishedCount": 15,
   "publishedChapters": [
     {
       "id": "b2-r27",
@@ -171,16 +171,21 @@
       "hasFlashcards": true,
       "flashcardsCount": 14,
       "quizCount": 7
-    }
-  ],
-  "upcomingChapters": [
+    },
     {
       "id": "b2-r41",
       "dayIndex": 15,
       "bookNumber": 2,
+      "bookLabel": "Book 2: Financial Statement Analysis & Equity",
       "readingNumber": 41,
-      "title": "Market Efficiency"
-    },
+      "title": "Market Efficiency",
+      "publishedAt": "2027-01-02T03:12:40.707Z",
+      "hasFlashcards": false,
+      "flashcardsCount": 0,
+      "quizCount": 7
+    }
+  ],
+  "upcomingChapters": [
     {
       "id": "b2-r42",
       "dayIndex": 16,
@@ -243,6 +248,13 @@
       "bookNumber": 3,
       "readingNumber": 49,
       "title": "Fixed-Income Issuance And Trading"
+    },
+    {
+      "id": "b3-r50",
+      "dayIndex": 25,
+      "bookNumber": 3,
+      "readingNumber": 50,
+      "title": "Fixed-Income Markets For Corporate Issuers"
     }
   ]
 }
