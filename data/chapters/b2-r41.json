@@ -255,6 +255,77 @@
       "modelAnswer": "Behavioral finance identifies psychological biases (like loss aversion, overconfidence, and herding) that cause individual investors to act irrationally. However, market efficiency only requires that investors cannot consistently earn abnormal risk-adjusted returns on average, not that every single participant is fully rational."
     }
   ],
-  "flashcards": [],
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "What is an informationally efficient capital market?",
+      "back": "A market in which current security prices fully, quickly, and rationally reflect all available information."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What type of information actually moves security prices in an efficient market?",
+      "back": "Only unexpected information (the surprise component) moves prices. Fully anticipated news is already priced in."
+    },
+    {
+      "tag": "Formula",
+      "front": "What is NAV (Net Asset Value)?",
+      "back": "(Total assets - Total liabilities) / Number of shares outstanding"
+    },
+    {
+      "tag": "Comparison",
+      "front": "Market Value vs. Intrinsic Value",
+      "back": "Market value is the current trading price; intrinsic (fundamental) value is what a rational investor with full knowledge would pay."
+    },
+    {
+      "tag": "Concept",
+      "front": "What role does short selling play in market efficiency?",
+      "back": "It promotes efficiency by exerting downward price pressure on overvalued assets and enabling arbitrage."
+    },
+    {
+      "tag": "Concept",
+      "front": "What are the three forms of the Efficient Markets Hypothesis (EMH)?",
+      "back": "1. Weak-form: reflects past price/volume data.\n2. Semi-strong-form: reflects all public information.\n3. Strong-form: reflects all public and private information."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "If a market is semi-strong efficient, is it also weak-form efficient?",
+      "back": "Yes. If prices reflect all public info, they automatically reflect all past market data. The reverse is not necessarily true."
+    },
+    {
+      "tag": "Comparison",
+      "front": "Technical Analysis vs. Fundamental Analysis under EMH",
+      "back": "Technical analysis fails in weak-form (and higher) efficient markets. Fundamental analysis fails in semi-strong-form (and higher) efficient markets."
+    },
+    {
+      "tag": "Concept",
+      "front": "Which form of EMH is rejected by empirical evidence?",
+      "back": "Strong-form EMH, because insiders can and do make abnormal profits (even though it is illegal)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is a market anomaly?",
+      "back": "A pattern or price deviation that appears to contradict the Efficient Markets Hypothesis."
+    },
+    {
+      "tag": "Example",
+      "front": "Give examples of Time-Series and Cross-Sectional anomalies.",
+      "back": "Time-series: January effect (calendar), momentum, overreaction. Cross-sectional: Size effect (small-cap outperformance), value effect."
+    },
+    {
+      "tag": "Exam Trap",
+      "front": "What is data snooping (data mining) in the context of market anomalies?",
+      "back": "Finding patterns by running numerous tests on the same dataset by chance, rather than discovering a true economic relationship."
+    },
+    {
+      "tag": "Concept",
+      "front": "Define Loss Aversion in behavioral finance.",
+      "back": "The tendency of investors to strongly prefer avoiding losses over acquiring equivalent gains (asymmetric risk preference)."
+    },
+    {
+      "tag": "Concept",
+      "front": "What is herding / information cascades?",
+      "back": "When uninformed investors mimic the actions of informed participants, which can accelerate the incorporation of information into prices."
+    }
+  ],
   "id": "b2-r41"
 }

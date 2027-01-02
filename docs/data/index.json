@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:12:40.747Z",
+  "updatedAt": "2027-01-02T11:56:00.968Z",
   "currentChapterId": "b2-r41",
   "totalCatalogChapters": 65,
   "publishedCount": 15,
@@ -180,8 +180,8 @@
       "readingNumber": 41,
       "title": "Market Efficiency",
       "publishedAt": "2027-01-02T03:12:40.707Z",
-      "hasFlashcards": false,
-      "flashcardsCount": 0,
+      "hasFlashcards": true,
+      "flashcardsCount": 14,
       "quizCount": 7
     }
   ],
